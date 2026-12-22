@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Suresh Balani ENT Hospital, Naroda — Ear Super-Speciality | Sample Concept</title>
+<meta name="description" content="Sample website concept for Dr. Suresh Balani ENT Hospital, Naroda, Ahmedabad — micro-ear, revision ear and otosclerosis surgery.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0a1f3d;--navy2:#10294e;--gold:#c9a24b;--gold2:#e3c57c;--paper:#faf7f0;--ink:#1c2433;--mut:#5d6678;--line:#e4ddcd}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.7;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+h1,h2,h3.serif{font-family:'Playfair Display',serif;font-weight:600;line-height:1.15}
+.kicker{letter-spacing:.32em;text-transform:uppercase;font-size:.72rem;font-weight:700;color:var(--gold)}
+.kicker::after{content:"";display:block;width:52px;height:2px;background:var(--gold);margin-top:12px}
+.kicker.center::after{margin-inline:auto}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .85s ease,transform .85s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}*{animation:none!important}}
+.topbar{background:var(--navy);color:#cdd8ea;font-size:.85rem;padding:9px 0}
+.topbar .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 22px}
+.topbar b{color:var(--gold2)}
+header{background:rgba(250,247,240,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0}
+.logo{display:flex;align-items:center;gap:14px}
+.crest{width:48px;height:48px;flex:none;border:1.5px solid var(--gold);display:grid;place-items:center;font-family:'Playfair Display',serif;font-size:1.35rem;color:var(--navy);background:#fff}
+.logo b{font-family:'Playfair Display',serif;font-size:1.12rem;color:var(--navy);display:block;line-height:1.2}
+.logo small{letter-spacing:.22em;text-transform:uppercase;font-size:.64rem;color:var(--mut);font-weight:700}
+.nav nav{display:flex;gap:30px;font-weight:600;font-size:.93rem}
+.nav nav a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:9px;background:var(--gold);color:var(--navy);font-weight:700;padding:14px 28px;border:0;cursor:pointer;font:inherit;letter-spacing:.02em;transition:background .25s,transform .25s}
+.btn:hover{background:var(--gold2);transform:translateY(-2px)}
+.btn.dark{background:var(--navy);color:#fff}
+.btn.line{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+.hero{background:radial-gradient(900px 520px at 85% -10%,#1d3d6e 0%,transparent 60%),linear-gradient(160deg,var(--navy) 55%,var(--navy2));color:#eef2f9;padding:88px 0 0;position:relative;overflow:hidden}
+.hero::before{content:"ENT";position:absolute;right:-30px;top:26px;font-family:'Playfair Display',serif;font-size:clamp(9rem,24vw,19rem);line-height:1;color:transparent;-webkit-text-stroke:1px rgba(201,162,75,.22);pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;padding-bottom:72px}
+.hero h1{font-size:clamp(2.6rem,5.6vw,4.3rem);color:#fff;margin:22px 0 18px}
+.hero h1 em{font-style:italic;color:var(--gold2)}
+.hero p.lead{color:#bcc9df;font-size:1.12rem;max-width:35rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.claim{margin-top:20px;font-size:.85rem;color:#93a5c2}
+.hero-card{background:#fff;color:var(--ink);padding:10px;box-shadow:0 34px 70px rgba(0,0,0,.4);transform:rotate(1.6deg)}
+.hero-card img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.hero-card figcaption{padding:14px 10px 8px;font-size:.86rem;color:var(--mut)}
+.hero-card figcaption b{color:var(--navy);display:block;font-size:.98rem}
+.strip{border-top:1px solid rgba(201,162,75,.35);background:rgba(0,0,0,.22)}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.strip div{padding:24px 18px;border-left:1px solid rgba(255,255,255,.1)}
+.strip div:first-child{border-left:0;padding-left:0}
+.strip b{font-family:'Playfair Display',serif;font-size:1.65rem;color:var(--gold2);display:block;line-height:1.1}
+.strip span{color:#a9bad4;font-size:.86rem}
+section{padding:86px 0}
+.sec-head{max-width:46rem;margin-bottom:46px}
+.sec-head h2{font-size:clamp(2.1rem,4.2vw,3.1rem);color:var(--navy);margin:18px 0 14px}
+.sec-head p{color:var(--mut)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.about-grid p{color:var(--mut);margin-bottom:16px}
+.about-grid p b{color:var(--ink)}
+.timeline{border-left:2px solid var(--line);padding-left:28px;display:grid;gap:30px}
+.timeline div{position:relative}
+.timeline div::before{content:"";position:absolute;left:-35px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:3px solid var(--gold)}
+.timeline b{font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--navy);display:block}
+.timeline span{color:var(--mut);font-size:.95rem}
+.ear{background:var(--navy);color:#dbe4f2}
+.ear .sec-head h2{color:#fff}
+.ear .sec-head p{color:#a9bad4}
+.ear-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.ear-card{background:var(--navy2);border:1px solid rgba(201,162,75,.28);overflow:hidden;transition:transform .3s,border-color .3s}
+.ear-card:hover{transform:translateY(-6px);border-color:var(--gold)}
+.ear-card .ph{background:#fff;display:grid;place-items:center;padding:18px}
+.ear-card .ph img{width:150px;height:150px;object-fit:contain}
+.ear-card .bd{padding:26px}
+.ear-card h3{font-family:'Playfair Display',serif;color:#fff;font-size:1.35rem;margin-bottom:10px}
+.ear-card p{color:#a9bad4;font-size:.95rem}
+.ear-card .tag{display:inline-block;margin-top:16px;color:var(--gold2);font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);background:#fff}
+.svc{padding:32px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.svc:nth-child(3n){border-right:0}
+.svc:nth-child(n+4){border-bottom:0}
+.svc .no{font-family:'Playfair Display',serif;color:var(--gold);font-size:1.05rem}
+.svc h3{color:var(--navy);font-size:1.16rem;margin:10px 0 8px}
+.svc p{color:var(--mut);font-size:.95rem}
+.doc-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.doc-plate{background:var(--navy);color:#fff;padding:44px 38px;position:relative}
+.doc-plate::after{content:"";position:absolute;inset:12px;border:1px solid rgba(201,162,75,.45);pointer-events:none}
+.doc-plate .mono{font-family:'Playfair Display',serif;font-size:4.4rem;color:var(--gold2);line-height:1}
+.doc-plate h3{font-family:'Playfair Display',serif;font-size:1.9rem;margin:16px 0 6px}
+.doc-plate p{color:#a9bad4}
+.doc-plate .handle{margin-top:22px;color:var(--gold2);font-weight:700}
+.doc-copy p{color:var(--mut);margin-bottom:16px}
+.doc-copy ul{list-style:none;display:grid;gap:0;margin-top:8px}
+.doc-copy li{padding:15px 0;border-bottom:1px solid var(--line);display:flex;gap:14px}
+.doc-copy li::before{content:"◆";color:var(--gold);font-size:.7rem;margin-top:7px}
+.doc-copy li span{color:var(--mut)}
+.visit{background:#fff;border-block:1px solid var(--line)}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.panel{border:1px solid var(--line);padding:34px;background:var(--paper)}
+.panel h3{font-family:'Playfair Display',serif;color:var(--navy);font-size:1.45rem;margin-bottom:18px}
+.hours{list-style:none}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.hours li:last-child{border:0}
+.hours b{color:var(--navy);text-align:right}
+.addr{color:var(--mut)}.addr b{color:var(--ink)}
+.map-link{display:inline-block;margin-top:16px;font-weight:700;color:var(--navy);border-bottom:2px solid var(--gold)}
+.caption{font-size:.83rem;color:var(--mut);margin-top:14px}
+.faq details{background:#fff;border:1px solid var(--line);padding:22px 26px;margin-bottom:12px}
+.faq summary{font-weight:700;color:var(--navy);cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:14px}
+.faq summary::after{content:"+";color:var(--gold);font-size:1.35rem;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--mut);margin-top:12px}
+.book{background:linear-gradient(150deg,var(--navy),var(--navy2));color:#fff;padding:86px 0}
+.book-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.book h2{font-size:clamp(2.1rem,4.2vw,3.1rem);margin:18px 0 14px}
+.book p{color:#bcc9df}
+form{background:#fff;color:var(--ink);padding:34px;box-shadow:0 34px 70px rgba(0,0,0,.35)}
+form label{display:block;font-weight:700;font-size:.9rem;margin-bottom:6px;color:var(--navy)}
+form input,form select,form textarea{width:100%;border:1.5px solid var(--line);padding:12px 14px;font:inherit;margin-bottom:16px;background:var(--paper)}
+form input:focus,form select:focus,form textarea:focus{outline:2px solid var(--gold);border-color:transparent}
+.form-note{font-size:.82rem;color:var(--mut);margin-top:12px;text-align:center}
+footer{background:#07162c;color:#93a5c2;padding:56px 0 112px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px}
+footer b{color:#fff}
+.sample-note{margin-top:32px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);font-size:.88rem}
+.floaters{position:fixed;right:16px;bottom:16px;z-index:60;display:flex;flex-direction:column;gap:10px}
+.floaters a{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;color:#fff;box-shadow:0 12px 26px rgba(7,22,44,.4);transition:transform .25s}
+.floaters a:hover{transform:scale(1.1)}
+.floaters svg{width:21px;height:21px;fill:currentColor}
+.f-book{background:var(--gold);color:var(--navy)}.f-wa{background:#22b45e}.f-call{background:var(--navy);border:1.5px solid var(--gold)}
+@media(max-width:920px){
+.nav nav{display:none}
+.hero-grid,.about-grid,.doc-grid,.visit-grid,.book-grid{grid-template-columns:1fr}
+.ear-grid{grid-template-columns:1fr}
+.svc-grid{grid-template-columns:1fr 1fr}
+.svc{border-bottom:1px solid var(--line)}
+.svc:nth-child(3n){border-right:1px solid var(--line)}
+.svc:nth-child(2n){border-right:0}
+.strip .wrap{grid-template-columns:1fr 1fr}
+.strip div{padding-left:18px}
+section{padding:60px 0}
+.hero{padding-top:56px}
+}
+@media(max-width:560px){.svc-grid{grid-template-columns:1fr}.svc{border-right:0!important}.topbar .wrap{justify-content:flex-start}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+<span>📍 1st Floor, Laxmi Complex, Naroda Patiya, Ahmedabad — 382345</span>
+<span>Mon–Sat <b>11 AM–1 PM · 6–7 PM</b> · Sunday closed</span>
+</div></div>
+<header><div class="wrap"><div class="nav">
+<a class="logo" href="#top"><span class="crest">B</span><span><b>Dr. Suresh Balani</b><small>ENT Hospital · Naroda</small></span></a>
+<nav><a href="#about">About</a><a href="#ear">Ear Speciality</a><a href="#services">Services</a><a href="#doctor">Doctor</a><a href="#visit">Visit</a></nav>
+<a class="btn dark" href="#book">Book a consultation</a>
+</div></div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<div class="hero-grid">
+<div class="rv">
+<span class="kicker">Ear · Nose · Throat — Naroda, Ahmedabad</span>
+<h1>Three decades of <em>ear surgery</em>, in the heart of Naroda.</h1>
+<p class="lead">Dr. Suresh Balani ENT Hospital is known for micro-ear surgery, revision ear surgery and otosclerosis surgery — alongside routine and laser-assisted, endoscopic ENT care for east Ahmedabad.</p>
+<div class="hero-cta">
+<a class="btn" href="#book">Request an appointment</a>
+<a class="btn line" href="tel:+919586633366">Call +91 95866 33366</a>
+</div>
+<p class="claim">Practice since 1992 and “20,000 surgeries performed” are figures stated in the hospital's own Instagram promotional video (@drsureshbalani).</p>
+</div>
+<figure class="hero-card rv">
+<img src="https://3.imimg.com/data3/QS/KP/MY-4283082/otosclerosis-125x125.jpeg" alt="Otosclerosis illustration from Dr. Balani ENT Hospital's IndiaMART listing">
+<figcaption><b>Otosclerosis — a stated speciality</b>Super-specialised centre for otosclerosis surgery (stapedectomy), micro-ear surgery and revision ear surgery, per the hospital's directory description. Image: hospital's IndiaMART listing.</figcaption>
+</figure>
+</div>
+</div>
+<div class="strip"><div class="wrap">
+<div class="rv"><b>Since 1992</b><span>Years in practice, as stated in the hospital's promo</span></div>
+<div class="rv"><b>20,000</b><span>Surgeries performed — hospital's stated figure</span></div>
+<div class="rv"><b>Micro-ear</b><span>Revision &amp; failed ear surgery correction</span></div>
+<div class="rv"><b>Laser + Endoscopy</b><span>Laser-assisted &amp; endoscopic ENT surgery</span></div>
+</div></div>
+</div>
+
+<section id="about"><div class="wrap">
+<div class="sec-head rv"><span class="kicker">The practice</span>
+<h2>A Naroda name patients travel across Gujarat for</h2></div>
+<div class="about-grid">
+<div class="rv">
+<p><b>Dr. Balani ENT Hospital</b> at Laxmi Complex, Naroda Patiya, offers treatment options for ENT diseases, with a stated super-specialisation in <b>ear-related diseases and correction of failed ear surgeries done elsewhere (revision surgery)</b>.</p>
+<p>The hospital's own promotional video shows the reception and waiting area, examination with surgical microscope and headlight, a <b>soundproof audiology testing room</b>, and an operating setup with a Zeiss surgical microscope — and notes patients coming from across Gujarat and other Indian states.</p>
+<p>Directory descriptions also list a second centre — <b>Dr. Balani Ear Super-Speciality Hospital</b> at Premnagar Society, Navrangpura, exclusively for ear diseases — alongside the Naroda ENT hospital. Please confirm current centre timings on call.</p>
+</div>
+<div class="timeline rv">
+<div><b>1992</b><span>Practice in Ahmedabad begins, as stated in the hospital's promotional material.</span></div>
+<div><b>Ear super-speciality</b><span>Micro-ear surgery, otosclerosis surgery (stapedectomy) and revision ear surgery as the stated focus.</span></div>
+<div><b>Cartilage ossiculoplasty</b><span>The centre describes cartilage ossiculoplasty — reconstruction using the patient's own cartilage — on its LinkedIn profile.</span></div>
+<div><b>Today</b><span>Consultations at Naroda, Monday to Saturday, morning and evening; Sunday closed.</span></div>
+</div>
+</div>
+</div></section>
+
+<section class="ear" id="ear"><div class="wrap">
+<div class="sec-head rv"><span class="kicker">Ear super-speciality</span>
+<h2>When the ear is the problem, depth matters</h2>
+<p>Conditions and procedures described in the hospital's own IndiaMART listing. Whether surgery is right for you is decided only after examination and hearing assessment.</p></div>
+<div class="ear-grid">
+<article class="ear-card rv"><div class="ph"><img src="https://3.imimg.com/data3/QS/KP/MY-4283082/otosclerosis-125x125.jpeg" alt="Otosclerosis — from Dr. Balani ENT Hospital's IndiaMART listing"></div>
+<div class="bd"><h3>Otosclerosis</h3><p>Fixation of the stapes bone causing hearing loss, without ear discharge. The listing describes surgical treatment — stapedotomy, replacing the fixed stapes with a prosthesis under local anaesthesia.</p><span class="tag">Stapedectomy / Stapedotomy</span></div></article>
+<article class="ear-card rv"><div class="ph"><img src="https://3.imimg.com/data3/LH/OL/MY-4283082/chronic-suppurative-otitis-media-125x125.jpeg" alt="Chronic suppurative otitis media — from Dr. Balani ENT Hospital's IndiaMART listing"></div>
+<div class="bd"><h3>Chronic ear discharge (CSOM)</h3><p>Recurrent ear discharge and decreased hearing from a perforated eardrum. Listed treatments include tympanoplasty and cartilage tympanoplasty (ossiculoplasty) under the microscope.</p><span class="tag">Tympanoplasty · Ossiculoplasty</span></div></article>
+<article class="ear-card rv"><div class="ph"><img src="https://3.imimg.com/data3/AK/BE/MY-4283082/cholesteatoma-125x125.jpeg" alt="Cholesteatoma — from Dr. Balani ENT Hospital's IndiaMART listing"></div>
+<div class="bd"><h3>Cholesteatoma</h3><p>Foul-smelling discharge and hearing loss that needs surgical clearance. The listing describes tympano-mastoidectomy under the microscope, with reconstruction of the eardrum and hearing ossicles.</p><span class="tag">Tympano-mastoidectomy</span></div></article>
+</div>
+<p class="caption" style="color:#93a5c2">Images above are the actual condition illustrations from Dr. Balani ENT Hospital's IndiaMART listing.</p>
+</div></section>
+
+<section id="services"><div class="wrap">
+<div class="sec-head rv"><span class="kicker">Services</span>
+<h2>Routine ENT to revision ear surgery</h2>
+<p>Drawn from the hospital's directory description and promotional video.</p></div>
+<div class="svc-grid">
+<div class="svc rv"><span class="no">01</span><h3>Micro-ear surgery</h3><p>Microscope-guided ear surgery, including the centre's described cartilage ossiculoplasty using the patient's own cartilage.</p></div>
+<div class="svc rv"><span class="no">02</span><h3>Revision ear surgery</h3><p>Correction of failed ear surgeries done elsewhere — a stated super-specialisation of the practice.</p></div>
+<div class="svc rv"><span class="no">03</span><h3>Laser-assisted surgery</h3><p>Laser-assisted ENT surgeries are part of the Naroda hospital's listed offering; the promo also mentions coblator and German microscopes.</p></div>
+<div class="svc rv"><span class="no">04</span><h3>Endoscopic ENT surgery</h3><p>Endoscopy centre for nose and sinus procedures, alongside routine ear, nose and throat care.</p></div>
+<div class="svc rv"><span class="no">05</span><h3>Audiology &amp; hearing aids</h3><p>Soundproof audiology testing room shown in the hospital's video; hearing aids listed among its services.</p></div>
+<div class="svc rv"><span class="no">06</span><h3>General ENT consultation</h3><p>Ear, nose and throat consultation for conditions such as sinusitis, ear infection, tonsils, hearing loss and vertigo.</p></div>
+</div>
+</div></section>
+
+<section id="doctor" style="padding-top:0"><div class="wrap">
+<div class="doc-grid">
+<div class="doc-plate rv">
+<div class="mono">SB</div>
+<h3>Dr. Suresh Balani</h3>
+<p>Ear, Nose &amp; Throat Surgeon<br>Dr. Suresh Balani ENT Hospital, Naroda</p>
+<p class="handle">Instagram · @drsureshbalani</p>
+</div>
+<div class="doc-copy rv">
+<span class="kicker">Your surgeon</span>
+<h2 class="serif" style="font-size:clamp(2rem,4vw,2.8rem);color:var(--navy);margin:18px 0 14px">Experience patients are referred for</h2>
+<p>The hospital's promotional material states practice in Ahmedabad since 1992 — over three decades — and 20,000 surgeries performed. Its directory description calls the centre super-specialised in ear diseases and in correcting failed ear surgeries.</p>
+<ul>
+<li><div><b>Stated focus:</b> <span>otosclerosis surgery, micro-ear surgery, revision ear surgery</span></div></li>
+<li><div><b>Technology shown:</b> <span>Zeiss surgical microscope, laser, coblator, soundproof audiology room (hospital's video)</span></div></li>
+<li><div><b>Second centre listed:</b> <span>Dr. Balani Ear Super-Speciality Hospital, Premnagar Society, Navrangpura — exclusively for ear diseases</span></div></li>
+<li><div><b>Reach:</b> <span>patients from across Gujarat and other states, per the hospital's promo narration</span></div></li>
+</ul>
+<div class="hero-cta"><a class="btn dark" href="#book">Book with Dr. Balani</a><a class="btn" href="https://wa.me/919586633366" target="_blank" rel="noopener">WhatsApp the hospital</a></div>
+</div>
+</div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+<div class="sec-head rv"><span class="kicker">Timings &amp; location</span><h2>Plan your visit</h2></div>
+<div class="visit-grid">
+<div class="panel rv"><h3>Consultation hours</h3>
+<ul class="hours">
+<li><span>Monday – Saturday</span><b>11:00 AM – 1:00 PM<br>6:00 – 7:00 PM</b></li>
+<li><span>Sunday</span><b>Closed</b></li>
+<li><span>Mobile</span><b><a href="tel:+919586633366">+91 95866 33366</a></b></li>
+<li><span>Landline</span><b><a href="tel:+917922823366">+91 79 2282 3366</a></b></li>
+</ul>
+<p class="caption">Hours as shown in the hospital's Instagram promo and Google listing via HealthFinder — please confirm on call, as schedules can change. Consultation fee is not published in the sources read; ask when you book.</p></div>
+<div class="panel rv"><h3>Find us</h3>
+<p class="addr"><b>Dr. Suresh Balani ENT Hospital</b><br>1st Floor, Laxmi Complex, A Ward,<br>Naroda Patiya, Naroda,<br>Ahmedabad, Gujarat — 382345</p>
+<a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Dr+Suresh+Balani+ENT+Hospital+Laxmi+Complex+Naroda+Ahmedabad" target="_blank" rel="noopener">Open in Google Maps →</a>
+<p class="caption">A second ear super-speciality centre at Premnagar Society, Navrangpura is also listed in directory descriptions — confirm which centre to visit when you call.</p></div>
+</div>
+</div></section>
+
+<section class="faq" id="faq"><div class="wrap">
+<div class="sec-head rv"><span class="kicker">FAQ</span><h2>Before you come in</h2></div>
+<details class="rv"><summary>Where is Dr. Suresh Balani ENT Hospital?</summary><p>1st Floor, Laxmi Complex, A Ward, Naroda Patiya, Naroda, Ahmedabad — 382345.</p></details>
+<details class="rv"><summary>What are the consultation timings?</summary><p>Monday to Saturday, 11:00 AM–1:00 PM and 6:00–7:00 PM; Sunday closed, as shown in the hospital's promo and Google listing. Call +91 95866 33366 to confirm.</p></details>
+<details class="rv"><summary>What is the hospital known for?</summary><p>Ear super-speciality work — otosclerosis surgery (stapedectomy), micro-ear surgery and revision surgery for failed ear operations — plus routine, laser-assisted and endoscopic ENT surgery and audiology.</p></details>
+<details class="rv"><summary>My ear surgery elsewhere didn't work. Can it be corrected?</summary><p>Revision ear surgery — correction of failed ear surgeries done elsewhere — is a stated super-specialisation of this practice. Bring your previous reports and operation notes so the case can be assessed.</p></details>
+<details class="rv"><summary>How do I book, and what is the fee?</summary><p>Call or WhatsApp +91 95866 33366, or the landline +91 79 2282 3366. The consultation fee isn't published in the listings read for this sample — please ask when you book. The form below opens WhatsApp with your details pre-filled.</p></details>
+</div></section>
+
+<div class="book" id="book"><div class="wrap"><div class="book-grid">
+<div class="rv"><span class="kicker">Appointment</span>
+<h2>Request a consultation</h2>
+<p>Share your ear, nose or throat concern — especially if it involves hearing loss, discharge, or a previous ear surgery. This sample form opens WhatsApp with your message ready to send to +91 95866 33366; no data is stored on this page.</p>
+<p style="margin-top:16px">Prefer to talk? <a href="tel:+919586633366" style="font-weight:700;color:var(--gold2);text-decoration:underline">Call +91 95866 33366</a></p></div>
+<form class="rv" id="appt">
+<label for="nm">Your name</label><input id="nm" required placeholder="Full name" autocomplete="name">
+<label for="ph">Mobile number</label><input id="ph" required inputmode="tel" placeholder="10-digit mobile" autocomplete="tel">
+<label for="sv">Reason for visit</label>
+<select id="sv"><option>Hearing loss / otosclerosis</option><option>Ear discharge / perforated eardrum</option><option>Revision — previous ear surgery</option><option>Nose / sinus problem</option><option>Throat problem</option><option>Hearing test / hearing aid</option><option>Other ENT concern</option></select>
+<label for="dt">Preferred day</label><input id="dt" type="date">
+<label for="msg">Anything we should know? (optional)</label><textarea id="msg" rows="3" placeholder="Symptoms, previous surgery or reports, etc."></textarea>
+<button class="btn" type="submit" style="width:100%;justify-content:center">Send request on WhatsApp</button>
+<p class="form-note">Sample front-end form — opens WhatsApp; nothing is submitted to a server.</p>
+</form>
+</div></div></div>
+</main>
+
+<footer><div class="wrap">
+<div class="foot">
+<div><b>Dr. Suresh Balani ENT Hospital</b><br>1st Floor, Laxmi Complex, A Ward, Naroda Patiya,<br>Ahmedabad — 382345<br><a href="tel:+919586633366">+91 95866 33366</a> · <a href="tel:+917922823366">+91 79 2282 3366</a></div>
+<div><b>Hours</b><br>Mon–Sat 11 AM–1 PM · 6–7 PM<br>Sunday closed</div>
+<div><b>Quick links</b><br><a href="#ear">Ear Speciality</a> · <a href="#doctor">Doctor</a> · <a href="#book">Book</a></div>
+</div>
+<p class="sample-note">This is a <b>sample website concept by KILN. — Creative + Technology Studio</b>, created for presentation purposes. It is not the official website of Dr. Suresh Balani ENT Hospital. Facts shown are sourced from public listings and the hospital's own promotional material — please confirm timings and fees with the hospital.</p>
+</div></footer>
+
+<div class="floaters">
+<a class="f-book" href="#book" aria-label="Book an appointment" title="Book"><svg viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 16H5V10h14v10zM5 8V6h14v2H5z"/></svg></a>
+<a class="f-wa" href="https://wa.me/919586633366" target="_blank" rel="noopener" aria-label="WhatsApp Dr. Suresh Balani ENT Hospital" title="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg></a>
+<a class="f-call" href="tel:+919586633366" aria-label="Call Dr. Suresh Balani ENT Hospital" title="Call"><svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></a>
+</div>
+
+<script>
+document.documentElement.classList.add('js');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+document.getElementById('appt').addEventListener('submit',function(ev){
+ev.preventDefault();
+var t='Hello Dr. Suresh Balani ENT Hospital, I would like an appointment.%0AName: '+encodeURIComponent(document.getElementById('nm').value)+'%0AMobile: '+encodeURIComponent(document.getElementById('ph').value)+'%0AReason: '+encodeURIComponent(document.getElementById('sv').value)+'%0APreferred day: '+encodeURIComponent(document.getElementById('dt').value||'Flexible')+'%0ANote: '+encodeURIComponent(document.getElementById('msg').value||'-');
+window.open('https://wa.me/919586633366?text='+t,'_blank');
+});
+</script>
+</body>
+</html>

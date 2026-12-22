@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shreyan ENT Hospital, Motera — Dr. Jay Dave | Sample Concept</title>
+<meta name="description" content="Sample website concept for Shreyan ENT Hospital, Motera, Ahmedabad — Dr. Jay Dave, MS (ENT). ENT, head & neck surgery, otology.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2b2140;--violet:#6d4fc2;--violet2:#8b6fe0;--lav:#efeaff;--lav2:#f7f3ff;--pink:#e9d8ff;--mut:#6b6285;--line:#e2d8f7;--white:#fff;--r:26px}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:var(--ink);background:var(--lav2);line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+h1,h2{font-family:'Fraunces',serif;font-weight:600;line-height:1.12;letter-spacing:-.01em}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:var(--white);border:1px solid var(--line);color:var(--violet);font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:7px 14px;border-radius:999px}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--violet2)}
+/* reveal: visible without JS; JS adds .js then animates */
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}*{animation:none!important}}
+header{position:sticky;top:14px;z-index:50;margin-top:14px}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;background:rgba(255,255,255,.86);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:999px;padding:10px 12px 10px 20px;box-shadow:0 14px 34px rgba(80,55,160,.10)}
+.logo{display:flex;align-items:center;gap:11px;font-weight:800}
+.logo .mark{width:40px;height:40px;border-radius:14px;background:linear-gradient(135deg,var(--violet),#b18cff);display:grid;place-items:center;color:#fff;font-family:'Fraunces',serif;font-size:1.25rem}
+.logo small{display:block;font-weight:600;color:var(--mut);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.nav nav{display:flex;gap:26px;font-weight:600;font-size:.95rem}
+.nav nav a:hover{color:var(--violet)}
+.btn{display:inline-flex;align-items:center;gap:9px;background:var(--violet);color:#fff;font-weight:700;padding:13px 24px;border-radius:999px;border:0;cursor:pointer;font:inherit;box-shadow:0 12px 26px rgba(109,79,194,.32);transition:transform .25s,background .25s}
+.btn:hover{background:#5a3fb0;transform:translateY(-2px)}
+.btn.ghost{background:#fff;color:var(--violet);border:1.5px solid var(--line);box-shadow:none}
+.hero{position:relative;padding:64px 0 30px}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;pointer-events:none}
+.b1{width:420px;height:420px;background:#cdb4ff;top:-120px;right:-80px}
+.b2{width:320px;height:320px;background:#ffd9ec;bottom:-60px;left:-100px}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.5rem,5.4vw,4.1rem);margin:20px 0 16px}
+.hero h1 em{font-style:normal;color:var(--violet);background:linear-gradient(transparent 62%,var(--pink) 62%)}
+.hero p.lead{color:var(--mut);font-size:1.13rem;max-width:34rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 30px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px 16px;font-size:.9rem}
+.chip b{color:var(--violet)}
+.hero-media{position:relative}
+.hero-media .main{border-radius:36px;overflow:hidden;border:6px solid #fff;box-shadow:0 30px 60px rgba(80,55,160,.22);aspect-ratio:4/3.4}
+.hero-media .main img{width:100%;height:100%;object-fit:cover}
+.float-card{position:absolute;left:-26px;bottom:26px;background:#fff;border-radius:20px;padding:14px 18px;box-shadow:0 18px 40px rgba(80,55,160,.2);display:flex;gap:12px;align-items:center;max-width:280px}
+.float-card .star{width:42px;height:42px;flex:none;border-radius:14px;background:var(--lav);display:grid;place-items:center;font-size:1.2rem;color:var(--violet)}
+.float-card b{font-size:1.05rem}.float-card span{display:block;color:var(--mut);font-size:.82rem;line-height:1.4}
+.badge-top{position:absolute;top:18px;right:-8px;background:var(--ink);color:#fff;border-radius:999px;padding:8px 16px;font-size:.82rem;font-weight:700;box-shadow:0 12px 26px rgba(43,33,64,.3)}
+section{padding:78px 0}
+.sec-head{max-width:44rem;margin-bottom:42px}
+.sec-head h2{font-size:clamp(2rem,4vw,2.9rem);margin:16px 0 12px}
+.sec-head p{color:var(--mut)}
+.about-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:48px;align-items:center}
+.about-media{border-radius:var(--r);overflow:hidden;box-shadow:0 24px 50px rgba(80,55,160,.18);aspect-ratio:4/3}
+.about-media img{width:100%;height:100%;object-fit:cover}
+.caption{font-size:.8rem;color:var(--mut);margin-top:10px}
+.tick-list{list-style:none;display:grid;gap:14px;margin-top:24px}
+.tick-list li{display:flex;gap:12px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:15px 18px}
+.tick-list .ic{flex:none;width:30px;height:30px;border-radius:10px;background:var(--lav);color:var(--violet);display:grid;place-items:center;font-weight:800}
+.tick-list span{color:var(--mut);font-size:.95rem}
+.svc{background:linear-gradient(180deg,#fff,var(--lav2));border-block:1px solid var(--line)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(80,55,160,.14)}
+.card .ic{width:52px;height:52px;border-radius:17px;background:linear-gradient(135deg,var(--lav),var(--pink));display:grid;place-items:center;font-size:1.45rem;margin-bottom:16px}
+.card h3{font-size:1.14rem;margin-bottom:8px}
+.card p{color:var(--mut);font-size:.95rem}
+.doc{background:var(--ink);color:#f2edff;border-radius:44px;margin:0 14px;padding:78px 0;position:relative;overflow:hidden}
+.doc::after{content:"";position:absolute;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(139,111,224,.5),transparent 65%);top:-180px;right:-120px}
+.doc .eyebrow{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#cdb4ff}
+.doc-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+.doc h2{font-size:clamp(2.1rem,4.4vw,3.2rem);margin:16px 0 6px}
+.doc .qual{color:#cdb4ff;font-weight:700}
+.doc p{color:#cfc6ea;margin-top:16px;max-width:36rem}
+.cred{display:grid;gap:12px}
+.cred div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:16px 20px}
+.cred b{display:block;color:#fff}
+.cred span{color:#bdb1de;font-size:.92rem}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px}
+.panel h3{font-size:1.25rem;margin-bottom:16px}
+.hours{list-style:none}
+.hours li{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px dashed var(--line);font-size:.97rem}
+.hours li:last-child{border:0}
+.hours b{color:var(--violet);text-align:right}
+.addr{color:var(--mut)}
+.addr b{color:var(--ink)}
+.map-link{display:inline-flex;margin-top:16px;font-weight:700;color:var(--violet)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px 24px;margin-bottom:12px}
+.faq summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:14px}
+.faq summary::after{content:"+";color:var(--violet);font-size:1.3rem;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--mut);margin-top:12px}
+.book{background:linear-gradient(135deg,var(--violet),#9678e8);border-radius:44px;margin:0 14px 80px;padding:70px 0;color:#fff;position:relative;overflow:hidden}
+.book-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;position:relative;z-index:1}
+.book h2{font-size:clamp(2rem,4vw,2.9rem);margin-bottom:14px}
+.book p{color:#e6dcff}
+form{background:#fff;color:var(--ink);border-radius:28px;padding:30px;box-shadow:0 30px 60px rgba(40,20,90,.3)}
+form label{display:block;font-weight:700;font-size:.9rem;margin:0 0 6px}
+form input,form select,form textarea{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;font:inherit;margin-bottom:16px;background:var(--lav2)}
+form input:focus,form select:focus,form textarea:focus{outline:2px solid var(--violet2);border-color:transparent}
+.form-note{font-size:.82rem;color:var(--mut);margin-top:12px;text-align:center}
+footer{background:var(--ink);color:#cfc6ea;padding:54px 0 110px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:26px}
+footer b{color:#fff}
+.sample-note{margin-top:30px;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);font-size:.88rem}
+.floaters{position:fixed;right:16px;bottom:16px;z-index:60;display:flex;flex-direction:column;gap:10px}
+.floaters a{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;color:#fff;box-shadow:0 12px 26px rgba(43,33,64,.32);transition:transform .25s}
+.floaters a:hover{transform:scale(1.1)}
+.floaters svg{width:21px;height:21px;fill:currentColor}
+.f-book{background:var(--violet)}.f-wa{background:#22b45e}.f-call{background:var(--ink)}
+@media(max-width:900px){
+.nav nav{display:none}
+.hero-grid,.about-grid,.doc-grid,.visit-grid,.book-grid{grid-template-columns:1fr}
+.svc-grid{grid-template-columns:1fr 1fr}
+.float-card{left:12px}
+.doc,.book{border-radius:30px;margin-inline:8px}
+section{padding:56px 0}
+}
+@media(max-width:560px){.svc-grid{grid-template-columns:1fr}.hero{padding-top:40px}.badge-top{right:10px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="nav">
+<a class="logo" href="#top"><span class="mark">S</span><span>Shreyan ENT Hospital<small>Motera · Ahmedabad</small></span></a>
+<nav><a href="#about">About</a><a href="#services">Services</a><a href="#doctor">Doctor</a><a href="#visit">Visit</a><a href="#faq">FAQ</a></nav>
+<a class="btn" href="#book">Book a visit</a>
+</div></div></header>
+
+<main id="top">
+<div class="hero"><div class="blob b1"></div><div class="blob b2"></div><div class="wrap"><div class="hero-grid">
+<div class="rv">
+<span class="eyebrow">Ear · Nose · Throat · Head &amp; Neck</span>
+<h1>Care for your senses, <em>close to home</em> in Motera.</h1>
+<p class="lead">Shreyan ENT Hospital is a dedicated ENT practice at Visat, Motera — led by Dr. Jay Dave, MS (ENT), with fellowship training in head &amp; neck onco surgery and at the Madras ENT Research Foundation.</p>
+<div class="hero-cta">
+<a class="btn" href="#book">Request an appointment</a>
+<a class="btn ghost" href="tel:+919998368890">Call +91 99983 68890</a>
+</div>
+<div class="chips">
+<span class="chip"><b>4.8 ★</b> · 56 ratings on JustDial</span>
+<span class="chip">Consultation <b>₹600</b> (listed)</span>
+<span class="chip">Mon–Sat · Sunday closed</span>
+</div>
+</div>
+<div class="hero-media rv">
+<div class="main"><img src="https://images1-fabric.practo.com/practices/1189999/shreyan-ent-hospital-ahmedabad-6a4787671635d.jpg?original_image=https://images1-fabric.practo.com/shreyan-ent-hospital-ahmedabad-6a4787671635d-original.jpg" alt="Shreyan ENT Hospital, Motera — photo from the hospital's Practo listing"></div>
+<span class="badge-top">Opp. 4D Square Mall, Visat</span>
+<div class="float-card"><span class="star">★</span><div><b>4.8 on JustDial</b><span>56 ratings on Dr. Jay Dave's doctor profile</span></div></div>
+</div>
+</div></div></div>
+
+<section id="about"><div class="wrap">
+<div class="about-grid">
+<div class="rv"><div class="about-media"><img src="https://images1-fabric.practo.com/practices/1189999/shreyan-ent-hospital-ahmedabad-5ae71ee76d475.jpg" alt="Inside Shreyan ENT Hospital, Motera — photo from the hospital's Practo listing"></div>
+<p class="caption">Actual photos from Shreyan ENT Hospital's Practo listing.</p></div>
+<div class="rv">
+<span class="eyebrow">About the hospital</span>
+<h2 style="font-size:clamp(2rem,4vw,2.8rem);margin:16px 0 12px">One stop for ENT problems, explained honestly.</h2>
+<p style="color:var(--mut)">The hospital describes itself as a clean, hygienic one-stop solution for ENT problems, where advice follows medical ethics and what is true and best for the patient's health. It sits on the 2nd floor of The Emporio, above Croma and opposite PVR Cinemas at 4D Mall, Visat — easy to reach from Motera, Chandkheda and the Gandhinagar highway.</p>
+<ul class="tick-list">
+<li><span class="ic">✓</span><div><b>ENT + head &amp; neck surgery</b><br><span>Listed specialisations include ENT, head &amp; neck surgery, head &amp; neck oncology and otology / neurotology.</span></div></li>
+<li><span class="ic">✓</span><div><b>Diagnostics in-house</b><br><span>Nasal endoscopy, audiometry and audiological tests are among the listed services.</span></div></li>
+<li><span class="ic">✓</span><div><b>Consult in your language</b><br><span>English, Hindi and Gujarati are listed as spoken languages.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section class="svc" id="services"><div class="wrap">
+<div class="sec-head rv"><span class="eyebrow">Services</span>
+<h2>Listed treatments &amp; diagnostics</h2>
+<p>Services below are drawn from the hospital's Practo and JustDial listings. Suitability for any procedure is decided after examination — call to discuss your case.</p></div>
+<div class="svc-grid">
+<article class="card rv"><div class="ic">👂</div><h3>Ear care &amp; ear surgery</h3><p>Ear conditions and ear surgery, including wax removal and treatment for sinus and ear conditions, as listed on Practo.</p></article>
+<article class="card rv"><div class="ic">👃</div><h3>Nose, septum &amp; sinus</h3><p>Septoplasty for deviated nasal septum, functional endoscopic sinus surgery (FESS), nasal polyps and allergy–rhinitis care.</p></article>
+<article class="card rv"><div class="ic">🔭</div><h3>Nasal endoscopy</h3><p>Endoscopic examination of the nose and sinuses — listed among the hospital's diagnostic services.</p></article>
+<article class="card rv"><div class="ic">🎧</div><h3>Hearing tests</h3><p>Audiometry, audiological tests and otoacoustic emissions, plus digital hearing-aid trial &amp; fitting as listed on JustDial.</p></article>
+<article class="card rv"><div class="ic">🩺</div><h3>Head &amp; neck surgery</h3><p>Advanced ENT and head &amp; neck surgery, including head &amp; neck oncology — backed by fellowship training at GCRI, Ahmedabad.</p></article>
+<article class="card rv"><div class="ic">😴</div><h3>Throat, voice &amp; sleep</h3><p>Throat and voice-box care including micro-laryngoscopic surgery, snoring and sleep-disorder treatments as listed.</p></article>
+</div>
+</div></section>
+
+<section style="padding:70px 0"><div class="doc" id="doctor"><div class="wrap"><div class="doc-grid">
+<div class="rv">
+<span class="eyebrow">Your doctor</span>
+<h2>Dr. Jay Dave</h2>
+<p class="qual">MS (ENT), MBBS · ENT / Otorhinolaryngologist · Head &amp; Neck Surgeon</p>
+<p>Practo lists 16 years of overall experience for Dr. Dave. His training includes a fellowship in head &amp; neck onco surgery at the Gujarat Cancer Research Institute (GCRI), Ahmedabad, and a fellowship at the Madras ENT Research Foundation (MERF) under Padma Shri Dr. Mohan Kameswaran.</p>
+<p>Patients on Practo describe meticulous study of the patient and disease, clear explanation, and careful surgery — including septoplasty and ear surgery experiences shared in verified patient stories.</p>
+<div class="hero-cta"><a class="btn" href="#book">Book with Dr. Dave</a><a class="btn ghost" href="https://wa.me/919998368890" target="_blank" rel="noopener">WhatsApp the hospital</a></div>
+</div>
+<div class="cred rv">
+<div><b>MS (ENT) — Saurashtra University, 2013</b><span>MBBS, 2009 · as listed on Practo / JustDial</span></div>
+<div><b>Fellowship — Head &amp; Neck Onco Surgery, GCRI</b><span>Gujarat Cancer Research Institute, Ahmedabad (Dec 2012)</span></div>
+<div><b>Fellowship — Madras ENT Research Foundation</b><span>MERF, under Padma Shri Dr. Mohan Kameswaran (May 2012)</span></div>
+<div><b>Registration G-20284</b><span>Gujarat Medical Council, 2013 · Member, AOI &amp; IMA</span></div>
+<div><b>4.8 ★ · 56 JustDial ratings</b><span>100% recommendation from 18 patients on Practo</span></div>
+</div>
+</div></div></div></section>
+
+<section id="visit" style="padding-top:10px"><div class="wrap">
+<div class="sec-head rv"><span class="eyebrow">Timings &amp; location</span><h2>Plan your visit</h2></div>
+<div class="visit-grid">
+<div class="panel rv"><h3>🕙 Consultation hours</h3>
+<ul class="hours">
+<li><span>Monday – Friday</span><b>10:30 AM – 1:00 PM<br>5:00 – 7:30 PM</b></li>
+<li><span>Saturday</span><b>10:30 AM – 1:00 PM</b></li>
+<li><span>Sunday</span><b>Closed</b></li>
+<li><span>Consultation fee (listed)</span><b>₹600</b></li>
+<li><span>Payment modes (listed)</span><b>Cash · UPI · Net banking · Online</b></li>
+</ul>
+<p class="caption">Hours and fee as listed on Practo / JustDial — please confirm on call, as schedules can change.</p></div>
+<div class="panel rv"><h3>📍 Find us</h3>
+<p class="addr"><b>Shreyan ENT Hospital</b><br>211, The Emporio, 2nd Floor, above Croma,<br>Opp. PVR Cinemas, 4D Square Mall,<br>Visat, Sarkhej–Gandhinagar Highway,<br>Motera, Ahmedabad — 382424</p>
+<p class="addr" style="margin-top:14px">📞 <a href="tel:+919998368890"><b>+91 99983 68890</b></a></p>
+<a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Shreyan+ENT+Hospital+The+Emporio+Motera+Ahmedabad" target="_blank" rel="noopener">Open in Google Maps →</a>
+</div>
+</div>
+</div></section>
+
+<section class="faq" id="faq" style="padding-top:0"><div class="wrap">
+<div class="sec-head rv"><span class="eyebrow">FAQ</span><h2>Before you come in</h2></div>
+<details class="rv"><summary>Where exactly is Shreyan ENT Hospital?</summary><p>211, The Emporio, 2nd floor, above Croma, opposite PVR Cinemas at 4D Square Mall, Visat, on the Sarkhej–Gandhinagar Highway, Motera, Ahmedabad.</p></details>
+<details class="rv"><summary>What are the consultation timings?</summary><p>Monday to Friday, 10:30 AM–1:00 PM and 5:00–7:30 PM; Saturday 10:30 AM–1:00 PM; Sunday closed, as listed on Practo and JustDial. Please call +91 99983 68890 to confirm before visiting.</p></details>
+<details class="rv"><summary>What is the consultation fee?</summary><p>Practo and JustDial list ₹600. Fees can change, so confirm when you book.</p></details>
+<details class="rv"><summary>Which problems does Dr. Jay Dave treat?</summary><p>ENT conditions broadly — ear, nose, sinus and throat problems — plus head &amp; neck surgery and oncology, and otology/neurotology. Listed services include septoplasty, FESS, nasal endoscopy, audiometry and ear surgery.</p></details>
+<details class="rv"><summary>How do I book an appointment?</summary><p>Call or WhatsApp +91 99983 68890 during consultation hours, or use the sample request form below — it opens WhatsApp with your details pre-filled.</p></details>
+</div></section>
+
+<div class="book" id="book"><div class="wrap"><div class="book-grid">
+<div class="rv"><span class="eyebrow">Appointment</span>
+<h2 style="margin-top:16px">Request a consultation</h2>
+<p>Tell us what's troubling your ear, nose or throat. This sample form opens WhatsApp with your message ready to send to +91 99983 68890 — no data is stored on this page.</p>
+<p style="margin-top:16px">Prefer to talk? <a href="tel:+919998368890" style="font-weight:800;color:#fff;text-decoration:underline">Call +91 99983 68890</a></p></div>
+<form class="rv" id="appt">
+<label for="nm">Your name</label><input id="nm" required placeholder="Full name" autocomplete="name">
+<label for="ph">Mobile number</label><input id="ph" required inputmode="tel" placeholder="10-digit mobile" autocomplete="tel">
+<label for="sv">Reason for visit</label>
+<select id="sv"><option>Ear problem / hearing</option><option>Nose / sinus / septum</option><option>Throat / voice</option><option>Head &amp; neck concern</option><option>Hearing test</option><option>Other ENT concern</option></select>
+<label for="dt">Preferred day</label><input id="dt" type="date">
+<label for="msg">Anything we should know? (optional)</label><textarea id="msg" rows="3" placeholder="Symptoms, previous reports, etc."></textarea>
+<button class="btn" type="submit" style="width:100%;justify-content:center">Send request on WhatsApp</button>
+<p class="form-note">Sample front-end form — opens WhatsApp; nothing is submitted to a server.</p>
+</form>
+</div></div></div>
+</main>
+
+<footer><div class="wrap">
+<div class="foot">
+<div><b>Shreyan ENT Hospital</b><br>211, The Emporio, above Croma, Opp. 4D Square Mall,<br>Visat, Motera, Ahmedabad — 382424<br><a href="tel:+919998368890">+91 99983 68890</a></div>
+<div><b>Hours</b><br>Mon–Fri 10:30 AM–1 PM · 5–7:30 PM<br>Saturday 10:30 AM–1 PM · Sunday closed</div>
+<div><b>Quick links</b><br><a href="#services">Services</a> · <a href="#doctor">Doctor</a> · <a href="#book">Book</a></div>
+</div>
+<p class="sample-note">This is a <b>sample website concept by KILN. — Creative + Technology Studio</b>, created for presentation purposes. It is not the official website of Shreyan ENT Hospital. Facts shown are sourced from public listings (Practo, JustDial) — please confirm timings and fees with the hospital.</p>
+</div></footer>
+
+<div class="floaters">
+<a class="f-book" href="#book" aria-label="Book an appointment" title="Book"><svg viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 16H5V10h14v10zM5 8V6h14v2H5z"/></svg></a>
+<a class="f-wa" href="https://wa.me/919998368890" target="_blank" rel="noopener" aria-label="WhatsApp Shreyan ENT Hospital" title="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg></a>
+<a class="f-call" href="tel:+919998368890" aria-label="Call Shreyan ENT Hospital" title="Call"><svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></a>
+</div>
+
+<script>
+document.documentElement.classList.add('js');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+document.getElementById('appt').addEventListener('submit',function(ev){
+ev.preventDefault();
+var t='Hello Shreyan ENT Hospital, I would like an appointment.%0AName: '+encodeURIComponent(document.getElementById('nm').value)+'%0AMobile: '+encodeURIComponent(document.getElementById('ph').value)+'%0AReason: '+encodeURIComponent(document.getElementById('sv').value)+'%0APreferred day: '+encodeURIComponent(document.getElementById('dt').value||'Flexible')+'%0ANote: '+encodeURIComponent(document.getElementById('msg').value||'-');
+window.open('https://wa.me/919998368890?text='+t,'_blank');
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ruparel ENT Hospital, Bopal — Sample Website Concept by KILN.</title>
+<meta name="description" content="Sample website concept for Ruparel ENT Hospital, Bopal, Ahmedabad — ear, nose and throat care for infants and adults, 24x7 emergency.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,900;1,9..144,500;1,9..144,900&family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#fff7e8;--paper2:#ffefcf;--ink:#17110a;--amber:#d97706;--amber2:#f59e0b;--deep:#8a4b00;--line:#17110a;--mut:#5c4a33}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Archivo,system-ui,sans-serif;line-height:1.55;overflow-x:hidden}
+::selection{background:var(--amber2)}img{max-width:100%;display:block}a{color:inherit}
+.mono{font-family:"IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.14em;font-size:.68rem;font-weight:600}
+.wrap{max-width:1240px;margin:auto;padding:0 clamp(18px,4vw,48px)}
+.sample{background:var(--ink);color:#ffe9bd;text-align:center;padding:9px 16px;font-size:.78rem;font-weight:600;letter-spacing:.02em}
+.sample b{color:var(--amber2)}
+header{position:sticky;top:0;z-index:50;background:rgba(255,247,232,.94);backdrop-filter:blur(10px);border-bottom:2px solid var(--ink)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0}
+.logo{font-family:Fraunces,serif;font-weight:900;font-size:1.35rem;line-height:.95;text-decoration:none}.logo span{color:var(--amber);font-style:italic}
+.nav nav{display:flex;gap:22px}.nav nav a{text-decoration:none;font-size:.82rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.nav nav a:hover{color:var(--amber)}
+.callbtn{background:var(--ink);color:var(--paper);padding:11px 18px;border-radius:999px;text-decoration:none;font-weight:800;font-size:.85rem;white-space:nowrap}
+.callbtn:hover{background:var(--amber)}
+/* masthead */
+.mast{padding:clamp(28px,5vw,56px) 0 0}
+.issue{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:4px solid var(--ink);border-bottom:1px solid var(--ink);padding:10px 0}
+h1{font-family:Fraunces,serif;font-weight:900;font-size:clamp(3.2rem,10.5vw,9.2rem);line-height:.88;letter-spacing:-.02em;margin:26px 0 8px;text-transform:uppercase}
+h1 em{color:var(--amber);font-weight:900}
+.dek{display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(20px,4vw,56px);align-items:end;padding:18px 0 30px;border-bottom:2px solid var(--ink)}
+.dek p{font-family:Fraunces,serif;font-size:clamp(1.25rem,2.4vw,1.8rem);line-height:1.3;margin:0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--ink)}
+.stat{padding:16px;border-right:1px solid var(--ink);background:#fffdf6}.stat:last-child{border:0;background:var(--amber2)}
+.stat b{font-family:Fraunces,serif;font-size:clamp(1.7rem,3.4vw,2.6rem);display:block;line-height:1}
+.stat small{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--mut)}.stat:last-child small{color:var(--ink)}
+.hero-grid{display:grid;grid-template-columns:1.65fr 1fr;gap:0;border:2px solid var(--ink);border-top:0;margin-bottom:0}
+.hero-grid figure{margin:0;position:relative;overflow:hidden;min-height:420px;background:var(--paper2)}
+.hero-grid figure img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;filter:saturate(.92) contrast(1.03)}
+figcaption{position:absolute;left:0;bottom:0;background:var(--paper);border-top:2px solid var(--ink);border-right:2px solid var(--ink);padding:8px 12px;font-size:.72rem;font-weight:600;z-index:2}
+.side{border-left:2px solid var(--ink);padding:clamp(20px,3vw,34px);background:#fffdf6;display:flex;flex-direction:column;gap:16px}
+.side h2{font-family:Fraunces,serif;font-size:clamp(1.8rem,3vw,2.5rem);line-height:1.05;margin:0}
+.btn{display:inline-block;background:var(--amber);color:#fff;text-decoration:none;font-weight:800;padding:15px 22px;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);transition:.2s;text-align:center}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:5px 5px 0 var(--amber2)}
+.ticker{overflow:hidden;background:var(--amber2);border-block:2px solid var(--ink);margin-top:34px;padding:10px 0}
+.ticker div{display:flex;gap:38px;white-space:nowrap;width:max-content;animation:tick 26s linear infinite;font-family:Fraunces,serif;font-weight:900;text-transform:uppercase;font-size:1.05rem}
+@keyframes tick{to{transform:translateX(-50%)}}
+section{padding:clamp(54px,8vw,96px) 0}
+.sec-head{display:flex;align-items:baseline;gap:18px;border-top:4px solid var(--ink);padding-top:14px;margin-bottom:34px;flex-wrap:wrap}
+.sec-head .no{font-family:"IBM Plex Mono",monospace;color:var(--amber);font-weight:600}
+.sec-head h2{font-family:Fraunces,serif;font-size:clamp(2.3rem,5.5vw,4.4rem);line-height:.95;margin:0;text-transform:uppercase}
+.sec-head h2 em{color:var(--amber)}
+.cols{columns:3;column-gap:38px;column-rule:1px solid #d8c49a;font-size:1.02rem}
+.cols p{margin:0 0 1em}.cols p:first-child::first-letter{font-family:Fraunces,serif;font-weight:900;font-size:3.6em;float:left;line-height:.78;padding:6px 10px 0 0;color:var(--amber)}
+.pull{font-family:Fraunces,serif;font-size:clamp(1.7rem,3.6vw,2.8rem);line-height:1.15;font-style:italic;border-block:2px solid var(--ink);padding:26px 0;margin:40px 0 0}
+.pull b{color:var(--amber);font-style:normal}
+/* services index */
+.index{border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:70px 1fr 1.2fr 44px;gap:20px;align-items:center;padding:24px 8px;border-bottom:1px solid var(--ink);text-decoration:none;transition:.25s}
+.row:hover{background:var(--ink);color:var(--paper);padding-left:20px}
+.row .n{font-family:"IBM Plex Mono",monospace;color:var(--amber);font-weight:600}
+.row h3{font-family:Fraunces,serif;font-size:clamp(1.45rem,3vw,2.2rem);margin:0;line-height:1.05}
+.row p{margin:0;color:var(--mut);font-size:.95rem}.row:hover p{color:#e8d9ba}
+.row .arr{font-size:1.6rem;text-align:right}
+/* doctors */
+.docs{display:grid;grid-template-columns:1fr 1fr;gap:0;border:2px solid var(--ink)}
+.doc{padding:clamp(24px,4vw,44px);background:#fffdf6}.doc+.doc{border-left:2px solid var(--ink);background:var(--paper2)}
+.doc .initial{font-family:Fraunces,serif;font-weight:900;font-style:italic;font-size:5.5rem;line-height:.9;color:var(--amber)}
+.doc h3{font-family:Fraunces,serif;font-size:clamp(1.9rem,3.6vw,2.9rem);margin:12px 0 4px;line-height:1}
+.doc ul{padding-left:18px;color:var(--mut)}
+.fee{display:inline-block;border:1.5px solid var(--ink);padding:7px 12px;font-weight:800;font-size:.82rem;background:var(--paper)}
+/* emergency */
+.emerg{background:var(--ink);color:var(--paper)}
+.emerg .sec-head{border-color:var(--amber2)}.emerg .sec-head h2 em{color:var(--amber2)}
+.emerg-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(24px,5vw,64px);align-items:center}
+.big24{font-family:Fraunces,serif;font-weight:900;font-size:clamp(6rem,17vw,14rem);line-height:.85;color:var(--amber2)}
+.emerg p{color:#e8d9ba;font-size:1.08rem}
+.emerg img{border:2px solid var(--amber2);width:100%;height:380px;object-fit:cover}
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:0;border:2px solid var(--ink)}
+.visit>div{padding:clamp(24px,4vw,42px)}.visit>div+div{border-left:2px solid var(--ink);background:#fffdf6}
+.visit h3{font-family:Fraunces,serif;font-size:2rem;margin:0 0 14px}
+.hours{width:100%;border-collapse:collapse}.hours td{padding:9px 0;border-bottom:1px dotted #b49b6b}.hours td:last-child{text-align:right;font-weight:700}
+.note{font-size:.85rem;color:var(--mut)}
+/* faq + form */
+.faq details{border-bottom:1.5px solid var(--ink);padding:4px 0}
+.faq summary{cursor:pointer;font-family:Fraunces,serif;font-size:clamp(1.2rem,2.4vw,1.6rem);font-weight:600;padding:16px 0;list-style:none}
+.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";float:right;color:var(--amber);font-weight:900}
+.faq details[open] summary::after{content:"–"}.faq p{color:var(--mut);max-width:760px}
+.formwrap{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(26px,5vw,64px)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{font-size:.75rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;display:grid;gap:7px}
+input,select,textarea{font:inherit;padding:14px;border:2px solid var(--ink);background:#fffdf6;border-radius:0;width:100%}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--amber2);outline-offset:1px}
+.full{grid-column:1/-1}button.btn{cursor:pointer;font:inherit}
+.confirm{display:none;border:2px solid var(--ink);background:var(--paper2);padding:22px;box-shadow:6px 6px 0 var(--amber)}
+.confirm.show{display:block}
+footer{background:var(--ink);color:#e8d9ba;padding:56px 0 110px}
+footer .flogo{font-family:Fraunces,serif;font-size:clamp(2.4rem,6vw,4.6rem);font-weight:900;color:var(--paper);line-height:.95;text-transform:uppercase}
+footer a{color:var(--amber2)}
+.footgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:34px;margin-top:30px;border-top:1px solid #57452a;padding-top:28px;font-size:.92rem}
+/* floating */
+.floats{position:fixed;right:16px;bottom:16px;z-index:80;display:flex;flex-direction:column;gap:10px}
+.floats a{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;text-decoration:none;border:2px solid var(--ink);box-shadow:3px 3px 0 rgba(23,17,10,.85);font-size:.58rem;font-weight:800;text-transform:uppercase;letter-spacing:.03em;text-align:center;line-height:1.05}
+.floats svg{width:21px;height:21px;fill:currentColor}
+.f-book{background:var(--amber);color:#fff}.f-wa{background:#22a35a;color:#fff}.f-call{background:var(--paper);color:var(--ink)}
+.floats a:hover{transform:translateY(-2px)}
+.reveal{transition:opacity .8s ease,transform .8s ease}
+.js .reveal{opacity:0;transform:translateY(26px)}.js .reveal.in{opacity:1;transform:none}
+@media(max-width:900px){.nav nav{display:none}.dek,.hero-grid,.docs,.emerg-grid,.visit,.formwrap{grid-template-columns:1fr}
+.side,.doc+.doc,.visit>div+div{border-left:0;border-top:2px solid var(--ink)}.cols{columns:1}
+.hero-grid figure{min-height:300px}.row{grid-template-columns:44px 1fr 30px}.row p{grid-column:2}.footgrid{grid-template-columns:1fr}
+form{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr 1fr}.stat{padding:11px}.stat b{font-size:1.35rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ticker div{animation:none}.reveal{transition:none}.js .reveal{opacity:1;transform:none}}
+</style></head>
+<body>
+<div class="sample">Sample website concept by <b>KILN. — Creative + Technology Studio</b>. Not the official website.</div>
+<header><div class="wrap nav">
+<a class="logo" href="#top">Ruparel <span>ENT</span> Hospital</a>
+<nav aria-label="Main"><a href="#about">About</a><a href="#services">Services</a><a href="#doctors">Doctors</a><a href="#emergency">24×7</a><a href="#visit">Visit</a><a href="#faq">FAQ</a></nav>
+<a class="callbtn" href="tel:+918160622443">Call +91 81606 22443</a>
+</div></header>
+
+<main id="top" class="wrap">
+<div class="mast">
+<div class="issue mono"><span>Bopal · Ahmedabad</span><span>Ear — Nose — Throat</span><span>Vol. 01 · The Bopal Issue</span><span>Est. 2022*</span></div>
+<h1>Ruparel<br><em>ENT</em> Hospital</h1>
+<div class="dek">
+<p>Where care meets precision — specialist ear, nose &amp; throat care for infants and adults, at the Bopal–Ambli junction.</p>
+<div class="stats" aria-label="Hospital facts">
+<div class="stat"><b>5.0★</b><small>Google rating</small></div>
+<div class="stat"><b>1,312</b><small>Google reviews†</small></div>
+<div class="stat"><b>24×7</b><small>Emergency ENT</small></div>
+</div></div>
+<div class="hero-grid">
+<figure><img src="https://files.kivihealth.com/cache/profile_pic/20230212141638_12575.jpg" alt="Ruparel ENT Hospital photo from its KiViHealth listing" onerror="this.remove()">
+<figcaption>From the hospital's public listing — Amrapali Axiom, Bopal–Ambli Junction</figcaption></figure>
+<aside class="side">
+<span class="mono" style="color:var(--amber)">The lead story</span>
+<h2>A 5-star reputation deserves a front page.</h2>
+<p style="color:var(--mut);margin:0">Diagnosis and treatment of ENT disorders in infants and adults — with or without surgery — including an operating theatre with microscope, as shown on the hospital's own Instagram.</p>
+<a class="btn" href="#book">Book an appointment</a>
+<a class="btn ghost" href="https://wa.me/918160622443" target="_blank" rel="noopener">WhatsApp the hospital</a>
+<span class="note">† Google rating/reviews via HealthFinder, as of October 2026. *Established 2022 per JustDial/LinkedIn listings.</span>
+</aside></div>
+</div>
+</main>
+<div class="ticker" aria-hidden="true"><div><span>Ear ✦ Nose ✦ Throat ✦ Sinus ✦ Allergy ✦ Tonsil &amp; Adenoid ✦ 24×7 Emergency ✦ Bopal ✦&nbsp;</span><span>Ear ✦ Nose ✦ Throat ✦ Sinus ✦ Allergy ✦ Tonsil &amp; Adenoid ✦ 24×7 Emergency ✦ Bopal ✦&nbsp;</span></div></div>
+
+<main class="wrap">
+<section id="about" class="reveal">
+<div class="sec-head"><span class="no">01 / About</span><h2>The <em>Bopal</em> ENT address</h2></div>
+<div class="cols">
+<p>Ruparel ENT Hospital is a medical centre in Bopal, Ahmedabad that specialises in the diagnosis and treatment of ENT medical disorders in both infants and adults, with or without surgery. Its listings describe a focus across the ear, nose, throat, paranasal sinuses, mouth, neck and thyroid.</p>
+<p>The hospital sits on the first floor of Amrapali Axiom at the Bopal–Ambli junction on Sardar Patel Ring Road, below Vakil Saheb Bridge — an easy landmark for patients coming from Bopal, South Bopal, Ambli and the Ring Road corridor.</p>
+<p>Public listings categorise the hospital under ENT specialists, allergists and otolaryngology, and Google lists it as open 24 hours. Its own Instagram shows the illuminated “24×7 Emergency” signage outside and an operating theatre equipped with a surgical microscope inside.</p>
+<p>That combination — round-the-clock emergency cover, surgical facilities and a 5.0-star Google rating across 1,312 reviews (via HealthFinder, October 2026) — is the story this sample website is designed to tell properly.</p>
+</div>
+<p class="pull">“Welcome to Ruparel ENT Hospital — <b>where care meets precision.</b>”<br><span class="mono" style="font-style:normal">— The hospital's own Instagram, @ruparel_ent_hospital</span></p>
+</section>
+
+<section id="services" class="reveal" style="padding-top:0">
+<div class="sec-head"><span class="no">02 / Services</span><h2>Inside <em>this issue</em></h2></div>
+<p class="note" style="margin:-14px 0 22px">Care areas below reflect the hospital's public listings and procedures referenced in its patient reviews. Confirm availability for your case when booking.</p>
+<div class="index">
+<a class="row" href="#book"><span class="n">p.01</span><h3>Ear care &amp; ear surgery</h3><p>Medical and surgical ear care, including procedures referenced in patient reviews and an OT with operating microscope.</p><span class="arr">→</span></a>
+<a class="row" href="#book"><span class="n">p.02</span><h3>Nose, sinus &amp; septoplasty</h3><p>Care for nasal blockage, deviated septum (DNS), rhinitis and sinus complaints — septoplasty referenced in reviews.</p><span class="arr">→</span></a>
+<a class="row" href="#book"><span class="n">p.03</span><h3>Throat, tonsil &amp; adenoid</h3><p>Throat care for adults and children, including tonsil–adenoid operations referenced in patient reviews.</p><span class="arr">→</span></a>
+<a class="row" href="#book"><span class="n">p.04</span><h3>Allergy care</h3><p>Listed as an allergist / otolaryngology clinic — for sneezing, watering eyes and allergic rhinitis.</p><span class="arr">→</span></a>
+<a class="row" href="#book"><span class="n">p.05</span><h3>Head, neck &amp; thyroid</h3><p>Listing-described focus includes disorders of the mouth, neck and thyroid alongside ENT care.</p><span class="arr">→</span></a>
+<a class="row" href="#book"><span class="n">p.06</span><h3>Infant &amp; adult ENT</h3><p>ENT diagnosis and treatment for both infants and adults, with or without surgery.</p><span class="arr">→</span></a>
+</div>
+</section>
+
+<section id="doctors" class="reveal" style="padding-top:0">
+<div class="sec-head"><span class="no">03 / Doctors</span><h2>The <em>bylines</em></h2></div>
+<div class="docs">
+<article class="doc"><div class="initial">M.</div><span class="mono" style="color:var(--amber)">ENT Specialist</span>
+<h3>Dr. Mohit Ruparel</h3><p><strong>MBBS, MS (ENT / Oto-Rhino-Laryngology)</strong></p>
+<ul><li>Named doctor on the hospital's Instagram (@ruparel_ent_hospital)</li><li>Medical + surgical ENT care for infants and adults</li></ul>
+<span class="fee">Directory-listed fee ₹500 — confirm when booking</span></article>
+<article class="doc"><div class="initial">B.</div><span class="mono" style="color:var(--amber)">ENT Specialist</span>
+<h3>Dr. B. N. Ruparel</h3><p><strong>ENT Specialist</strong> (as listed on KiViHealth)</p>
+<ul><li>Listed alongside Dr. Mohit Ruparel on the hospital's directory profile</li><li>Consultation at the Bopal hospital</li></ul>
+<span class="fee">Directory-listed fee ₹500 — confirm when booking</span></article>
+</div>
+<p class="note" style="margin-top:14px">Doctor rosters and OPD days can change — please call <a href="tel:+918160622443">+91 81606 22443</a> to confirm who is consulting when you plan to visit.</p>
+</section>
+</main>
+
+<section id="emergency" class="emerg reveal"><div class="wrap">
+<div class="sec-head"><span class="no">04 / Emergency</span><h2>Open when <em>it matters</em></h2></div>
+<div class="emerg-grid">
+<div><div class="big24">24×7</div>
+<p>The hospital's own signage reads “24×7 Emergency”, and Google lists Ruparel ENT Hospital as open 24 hours, every day of the week. For an urgent ear, nose or throat problem — severe pain, bleeding, a foreign body, sudden hearing change — call first so the team can guide you.</p>
+<p><a class="btn" href="tel:+918160622443">Call +91 81606 22443 now</a></p>
+</div>
+<img src="https://images.unsplash.com/photo-1551076805-e1869033e561?q=80&w=1400&auto=format&fit=crop" alt="Illustrative photo of an operating theatre team at work" loading="lazy" onerror="this.remove()">
+</div>
+<p class="note" style="color:#c9b489">Illustrative operating-theatre photo (Unsplash). The hospital's actual OT with microscope is shown on its Instagram, @ruparel_ent_hospital. In a life-threatening emergency, call 112 / 108 first.</p>
+</div></section>
+
+<main class="wrap">
+<section id="visit" class="reveal">
+<div class="sec-head"><span class="no">05 / Visit</span><h2>Find <em>the clinic</em></h2></div>
+<div class="visit">
+<div><h3>Address</h3>
+<p><strong>Ruparel ENT Hospital</strong><br>28, 29, 1st Floor, Amrapali Axiom,<br>Bopal–Ambli Junction, Sardar Patel Ring Rd,<br>Below Vakil Saheb Bridge, Bopal,<br>Ahmedabad, Gujarat 380058</p>
+<p><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Ruparel+ENT+Hospital+Amrapali+Axiom+Bopal+Ahmedabad+380058" target="_blank" rel="noopener">Open in Google Maps →</a></p>
+<p class="note">Phone / WhatsApp: <a href="tel:+918160622443"><strong>+91 81606 22443</strong></a><br>Instagram: <a href="https://www.instagram.com/p/DMIipZzJzOy/" target="_blank" rel="noopener">@ruparel_ent_hospital</a></p></div>
+<div><h3>Hours</h3>
+<table class="hours">
+<tr><td>Monday – Sunday</td><td>Open 24 hours*</td></tr>
+<tr><td>Emergency ENT</td><td>24×7</td></tr>
+<tr><td>OPD / consultation</td><td>Call to confirm</td></tr>
+</table>
+<p class="note">*As listed on Google via HealthFinder. OPD and doctor consultation hours can differ from emergency hours, and directory timings vary — please call +91 81606 22443 to confirm before travelling.</p></div>
+</div>
+</section>
+
+<section id="faq" class="faq reveal" style="padding-top:0">
+<div class="sec-head"><span class="no">06 / FAQ</span><h2>Questions, <em>answered</em></h2></div>
+<details><summary>Is Ruparel ENT Hospital really open 24 hours?</summary><p>Google lists the hospital as open 24 hours every day, and its signage advertises 24×7 emergency ENT care. Doctor OPD hours may differ — call +91 81606 22443 to confirm.</p></details>
+<details><summary>Where exactly is the hospital?</summary><p>28, 29, 1st Floor, Amrapali Axiom, at the Bopal–Ambli junction on Sardar Patel Ring Road, below Vakil Saheb Bridge, Bopal, Ahmedabad 380058.</p></details>
+<details><summary>Which doctors consult here?</summary><p>Directory listings name Dr. Mohit Ruparel, MBBS, MS (ENT/Oto-Rhino-Laryngology), and Dr. B. N. Ruparel, ENT Specialist. Confirm the day's roster when booking.</p></details>
+<details><summary>Do you treat children as well as adults?</summary><p>Yes — the hospital's listing describes diagnosis and treatment of ENT disorders in both infants and adults, with or without surgery.</p></details>
+<details><summary>How do I book an appointment?</summary><p>Call or WhatsApp +91 81606 22443, or use the sample booking form below. Directory listings show a ₹500 consultation fee — please confirm the current fee when booking.</p></details>
+</section>
+
+<section id="book" class="reveal" style="padding-top:0">
+<div class="sec-head"><span class="no">07 / Book</span><h2>Request an <em>appointment</em></h2></div>
+<div class="formwrap">
+<div><p style="font-family:Fraunces,serif;font-size:1.5rem;line-height:1.3;margin-top:0">Tell the hospital what's bothering your ear, nose or throat — and when you'd like to come in.</p>
+<p class="note">This is a front-end sample form: it does not send or store your details. On the live website, this request would go straight to the hospital. For a real appointment today, call or WhatsApp <a href="https://wa.me/918160622443" target="_blank" rel="noopener">+91 81606 22443</a>.</p></div>
+<div>
+<form id="appt" novalidate>
+<label>Your name<input name="name" required autocomplete="name" placeholder="Full name"></label>
+<label>Phone<input name="phone" required type="tel" autocomplete="tel" placeholder="+91 …"></label>
+<label>Concern<select name="concern"><option>Ear</option><option>Nose / sinus</option><option>Throat / tonsil</option><option>Allergy</option><option>Child ENT</option><option>Other / not sure</option></select></label>
+<label>Preferred date<input name="date" type="date"></label>
+<label class="full">Anything the doctor should know?<textarea name="msg" rows="3" placeholder="Symptoms, since when, reports you have…"></textarea></label>
+<button class="btn full" type="submit">Request appointment →</button>
+</form>
+<div class="confirm" id="confirm" role="status"></div>
+</div></div>
+</section>
+</main>
+
+<footer><div class="wrap">
+<div class="flogo">Ruparel <span style="color:var(--amber2);font-style:italic">ENT</span> Hospital</div>
+<div class="footgrid">
+<div><span class="mono" style="color:var(--amber2)">Colophon</span><p>Sample website concept by <strong>KILN. — Creative + Technology Studio</strong>. Not the official website. Facts sourced from public listings (HealthFinder, KiViHealth, JustDial) and the hospital's Instagram; ratings as of October 2026. Please confirm timings, fees and doctor availability with the hospital.</p></div>
+<div><span class="mono" style="color:var(--amber2)">Contact</span><p>28, 29, 1st Floor, Amrapali Axiom, Bopal–Ambli Junction, S.P. Ring Rd, Bopal, Ahmedabad 380058<br><a href="tel:+918160622443">+91 81606 22443</a></p></div>
+<div><span class="mono" style="color:var(--amber2)">Index</span><p><a href="#about">About</a> · <a href="#services">Services</a> · <a href="#doctors">Doctors</a> · <a href="#emergency">24×7 Emergency</a> · <a href="#book">Book</a></p></div>
+</div></div></footer>
+
+<div class="floats" aria-label="Quick actions">
+<a class="f-book" href="#book" aria-label="Book an appointment">Book</a>
+<a class="f-wa" href="https://wa.me/918160622443" target="_blank" rel="noopener" aria-label="WhatsApp Ruparel ENT Hospital"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.04 21.79h-.01a9.77 9.77 0 0 1-4.99-1.37l-.36-.21-3.71.97 1-3.62-.24-.37a9.75 9.75 0 1 1 8.31 4.6m8.3-18.07A11.8 11.8 0 0 0 12.04.2C5.5.2.18 5.52.18 12.06c0 2.09.55 4.13 1.59 5.93L.08 24l6.15-1.61a11.83 11.83 0 0 0 5.8 1.48h.01c6.54 0 11.86-5.32 11.86-11.86 0-3.17-1.24-6.15-3.56-8.39"/></svg></a>
+<a class="f-call" href="tel:+918160622443" aria-label="Call Ruparel ENT Hospital"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.4 21 3 13.6 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2Z"/></svg></a>
+</div>
+<script>
+document.documentElement.classList.add('js');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.getElementById('appt').addEventListener('submit',function(ev){
+ ev.preventDefault();
+ const f=new FormData(this),name=(f.get('name')||'').toString().trim(),phone=(f.get('phone')||'').toString().trim();
+ const box=document.getElementById('confirm');
+ if(!name||phone.replace(/\D/g,'').length<10){box.className='confirm show';box.innerHTML='<strong>Almost there.</strong> Please add your name and a valid 10-digit phone number.';return;}
+ const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ box.className='confirm show';
+ box.innerHTML='<strong>Thank you, '+esc(name)+'.</strong> Your sample appointment request ('+esc(f.get('concern'))+(f.get('date')?', '+esc(f.get('date')):'')+') is noted on this page only — nothing was sent. To confirm a real slot, call or WhatsApp <a href="https://wa.me/918160622443" target="_blank" rel="noopener">+91 81606 22443</a>.';
+ box.scrollIntoView({behavior:'smooth',block:'nearest'});
+});
+</script>
+</body></html>

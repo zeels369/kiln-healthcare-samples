@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shresh Dental and Implant Clinic — Nikol, Ahmedabad</title>
+<meta name="description" content="Shresh Dental and Implant Clinic, Nikol, Ahmedabad. Dental implants, root canal treatment, smile designing and complete oral care. Healthy Smile, Happy Life.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Fraunces:ital,opsz,wght@1,9..144,300;1,9..144,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cyan:#06b6d4; --cyan-deep:#0e7490; --cyan-soft:#ecfeff; --cyan-line:#cffafe;
+  --ink:#12303a; --muted:#5b7680; --line:#e2eef2; --white:#fff;
+  --max:1180px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.65;font-weight:400;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+::selection{background:var(--cyan-line)}
+
+/* reveal — only hidden when JS is present */
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s cubic-bezier(.22,1,.36,1)}
+.js .reveal.in{opacity:1;transform:none}
+.js .reveal.d1{transition-delay:.12s}.js .reveal.d2{transition-delay:.24s}.js .reveal.d3{transition-delay:.36s}
+
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(255,255,255,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:68px}
+.logo{display:flex;align-items:center;gap:12px;min-width:0}
+.logo-mark{width:36px;height:36px;flex:0 0 36px;border:1.5px solid var(--cyan);border-radius:50%;display:grid;place-items:center;color:var(--cyan-deep);font-weight:800;font-size:15px}
+.logo b{font-size:16px;letter-spacing:.02em;display:block;line-height:1.15;white-space:nowrap}
+.logo small{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);display:block}
+.nav-links{display:flex;gap:34px;font-size:13.5px;font-weight:600;color:var(--muted)}
+.nav-links a{position:relative;padding:4px 0}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;height:1.5px;width:0;background:var(--cyan);transition:width .35s ease}
+.nav-links a:hover{color:var(--ink)} .nav-links a:hover::after{width:100%}
+.nav-cta{border:1px solid var(--cyan);color:var(--cyan-deep);padding:9px 20px;border-radius:999px;font-size:13.5px;font-weight:700;transition:.3s;white-space:nowrap}
+.nav-cta:hover{background:var(--cyan);color:#fff}
+
+/* hero */
+.hero{padding:168px 0 90px;position:relative}
+.hero::before{content:"";position:absolute;top:-220px;right:-220px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,var(--cyan-soft) 0%,transparent 68%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:64px;align-items:center;position:relative}
+.eyebrow{display:flex;align-items:center;gap:14px;font-size:11.5px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--cyan-deep);margin-bottom:28px}
+.eyebrow::before{content:"";width:44px;height:1px;background:var(--cyan)}
+h1{font-size:clamp(44px,6.2vw,78px);line-height:1.04;font-weight:300;letter-spacing:-.02em}
+h1 em{font-family:'Fraunces',serif;font-style:italic;font-weight:300;color:var(--cyan-deep)}
+h1 strong{font-weight:800}
+.hero p.lead{margin:30px 0 38px;font-size:17.5px;color:var(--muted);max-width:520px;font-weight:400}
+.btn-row{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 30px;border-radius:999px;font-size:14.5px;font-weight:700;transition:.3s;border:1px solid transparent}
+.btn-solid{background:var(--cyan);color:#fff;box-shadow:0 14px 30px -12px rgba(6,182,212,.55)}
+.btn-solid:hover{background:var(--cyan-deep);transform:translateY(-2px)}
+.btn-ghost{border-color:var(--line);color:var(--ink);background:#fff}
+.btn-ghost:hover{border-color:var(--cyan);color:var(--cyan-deep)}
+.hero-meta{margin-top:46px;padding-top:26px;border-top:1px solid var(--line);display:flex;gap:44px;flex-wrap:wrap}
+.hero-meta div b{font-size:24px;font-weight:800;display:block;line-height:1.1}
+.hero-meta div b span{color:var(--cyan)}
+.hero-meta div small{font-size:12px;color:var(--muted);letter-spacing:.04em}
+.hero-img{position:relative}
+.hero-img .frame{border-radius:200px 200px 24px 24px;overflow:hidden;aspect-ratio:4/5.1;border:1px solid var(--cyan-line)}
+.hero-img .frame img{width:100%;height:112%;object-fit:cover;will-change:transform}
+.hero-img::after{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--cyan-line);border-radius:200px 200px 24px 24px;z-index:-1}
+.hero-badge{position:absolute;left:-26px;bottom:44px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px;box-shadow:0 24px 44px -24px rgba(18,48,58,.28);max-width:250px}
+.hero-badge b{font-size:14px;display:block}
+.hero-badge small{color:var(--muted);font-size:12.5px;line-height:1.45;display:block}
+.hero-badge .stars{color:var(--cyan);letter-spacing:3px;font-size:13px}
+.fig-note{font-size:11px;color:var(--muted);margin-top:26px;text-align:right}
+
+/* marquee */
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 0;overflow:hidden;white-space:nowrap}
+.marquee-track{display:inline-flex;gap:0;animation:scroll 34s linear infinite}
+.marquee span{font-size:13px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);padding:0 26px}
+.marquee span i{color:var(--cyan);font-style:normal;padding-right:52px}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding:110px 0}
+.sec-head{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:start;margin-bottom:60px}
+.sec-num{font-size:13px;font-weight:800;color:var(--cyan);border:1px solid var(--cyan-line);border-radius:50%;width:48px;height:48px;display:grid;place-items:center}
+.sec-head h2{font-size:clamp(32px,4.4vw,50px);font-weight:300;letter-spacing:-.015em;line-height:1.12}
+.sec-head h2 em{font-family:'Fraunces',serif;font-style:italic;color:var(--cyan-deep)}
+.sec-head p{color:var(--muted);max-width:560px;margin-top:14px;font-size:16px}
+
+/* about */
+.about{background:linear-gradient(180deg,#fff, var(--cyan-soft) 140%)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+.about-copy p{color:var(--muted);font-size:16.5px;margin-bottom:22px}
+.about-copy p b{color:var(--ink)}
+.about-points{margin-top:36px;border-top:1px solid var(--line)}
+.about-points li{list-style:none;display:flex;gap:16px;padding:18px 2px;border-bottom:1px solid var(--line);font-size:15px}
+.about-points li::before{content:"";flex:0 0 8px;width:8px;height:8px;border-radius:50%;background:var(--cyan);margin-top:9px}
+.about-points b{display:block}
+.about-points span{color:var(--muted);font-size:14px}
+.about-img{border-radius:24px;overflow:hidden;border:1px solid var(--cyan-line)}
+.about-img img{width:100%;aspect-ratio:4/3.1;object-fit:cover}
+.about-cap{font-size:12.5px;color:var(--muted);margin-top:14px;line-height:1.55}
+
+/* services — thin list rows */
+.svc{border-top:1px solid var(--line)}
+.svc-row{display:grid;grid-template-columns:70px 1fr 1.2fr auto;gap:28px;align-items:center;padding:34px 10px;border-bottom:1px solid var(--line);transition:background .35s,padding .35s}
+.svc-row:hover{background:var(--cyan-soft);padding-left:22px}
+.svc-row .n{font-size:13px;font-weight:800;color:var(--cyan)}
+.svc-row h3{font-size:22px;font-weight:700;letter-spacing:-.01em}
+.svc-row p{color:var(--muted);font-size:14.5px}
+.svc-row .arr{width:42px;height:42px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--cyan-deep);transition:.35s;flex:0 0 42px}
+.svc-row:hover .arr{background:var(--cyan);color:#fff;border-color:var(--cyan);transform:rotate(-45deg)}
+
+/* doctors */
+.doctors{background:var(--ink);color:#fff;border-radius:36px;margin:0 18px}
+.doctors .sec-head p{color:#a8c4cc}
+.doctors .sec-num{border-color:rgba(103,232,249,.35);color:#67e8f9}
+.doc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid rgba(255,255,255,.14)}
+.doc{padding:44px 34px 44px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.doc + .doc{padding-left:34px;border-left:1px solid rgba(255,255,255,.14)}
+.doc .initial{width:58px;height:58px;border-radius:50%;border:1px solid rgba(103,232,249,.5);color:#67e8f9;display:grid;place-items:center;font-weight:800;font-size:18px;margin-bottom:26px}
+.doc h3{font-size:21px;font-weight:700;line-height:1.3}
+.doc .role{color:#67e8f9;font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin:10px 0 16px}
+.doc p{color:#a8c4cc;font-size:14.5px}
+
+/* visit */
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px}
+.visit h3{font-size:15px;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan-deep);margin-bottom:24px}
+.hours{border-top:1px solid var(--line)}
+.hours li{list-style:none;display:flex;justify-content:space-between;gap:20px;padding:16px 2px;border-bottom:1px solid var(--line);font-size:15px}
+.hours li b{font-weight:700}
+.hours li span{color:var(--muted);text-align:right}
+.addr{font-size:19px;line-height:1.6;font-weight:500}
+.addr small{display:block;color:var(--muted);font-size:14px;margin-top:12px;font-weight:400}
+.visit .btn-row{margin-top:32px}
+
+/* faq */
+.faq{max-width:820px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:first-child{border-top:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 4px;font-size:17px;font-weight:700}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:24px;font-weight:300;color:var(--cyan);transition:transform .3s;flex:0 0 auto}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--muted);padding:0 4px 28px;max-width:680px;font-size:15px}
+
+/* booking */
+.book{background:linear-gradient(180deg,var(--cyan-soft),#fff)}
+.book-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}
+.book-side p{color:var(--muted);font-size:16px;max-width:420px}
+.book-side .phone-big{display:block;font-size:clamp(26px,3.4vw,36px);font-weight:800;letter-spacing:-.01em;margin:30px 0 6px;color:var(--ink)}
+.book-side .phone-big:hover{color:var(--cyan-deep)}
+form{background:#fff;border:1px solid var(--line);border-radius:24px;padding:40px;box-shadow:0 34px 60px -40px rgba(18,48,58,.3)}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.field{margin-bottom:18px}
+label{display:block;font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+input,select,textarea{width:100%;font:inherit;font-size:15px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;outline:none;transition:border .25s,box-shadow .25s}
+input:focus,select:focus,textarea:focus{border-color:var(--cyan);box-shadow:0 0 0 4px var(--cyan-soft)}
+textarea{resize:vertical;min-height:96px}
+form .btn{width:100%;justify-content:center;border:0;cursor:pointer;font-family:inherit}
+.form-note{font-size:12.5px;color:var(--muted);text-align:center;margin-top:16px}
+.confirm{display:none;background:var(--cyan-soft);border:1px solid var(--cyan-line);border-radius:16px;padding:24px;margin-top:22px}
+.confirm.show{display:block}
+.confirm b{color:var(--cyan-deep);display:block;margin-bottom:6px}
+.confirm p{font-size:14.5px;color:var(--muted)}
+
+/* footer */
+footer{border-top:1px solid var(--line);padding:64px 0 110px}
+.foot{display:flex;justify-content:space-between;gap:36px;flex-wrap:wrap}
+.foot b{font-size:17px}
+.foot p{color:var(--muted);font-size:14px;max-width:420px;margin-top:10px}
+.foot-links{display:flex;gap:28px;font-size:14px;font-weight:600;color:var(--muted);flex-wrap:wrap}
+.foot-links a:hover{color:var(--cyan-deep)}
+.foot-legal{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+
+/* floating buttons */
+.floaters{position:fixed;right:18px;bottom:18px;z-index:60;display:flex;flex-direction:column;gap:10px}
+.floaters a{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:#fff;border:1px solid var(--line);color:var(--cyan-deep);box-shadow:0 12px 26px -12px rgba(18,48,58,.35);transition:.3s;position:relative}
+.floaters a:hover{transform:translateY(-3px);background:var(--cyan);color:#fff;border-color:var(--cyan)}
+.floaters a.wa{color:#128c4b}.floaters a.wa:hover{background:#25d366;border-color:#25d366;color:#fff}
+.floaters svg{width:20px;height:20px;fill:currentColor}
+.floaters a::after{content:attr(data-label);position:absolute;right:56px;top:50%;transform:translateY(-50%);background:var(--ink);color:#fff;font-size:12px;font-weight:700;padding:6px 12px;border-radius:999px;white-space:nowrap;opacity:0;pointer-events:none;transition:.25s}
+.floaters a:hover::after{opacity:1}
+
+@media(max-width:960px){
+  .nav-links{display:none}
+  .hero{padding-top:128px}
+  .hero-grid,.about-grid,.visit-grid,.book-grid{grid-template-columns:1fr;gap:48px}
+  .hero-img{max-width:480px}
+  .doc-grid{grid-template-columns:1fr}
+  .doc,.doc + .doc{padding:36px 0;border-left:0}
+  .svc-row{grid-template-columns:44px 1fr auto}
+  .svc-row p{grid-column:2}
+  section{padding:76px 0}
+}
+@media(max-width:560px){
+  .wrap{padding:0 20px}
+  .logo small{display:none}
+  .nav-cta{padding:8px 16px}
+  .hero-badge{left:12px;bottom:18px}
+  .hero-meta{gap:28px}
+  .f-row{grid-template-columns:1fr}
+  form{padding:28px 22px}
+  .sec-head{grid-template-columns:1fr;gap:18px}
+  .doctors{margin:0 10px;border-radius:24px}
+  .hours li{flex-direction:column;gap:2px}
+  .hours li span{text-align:left}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="Shresh Dental and Implant Clinic">
+      <span class="logo-mark">S</span>
+      <span><b>Shresh Dental</b><small>Implant Clinic · Nikol</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#about">About</a><a href="#services">Treatments</a><a href="#doctors">Doctors</a><a href="#visit">Visit</a><a href="#faq">FAQ</a>
+    </nav>
+    <a class="nav-cta" href="#book">Book a visit</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow reveal">Nikol · Ahmedabad</p>
+        <h1 class="reveal d1">Healthy smile,<br><em>happy life.</em></h1>
+        <p class="lead reveal d2">Shresh Dental and Implant Clinic brings implant dentistry, root canal care and smile designing together under one roof at Raspan Cross Road — a three-doctor team, CBCT-supported planning, and complete oral care for Nikol.</p>
+        <div class="btn-row reveal d3">
+          <a class="btn btn-solid" href="#book">Book an appointment</a>
+          <a class="btn btn-ghost" href="tel:+917069313232">Call +91 70693 13232</a>
+        </div>
+        <div class="hero-meta reveal d3">
+          <div><b>5.0<span>★</span></b><small><span data-count="233">233</span> ratings on JustDial</small></div>
+          <div><b>5<span>/5</span></b><small><span data-count="280">280</span> reviews on Eka Care</small></div>
+          <div><b><span data-count="3">3</span></b><small>doctors, one clinic</small></div>
+        </div>
+      </div>
+      <div class="hero-img reveal d2">
+        <div class="frame">
+          <img id="heroImg" src="https://smiledentalclinic.portfolio.wpbeaverbuilder.com/wp-content/uploads/sites/9/2024/06/benyamin-bohlouli-e7MJLM5VGjY-unsplash-1536x1027.jpg" alt="A bright, modern dental treatment room in white and turquoise (illustrative image)">
+        </div>
+        <div class="hero-badge">
+          <span class="stars">★★★★★</span>
+          <b>Rated 5.0 on JustDial</b>
+          <small>233 patient ratings for the Nikol clinic.</small>
+        </div>
+        <p class="fig-note">Treatment-room image is illustrative.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track" id="marqueeTrack">
+      <span>Dental Implants <i>·</i></span><span>Root Canal <i>·</i></span><span>Smile Designing <i>·</i></span><span>Aesthetic Dentistry <i>·</i></span><span>Complete Oral Care <i>·</i></span><span>CBCT-Supported Planning <i>·</i></span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">01</span>
+        <div>
+          <h2>A young clinic,<br><em>already trusted.</em></h2>
+          <p>In October 2026, Shresh Dental celebrated two years of “trust, care &amp; beautiful smiles” in Nikol — and patients have rated it 5.0 on JustDial and 5/5 on Eka Care.</p>
+        </div>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <p>From its first-floor clinic at <b>Shantiniketan-1, near Kunj Mall, Raspan Cross Road</b>, the Shresh team covers the full arc of dental care — from preventive and restorative dentistry to implants, oral surgery and aesthetic smile work.</p>
+          <p>The clinic’s own walkthrough shows a modern setup: dedicated doctor’s cabin, treatment operatories, and an <b>OSSTEM panoramic X-ray</b> unit, with <b>CBCT-supported</b> implant services highlighted in its posts.</p>
+          <ul class="about-points">
+            <li><div><b>Three specialists, one address</b><span>Implantology, root canal and dental surgery on the same team.</span></div></li>
+            <li><div><b>Imaging in-house</b><span>Panoramic X-ray shown at the clinic; CBCT-supported implant planning.</span></div></li>
+            <li><div><b>Open seven days</b><span>Morning and evening sessions Monday–Saturday, Sunday mornings too.</span></div></li>
+          </ul>
+        </div>
+        <div class="reveal d1">
+          <div class="about-img">
+            <img src="https://www.voiceofsap.org/wp-content/uploads/2026/01/file0-225.jpg" alt="The Shantiniketan-1 building at Raspan Cross Road, Nikol, with Shresh Dental and Implant Clinic signage" loading="lazy">
+          </div>
+          <p class="about-cap">The clinic’s building at Shantiniketan-1, Raspan Cross Road, Nikol — look for the Shresh Dental signage on the first floor. Photo via Voice of SAP’s accessibility listing for the clinic.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">02</span>
+        <div>
+          <h2>Treatments,<br><em>kept simple.</em></h2>
+          <p>The clinic’s listed specialisations — no jargon, just what each one is for. Call <a href="tel:+917069313232" style="color:var(--cyan-deep);font-weight:700">+91 70693 13232</a> to ask what fits your case.</p>
+        </div>
+      </div>
+      <div class="svc">
+        <a class="svc-row reveal" href="#book"><span class="n">/01</span><h3>Dental Implants</h3><p>Implant solutions and full-mouth rehabilitation, planned with CBCT support — the clinic’s headline specialisation.</p><span class="arr">→</span></a>
+        <a class="svc-row reveal" href="#book"><span class="n">/02</span><h3>Root Canal Treatment</h3><p>Specialist root canal care from Dr. Shruti M. Dudhat, the clinic’s root canal specialist.</p><span class="arr">→</span></a>
+        <a class="svc-row reveal" href="#book"><span class="n">/03</span><h3>Smile Designing</h3><p>Smile designing and digital dentistry — planning the look of your smile before treatment begins.</p><span class="arr">→</span></a>
+        <a class="svc-row reveal" href="#book"><span class="n">/04</span><h3>Aesthetic Dentistry</h3><p>Cosmetic and aesthetic dentistry for the details — shape, shade and symmetry.</p><span class="arr">→</span></a>
+        <a class="svc-row reveal" href="#book"><span class="n">/05</span><h3>Oral &amp; Maxillofacial Surgery</h3><p>Surgical care including impacted wisdom tooth treatment, led by the clinic’s dental surgeons.</p><span class="arr">→</span></a>
+        <a class="svc-row reveal" href="#book"><span class="n">/06</span><h3>Laser-Assisted Dentistry</h3><p>Laser-assisted procedures as part of the clinic’s listed specialisations.</p><span class="arr">→</span></a>
+        <a class="svc-row reveal" href="#book"><span class="n">/07</span><h3>Preventive &amp; Restorative Care</h3><p>Check-ups, cleaning and restorative work — complete oral care for the whole family.</p><span class="arr">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOCTORS -->
+  <section class="doctors" id="doctors">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">03</span>
+        <div>
+          <h2>Meet the <em style="color:#67e8f9">doctors.</em></h2>
+          <p>The three names on the Doctor’s Cabin door at Shresh Dental.</p>
+        </div>
+      </div>
+      <div class="doc-grid">
+        <article class="doc reveal">
+          <div class="initial">HM</div>
+          <h3>Dr. Hiren G. Mangukiya</h3>
+          <p class="role">Consultant Implantologist</p>
+          <p>Implantologist and dental surgeon. Eka Care lists 14 years of overall clinical experience, with specialisations spanning implants and full-mouth rehabilitation, oral surgery, aesthetic dentistry and smile designing. Consults in English, Gujarati and Hindi.</p>
+        </article>
+        <article class="doc reveal d1">
+          <div class="initial">SD</div>
+          <h3>Dr. Shruti M. Dudhat</h3>
+          <p class="role">Root Canal Specialist</p>
+          <p>The clinic’s root canal specialist — the doctor patients see when a tooth needs saving from the inside.</p>
+        </article>
+        <article class="doc reveal d2">
+          <div class="initial">TS</div>
+          <h3>Dr. Trusha K. Shyani</h3>
+          <p class="role">Consultant Dental Surgeon</p>
+          <p>Consultant dental surgeon on the Shresh team, part of the clinic’s surgical and complete-oral-care work.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="visit" id="visit">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">04</span>
+        <div>
+          <h2>Visit us in <em>Nikol.</em></h2>
+          <p>Morning and evening sessions, six days a week — plus Sunday mornings.</p>
+        </div>
+      </div>
+      <div class="visit-grid">
+        <div class="reveal">
+          <h3>Clinic hours</h3>
+          <ul class="hours">
+            <li><b>Monday – Saturday</b><span>10:00 AM – 1:00 PM<br>5:00 PM – 8:30 PM</span></li>
+            <li><b>Sunday</b><span>10:30 AM – 12:30 PM</span></li>
+          </ul>
+          <p style="color:var(--muted);font-size:13.5px;margin-top:18px">Hours as listed on JustDial. Holiday hours can differ — a quick call confirms.</p>
+        </div>
+        <div class="reveal d1">
+          <h3>Find the clinic</h3>
+          <p class="addr">Shop No. 4–7, 1st Floor, Shantiniketan-1,<br>Near Kunj Mall, Raspan Cross Road,<br>Nikol, Ahmedabad — 382350
+          <small>Gangotri Circle side of Nikol, near Raspan Cross Road. First floor — look for the Shresh Dental signage.</small></p>
+          <div class="btn-row">
+            <a class="btn btn-solid" href="https://www.google.com/maps/search/?api=1&query=Shresh+Dental+and+Implant+Clinic+Nikol+Ahmedabad" target="_blank" rel="noopener">Get directions</a>
+            <a class="btn btn-ghost" href="https://wa.me/917069313232" target="_blank" rel="noopener">WhatsApp the clinic</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">05</span>
+        <div><h2>Before you <em>ask.</em></h2></div>
+      </div>
+      <div class="faq reveal">
+        <details>
+          <summary>Where exactly is the clinic?</summary>
+          <p>Shop No. 4–7 on the first floor of Shantiniketan-1, near Kunj Mall at Raspan Cross Road, Nikol, Ahmedabad — 382350. Tap “Get directions” above for the map pin.</p>
+        </details>
+        <details>
+          <summary>What are the clinic timings?</summary>
+          <p>As listed on JustDial: Monday to Saturday, 10:00 AM–1:00 PM and 5:00–8:30 PM; Sunday, 10:30 AM–12:30 PM. For holidays, call +91 70693 13232 to confirm before you travel.</p>
+        </details>
+        <details>
+          <summary>How do I book an appointment?</summary>
+          <p>Call or WhatsApp +91 70693 13232, or send the appointment request form below and the clinic can call you back to confirm a slot.</p>
+        </details>
+        <details>
+          <summary>Does the clinic do dental implants?</summary>
+          <p>Yes — implants are the clinic’s headline specialisation, including full-mouth rehabilitation, with CBCT-supported planning highlighted in the clinic’s posts and a panoramic X-ray unit at the clinic.</p>
+        </details>
+        <details>
+          <summary>Who will treat me?</summary>
+          <p>The team is Dr. Hiren G. Mangukiya (Consultant Implantologist), Dr. Shruti M. Dudhat (Root Canal Specialist) and Dr. Trusha K. Shyani (Consultant Dental Surgeon) — matched to your treatment.</p>
+        </details>
+        <details>
+          <summary>What will my treatment cost?</summary>
+          <p>Costs depend on the treatment and your case, so the clinic confirms pricing after examining you. Call +91 70693 13232 for guidance before your visit.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOK -->
+  <section class="book" id="book">
+    <div class="wrap book-grid">
+      <div class="book-side reveal">
+        <p class="eyebrow">Appointments</p>
+        <h2 style="font-size:clamp(32px,4.4vw,50px);font-weight:300;line-height:1.12;letter-spacing:-.015em">Book your<br><em style="font-family:'Fraunces',serif;font-style:italic;color:var(--cyan-deep)">visit.</em></h2>
+        <p style="margin-top:20px">Send a request and the clinic can call you back to confirm. Prefer to talk first?</p>
+        <a class="phone-big" href="tel:+917069313232">+91 70693 13232</a>
+        <p style="font-size:14px">Mon–Sat 10 AM–1 PM &amp; 5–8:30 PM · Sun 10:30 AM–12:30 PM</p>
+      </div>
+      <div class="reveal d1">
+        <form id="apptForm" novalidate>
+          <div class="f-row">
+            <div class="field"><label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Full name" required></div>
+            <div class="field"><label for="phone">Phone / WhatsApp</label><input id="phone" name="phone" type="tel" placeholder="10-digit mobile number" required></div>
+          </div>
+          <div class="f-row">
+            <div class="field"><label for="treatment">Treatment</label>
+              <select id="treatment" name="treatment">
+                <option>General check-up / cleaning</option>
+                <option>Dental implants</option>
+                <option>Root canal treatment</option>
+                <option>Smile designing</option>
+                <option>Aesthetic dentistry</option>
+                <option>Oral surgery / wisdom tooth</option>
+                <option>Not sure — need advice</option>
+              </select>
+            </div>
+            <div class="field"><label for="when">Preferred session</label>
+              <select id="when" name="when">
+                <option>Morning (10 AM – 1 PM)</option>
+                <option>Evening (5 – 8:30 PM)</option>
+                <option>Sunday morning (10:30 AM – 12:30 PM)</option>
+              </select>
+            </div>
+          </div>
+          <div class="field"><label for="msg">Anything we should know?</label><textarea id="msg" name="msg" placeholder="Tooth pain since…, missing tooth, sensitivity — a line is enough."></textarea></div>
+          <button class="btn btn-solid" type="submit">Request appointment</button>
+          <p class="form-note">Demo form — for an instant booking, call or WhatsApp +91 70693 13232.</p>
+          <div class="confirm" id="confirmBox" role="status">
+            <b>Request noted — thank you!</b>
+            <p id="confirmText">The clinic will call you back to confirm your slot. Need it sooner? Call +91 70693 13232.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <b>Shresh Dental and Implant Clinic</b>
+        <p>Healthy Smile, Happy Life. Shop No. 4–7, 1st Floor, Shantiniketan-1, Near Kunj Mall, Raspan Cross Road, Nikol, Ahmedabad — 382350.</p>
+      </div>
+      <nav class="foot-links">
+        <a href="#about">About</a><a href="#services">Treatments</a><a href="#doctors">Doctors</a><a href="#visit">Visit</a><a href="#book">Book</a>
+        <a href="tel:+917069313232">+91 70693 13232</a>
+      </nav>
+    </div>
+    <p class="foot-legal">Sample website concept by KILN. — Creative + Technology Studio. Not the official website.</p>
+  </div>
+</footer>
+
+<!-- floating actions -->
+<div class="floaters">
+  <a href="#book" data-label="Book appointment" aria-label="Book appointment">
+    <svg viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 16H5V10h14v10zM5 8V6h14v2H5z"/></svg>
+  </a>
+  <a class="wa" href="https://wa.me/917069313232" target="_blank" rel="noopener" data-label="WhatsApp" aria-label="WhatsApp the clinic">
+    <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 6.99 2.9 9.83 9.83 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41"/></svg>
+  </a>
+  <a href="tel:+917069313232" data-label="Call clinic" aria-label="Call the clinic">
+    <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.4 21 3 13.6 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.24.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg>
+  </a>
+</div>
+
+<script>
+document.documentElement.classList.add('js');
+var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* duplicate marquee for seamless loop */
+var track = document.getElementById('marqueeTrack');
+if (track && !reduced) track.innerHTML += track.innerHTML;
+
+/* reveals */
+var io = new IntersectionObserver(function(entries){
+  entries.forEach(function(e){
+    if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+  });
+},{threshold:.12, rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+/* counters */
+function animateCount(el){
+  var target = parseInt(el.getAttribute('data-count'),10);
+  if (reduced || !target){ el.textContent = target; return; }
+  var start = null, dur = 1400;
+  function step(t){
+    if(!start) start = t;
+    var p = Math.min((t-start)/dur, 1);
+    el.textContent = Math.round(target * (1 - Math.pow(1-p,3)));
+    if(p < 1) requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+}
+var cio = new IntersectionObserver(function(entries){
+  entries.forEach(function(e){
+    if(e.isIntersecting){ animateCount(e.target); cio.unobserve(e.target); }
+  });
+},{threshold:.6});
+document.querySelectorAll('[data-count]').forEach(function(el){ cio.observe(el); });
+
+/* gentle hero parallax */
+var heroImg = document.getElementById('heroImg');
+if (heroImg && !reduced){
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(!ticking){
+      ticking = true;
+      requestAnimationFrame(function(){
+        var y = window.scrollY;
+        if (y < 900) heroImg.style.transform = 'translateY(' + (y * -0.045) + 'px)';
+        ticking = false;
+      });
+    }
+  }, {passive:true});
+}
+
+/* appointment form (front-end only) */
+document.getElementById('apptForm').addEventListener('submit', function(ev){
+  ev.preventDefault();
+  var name = document.getElementById('name').value.trim();
+  var phone = document.getElementById('phone').value.trim();
+  var treatment = document.getElementById('treatment').value;
+  var when = document.getElementById('when').value;
+  var box = document.getElementById('confirmBox');
+  var text = document.getElementById('confirmText');
+  if(!name || phone.replace(/\D/g,'').length < 10){
+    text.textContent = 'Please add your name and a valid 10-digit phone number so the clinic can call you back.';
+    box.classList.add('show');
+    return;
+  }
+  text.textContent = 'Thank you, ' + name.split(' ')[0] + '. Your request for “' + treatment + '” (' + when + ') is noted — the clinic will call ' + phone + ' to confirm. Need it sooner? Call +91 70693 13232.';
+  box.classList.add('show');
+  box.scrollIntoView({behavior: reduced ? 'auto' : 'smooth', block:'nearest'});
+});
+</script>
+</body>
+</html>

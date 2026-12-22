@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Param Multispeciality Hospital — Ghatlodiya, Ahmedabad | Sample Website Concept</title>
+<meta name="description" content="Sample website concept for Param Multispeciality Hospital, Ghatlodiya, Ahmedabad. Because hope lives here.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+<style>:root{--bg:#eef3f7;--ink:#16324a;--accent:#2f6f9f;--accent2:#f2762e;--card:#ffffff;--dark:#102a3f;--font:'Sora',sans-serif;--display:'Sora',sans-serif;--radius:18px}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block} a{color:inherit}
+.top{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px clamp(18px,5vw,64px);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid color-mix(in srgb,var(--ink) 14%,transparent)}
+.brand{font-family:var(--display);font-weight:800;font-size:clamp(17px,2.4vw,24px);line-height:1.15;max-width:60%}
+.brand small{display:block;font-family:var(--font);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.top nav{display:flex;gap:20px;font-size:14px;font-weight:600}.top nav a{text-decoration:none;opacity:.85}.top nav a:hover{opacity:1;color:var(--accent)}
+@media(max-width:760px){.top nav{display:none}}
+.hero{position:relative;padding:clamp(48px,8vw,110px) clamp(18px,5vw,64px);overflow:hidden}
+.hero .glow{position:absolute;width:520px;height:520px;border-radius:50%;background:var(--accent);opacity:.18;filter:blur(90px);right:-140px;top:-160px;animation:drift 11s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(-70px,60px) scale(1.15)}}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:12px;font-weight:800;color:var(--accent);margin-bottom:18px}
+h1{font-family:var(--display);font-size:clamp(40px,7vw,84px);line-height:1.02;letter-spacing:-.01em;max-width:13ch}
+h1 em{color:var(--accent);font-style:italic}
+.lede{font-size:clamp(16px,2vw,20px);max-width:56ch;margin:24px 0;opacity:.92}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;background:var(--accent);color:#fff;text-decoration:none;font-weight:800;border:2px solid var(--accent);transition:transform .25s}
+.btn:hover{transform:translateY(-3px)} .btn.ghost{background:transparent;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}.chip{padding:8px 16px;border:1px solid color-mix(in srgb,var(--ink) 25%,transparent);border-radius:999px;font-size:13px;font-weight:700}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:center;position:relative;z-index:1}
+.hero-img{border-radius:var(--radius);overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.28)}
+.hero-img img{width:100%;height:clamp(300px,44vw,540px);object-fit:cover;animation:kenburns 16s ease-in-out infinite alternate}
+@keyframes kenburns{to{transform:scale(1.09)}}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
+body.v-fullbleed .hero-img{position:absolute;inset:0;border-radius:0;box-shadow:none}body.v-fullbleed .hero-img img{height:100%;opacity:.34}
+body.v-fullbleed .hero{min-height:88vh;display:flex;align-items:center}
+body.v-brutalist h1{max-width:11ch;text-transform:uppercase}body.v-brutalist .btn{border-radius:0}body.v-brutalist .chip{border-radius:0}
+body.v-regal .hero{text-align:center}body.v-regal h1{margin:auto}body.v-regal .lede{margin:24px auto}body.v-regal .cta,body.v-regal .chips{justify-content:center}
+body.v-editorial .hero-img{border-radius:999px 999px var(--radius) var(--radius)}
+section{padding:clamp(52px,8vw,104px) clamp(18px,5vw,64px)}
+h2{font-family:var(--display);font-size:clamp(30px,4.6vw,54px);line-height:1.08;margin-bottom:20px;max-width:20ch}
+body.v-regal h2{margin-inline:auto;text-align:center}
+.kicker{letter-spacing:.22em;text-transform:uppercase;font-size:12px;font-weight:800;color:var(--accent);margin-bottom:14px}
+body.v-regal .kicker{text-align:center}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:start}
+.about-grid p{margin-bottom:16px;font-size:17px;opacity:.94}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.gallery figure{border-radius:var(--radius);overflow:hidden}.gallery img{width:100%;height:230px;object-fit:cover;transition:transform .6s}.gallery figure:hover img{transform:scale(1.07)}
+figcaption{font-size:12.5px;opacity:.75;margin-top:10px}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr}}
+.svc{background:var(--dark);color:#f5f2ee} .svc .kicker{color:var(--accent2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:34px}
+.card{background:var(--card);border-radius:var(--radius);padding:26px;border:1px solid color-mix(in srgb,var(--ink) 10%,transparent);transition:transform .3s,border-color .3s}
+.svc .card{background:color-mix(in srgb,var(--dark) 78%,white 8%);color:#f5f2ee}
+.card:hover{transform:translateY(-6px);border-color:var(--accent)}
+.card h3{font-family:var(--display);font-size:21px;margin-bottom:8px}.card p{opacity:.88;font-size:15px}
+.num{font-family:var(--display);color:var(--accent);font-size:15px;font-weight:800;letter-spacing:.15em}
+.doc{display:flex;gap:18px;align-items:flex-start}.doc img{width:96px;height:96px;object-fit:cover;border-radius:50%;flex:none}
+.avatar{width:76px;height:76px;border-radius:50%;flex:none;display:grid;place-items:center;background:var(--accent);color:#fff;font-family:var(--display);font-weight:800;font-size:24px}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px)}
+@media(max-width:860px){.visit{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse}td{padding:13px 6px;border-bottom:1px solid color-mix(in srgb,var(--ink) 16%,transparent);vertical-align:top}td:first-child{font-weight:800;padding-right:18px;white-space:nowrap}
+@media(max-width:520px){td:first-child{white-space:normal}}
+details{background:var(--card);border-radius:var(--radius);padding:20px 24px;margin-bottom:12px;border:1px solid color-mix(in srgb,var(--ink) 10%,transparent)}
+summary{font-weight:800;cursor:pointer;font-size:17px}details p{margin-top:10px;opacity:.9}
+form{display:grid;gap:14px;background:var(--card);padding:clamp(22px,3vw,36px);border-radius:var(--radius);border:1px solid color-mix(in srgb,var(--ink) 12%,transparent)}
+label{font-weight:700;font-size:14px;display:grid;gap:6px}
+input,select,textarea{font:inherit;padding:13px 15px;border-radius:12px;border:1.5px solid color-mix(in srgb,var(--ink) 28%,transparent);background:var(--bg);color:var(--ink);width:100%}
+button.btn{cursor:pointer;font:inherit}
+.ok{display:none;background:color-mix(in srgb,var(--accent) 16%,transparent);border:1px solid var(--accent);padding:16px;border-radius:12px;font-weight:700}
+footer{background:var(--dark);color:#e9e4dc;padding:56px clamp(18px,5vw,64px) 120px}
+footer .fname{font-family:var(--display);font-size:clamp(24px,3.4vw,38px);margin-bottom:12px}
+footer p{opacity:.85;max-width:70ch}.sample-note{margin-top:26px;padding-top:20px;border-top:1px solid rgba(255,255,255,.25);font-size:13.5px;letter-spacing:.02em}
+.fabs{position:fixed;right:16px;bottom:16px;z-index:60;display:flex;flex-direction:column;gap:10px}
+.fab{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:#fff;box-shadow:0 10px 26px rgba(0,0,0,.35);text-decoration:none;transition:transform .25s}
+.fab:hover{transform:scale(1.12)} .fab svg{width:22px;height:22px;fill:currentColor}
+.fab.wa{background:#25d366}.fab.call{background:var(--dark);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.reveal{transition:opacity .8s ease,transform .8s ease}
+html.js .reveal{opacity:0;transform:translateY(34px)}html.js .reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}html.js .reveal{opacity:1;transform:none}}
+</style></head>
+<body class="v-split">
+<header class="top"><div class="brand">Param Multispeciality Hospital<small>Ghatlodiya, Ahmedabad</small></div>
+<nav><a href="#about">About</a><a href="#services">Services</a><a href="#doctors">Doctors</a><a href="#visit">Visit</a><a href="#book">Book</a></nav></header>
+<main>
+<section class="hero"><div class="glow"></div><div class="hero-grid">
+<div><p class="eyebrow">Because hope lives here.</p><h1>Holistic healing meets <em>contemporary medicine.</em></h1><p class="lede">A 15-bed multispeciality hospital and holistic wellness centre in Ghatlodiya, founded in 1997 — integrating Ayurveda with modern medical science under one roof.</p>
+<div class="cta"><a class="btn" href="#book">Book an appointment</a><a class="btn ghost" href="https://wa.me/919687517182" target="_blank" rel="noopener">WhatsApp us</a></div>
+<div class="chips"><span class="chip">4.8 ★ · 390 Google reviews (Oct 2026)</span><span class="chip">+91 96875 17182</span><span class="chip">Ghatlodiya, Ahmedabad</span></div></div>
+<div class="hero-img"><img src="https://parammultispeciality.com/wp-content/uploads/2024/03/slider-01.jpg" alt="Param Multispeciality Hospital"></div>
+</div></section>
+<section id="about"><p class="kicker">About</p><h2>Founded in 1997. Built on true human care.</h2><div class="about-grid">
+<div><p>Param Multispeciality Hospital began in 1997 as a 6-bedded hospital, founded through the dedicated, humble and continuous ethical efforts of Dr. Hasmukh Patel. It has grown into a 15-bed multispeciality hospital and holistic wellness centre serving everyone from paediatric to geriatric patients.</p><p>The centre does not choose between Ayurveda and modern medicine — it integrates both, treating body, mind and lifestyle together rather than in isolation. Its stated mission: quality healthcare by compassionate medical professionals, accessible and affordable to all.</p></div>
+<div><div class="gallery"><figure><img src="https://parammultispeciality.com/wp-content/uploads/2024/03/p12.jpg" alt="Param Multispeciality Hospital photo" loading="lazy"></figure><figure><img src="https://parammultispeciality.com/wp-content/uploads/2024/03/p11.jpg" alt="Param Multispeciality Hospital photo" loading="lazy"></figure><figure><img src="https://parammultispeciality.com/wp-content/uploads/2024/06/p15.jpg" alt="Param Multispeciality Hospital photo" loading="lazy"></figure></div><figcaption>Photos from Param Multispeciality Hospital’s own website gallery.</figcaption></div></div></section>
+<section id="services" class="svc"><p class="kicker">Services &amp; Specialities</p><h2>Care, curated around you.</h2><div class="grid"><article class="card reveal"><div class="num">01</div><h3>Proctology &amp; Anorectal Care</h3><p>Led by founder Dr. Hasmukh Patel.</p></article><article class="card reveal"><div class="num">02</div><h3>Gynaecology &amp; Obstetrics</h3><p>Women’s wellness care with Dr. Hetal Patel and Dr. Jatan S. Trivedi.</p></article><article class="card reveal"><div class="num">03</div><h3>Orthopaedics &amp; Trauma</h3><p>Trauma and joint replacement surgery.</p></article><article class="card reveal"><div class="num">04</div><h3>General &amp; Laparoscopic Surgery</h3><p>Surgical care with Dr. Kunal Sathwara.</p></article><article class="card reveal"><div class="num">05</div><h3>Gastroenterology</h3><p>Digestive health with Dr. Pinakin Patel.</p></article><article class="card reveal"><div class="num">06</div><h3>Urology</h3><p>Consultant urology and endrology.</p></article><article class="card reveal"><div class="num">07</div><h3>Pulmonology</h3><p>Lung and respiratory care.</p></article><article class="card reveal"><div class="num">08</div><h3>Cardiology</h3><p>Heart care with Dr. Kiran Prajapati.</p></article><article class="card reveal"><div class="num">09</div><h3>Physiotherapy &amp; Pain Management</h3><p>Recovery and pain care.</p></article><article class="card reveal"><div class="num">10</div><h3>Plastic Surgery</h3><p>With Dr. Moolchand.</p></article><article class="card reveal"><div class="num">11</div><h3>Yoga &amp; Sound Therapy</h3><p>Master in Yoga and Sound Therapy, Mr. Jignesh Patel.</p></article><article class="card reveal"><div class="num">12</div><h3>Clinical Psychology</h3><p>Mind health with Mrs. Rudri Dave.</p></article></div></section>
+<section id="doctors"><p class="kicker">Meet the Doctors</p><h2>The names patients ask for.</h2><div class="grid"><article class="card doc reveal"><div class="avatar">HP</div><div><h3>Dr. Hasmukh Patel</h3><p>Founder · Proctology &amp; Anorectal Disorders</p></div></article><article class="card doc reveal"><div class="avatar">HP</div><div><h3>Dr. Hetal Patel</h3><p>Gynaecology &amp; Obstetrics · Women’s Wellness Expert</p></div></article><article class="card doc reveal"><div class="avatar">SP</div><div><h3>Dr. Smit Patel</h3><p>Orthopaedic &amp; Trauma · Joint Replacement Surgeon</p></div></article><article class="card doc reveal"><div class="avatar">KS</div><div><h3>Dr. Kunal Sathwara</h3><p>General &amp; Laparoscopic Surgery</p></div></article><article class="card doc reveal"><div class="avatar">PP</div><div><h3>Dr. Pinakin Patel</h3><p>Gastroenterologist</p></div></article><article class="card doc reveal"><div class="avatar">VS</div><div><h3>Dr. Viral Shah</h3><p>Consultant Urologist &amp; Endrologist</p></div></article><article class="card doc reveal"><div class="avatar">KP</div><div><h3>Dr. Kalpesh Panchal</h3><p>Pulmonologist</p></div></article><article class="card doc reveal"><div class="avatar">BP</div><div><h3>Dr. Bhakti Patel</h3><p>Physiotherapist · Pain Management</p></div></article></div></section>
+<section id="visit"><p class="kicker">Visit Us</p><h2>Timings &amp; location.</h2><div class="visit">
+<div><table><tr><td>Monday – Friday</td><td>8:00 AM – 8:00 PM</td></tr><tr><td>Saturday</td><td>9:00 AM – 6:00 PM</td></tr><tr><td>Sunday</td><td>9:00 AM – 6:00 PM</td></tr><tr><td>Phone</td><td>Call anytime — hospital lists 24/7 calling</td></tr></table></div>
+<div><p style="font-size:18px;margin-bottom:14px"><strong>Param Multispeciality Hospital</strong><br>5-6, Jayshakti Society, Nr Revamani Hall, Janta Nagar Road, Ghatlodia, Ahmedabad, Gujarat 380061</p>
+<p style="margin-bottom:14px">Phone / WhatsApp: <a href="tel:+919687517182"><strong>+91 96875 17182</strong></a></p><p>Email: <a href="mailto:parammultispeciality@gmail.com">parammultispeciality@gmail.com</a></p>
+<p><a class="btn ghost" href="https://www.google.com/maps/search/Param+Multispeciality+Hospital+Ahmedabad" target="_blank" rel="noopener">Get directions</a></p></div>
+</div></section>
+<section><p class="kicker">Questions</p><h2>Before you visit.</h2><details class="reveal"><summary>Where is Param Multispeciality Hospital?</summary><p>5-6, Jayshakti Society, near Revamani Hall, Janta Nagar Road, Ghatlodia, Ahmedabad 380061.</p></details><details class="reveal"><summary>What makes Param different?</summary><p>It integrates Ayurveda and holistic wellness — yoga, sound therapy, psychology — with modern multispeciality medicine in one centre.</p></details><details class="reveal"><summary>How do I book an appointment?</summary><p>Call or WhatsApp +91 96875 17182, or send the appointment form on this page.</p></details><details class="reveal"><summary>What are the visiting hours?</summary><p>Monday to Friday 8 AM–8 PM; Saturday and Sunday 9 AM–6 PM, as listed on the hospital website.</p></details></section>
+<section id="book"><p class="kicker">Appointment</p><h2>Book your visit.</h2>
+<form id="appt"><label>Your name<input required name="name" autocomplete="name" placeholder="Full name"></label>
+<label>Mobile number<input required name="phone" type="tel" autocomplete="tel" placeholder="+91"></label>
+<label>Service needed<select name="service"><option>Proctology &amp; Anorectal Care</option><option>Gynaecology &amp; Obstetrics</option><option>Orthopaedics &amp; Trauma</option><option>General &amp; Laparoscopic Surgery</option><option>Gastroenterology</option><option>Urology</option><option>Pulmonology</option><option>Cardiology</option><option>Physiotherapy &amp; Pain Management</option><option>Plastic Surgery</option><option>Yoga &amp; Sound Therapy</option><option>Clinical Psychology</option><option>General consultation</option></select></label>
+<label>Preferred date<input name="date" type="date"></label>
+<label>Message<textarea name="msg" rows="3" placeholder="Anything we should know?"></textarea></label>
+<button class="btn" type="submit">Request appointment</button>
+<div class="ok" id="ok">Thank you — your request is ready. Tap below to confirm instantly on WhatsApp.<br><br><a class="btn" id="walink" target="_blank" rel="noopener">Confirm on WhatsApp</a></div>
+</form></section>
+</main>
+<footer><div class="fname">Param Multispeciality Hospital</div><p>5-6, Jayshakti Society, Nr Revamani Hall, Janta Nagar Road, Ghatlodia, Ahmedabad, Gujarat 380061<br>+91 96875 17182</p>
+<p class="sample-note">Sample website concept by KILN. — Creative + Technology Studio. Not the official website.</p></footer>
+<div class="fabs">
+<a class="fab" href="#book" aria-label="Book appointment" title="Book"><svg viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 16H5V10h14v10zM5 8V6h14v2H5z"/></svg></a>
+<a class="fab wa" href="https://wa.me/919687517182" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg></a>
+<a class="fab call" href="tel:+919687517182" aria-label="Call" title="Call"><svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></a></div>
+<script>
+document.documentElement.classList.add('js');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+setTimeout(()=>document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in')),3500);
+document.getElementById('appt').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);
+const text=encodeURIComponent('Hello Param Multispeciality Hospital, I am '+f.get('name')+'. I would like an appointment for '+f.get('service')+(f.get('date')?' on '+f.get('date'):'')+'. My number: '+f.get('phone')+(f.get('msg')?'. '+f.get('msg'):''));
+document.getElementById('walink').href='https://wa.me/919687517182?text='+text;
+document.getElementById('ok').style.display='block';document.getElementById('ok').scrollIntoView({behavior:'smooth',block:'center'});});
+</script></body></html>

@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aashwi ENT Hospital, Bodakdev Ahmedabad — Sample Concept by KILN.</title>
+<meta name="description" content="Sample website concept for Aashwi ENT Hospital, Drive-In Road, Bodakdev, Ahmedabad. Ear, nose, throat, skull base, sleep apnea and head & neck care.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sky:#38b6e8; --sky-soft:#dff3fd; --sky-pale:#f2faff; --navy:#0b2a4a; --navy2:#123a63;
+  --ink:#16324f; --muted:#5b7590; --white:#fff; --line:#d7ecf8; --radius:28px;
+  --shadow:0 24px 60px -24px rgba(11,62,110,.28);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;color:var(--ink);background:var(--sky-pale);line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1180px,92%);margin-inline:auto}
+h1,h2{font-family:"Fraunces",serif;font-weight:600;color:var(--navy);line-height:1.08;letter-spacing:-.01em}
+h2{font-size:clamp(2rem,4.6vw,3.2rem)}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#0d7fb8;background:var(--sky-soft);border:1px solid var(--line);padding:.42rem .9rem;border-radius:999px}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--sky)}
+section{padding:clamp(4rem,9vw,7rem) 0}
+.lead{color:var(--muted);font-size:1.08rem;max-width:62ch}
+.btn{display:inline-flex;align-items:center;gap:.55rem;font-weight:800;font-size:.98rem;padding:.95rem 1.7rem;border-radius:999px;text-decoration:none;border:2px solid transparent;transition:transform .25s,box-shadow .25s,background .25s;cursor:pointer}
+.btn:hover{transform:translateY(-2px)}
+.btn-navy{background:var(--navy);color:#fff;box-shadow:0 16px 34px -14px rgba(11,42,74,.55)}
+.btn-sky{background:linear-gradient(120deg,var(--sky),#1d8fd0);color:#fff;box-shadow:0 16px 34px -14px rgba(29,143,208,.6)}
+.btn-ghost{background:#fff;color:var(--navy);border-color:var(--line)}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(242,250,255,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.75rem;text-decoration:none}
+.logo-mark{width:46px;height:46px;border-radius:16px 16px 16px 4px;background:linear-gradient(140deg,var(--sky),var(--navy2));display:grid;place-items:center;color:#fff;font-family:"Fraunces",serif;font-size:1.45rem;flex:none}
+.logo b{display:block;color:var(--navy);font-size:1.12rem;line-height:1.1}
+.logo span{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.nav-links{display:flex;gap:1.6rem;font-weight:700;font-size:.94rem}
+.nav-links a{text-decoration:none;color:var(--ink)}
+.nav-links a:hover{color:#0d7fb8}
+.nav-call{flex:none}
+/* hero */
+.hero{position:relative;padding:clamp(3rem,7vw,5.5rem) 0 clamp(4.5rem,8vw,6.5rem);background:
+  radial-gradient(560px 380px at 88% -6%,#bfe9fb 0,transparent 65%),
+  radial-gradient(480px 360px at -8% 30%,#d8f1fd 0,transparent 60%),
+  linear-gradient(180deg,#eaf7fe,var(--sky-pale))}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.hero h1{font-size:clamp(2.7rem,6.4vw,4.7rem);margin:1.2rem 0 1.1rem}
+.hero h1 em{font-style:italic;color:#0d8ac6}
+.hero p{color:var(--muted);font-size:1.13rem;max-width:54ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:2rem}
+.hero-facts{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:2.2rem}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.88rem;font-weight:700;color:var(--navy);box-shadow:0 8px 20px -14px rgba(11,62,110,.35)}
+.chip small{color:var(--muted);font-weight:600}
+.hero-media{position:relative}
+.hero-media .main{border-radius:46% 54% 52% 48%/38% 42% 58% 62%;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:1/.92}
+.hero-media .main img{width:100%;height:100%;object-fit:cover}
+.hero-card{position:absolute;left:-1.2rem;bottom:1.4rem;background:#fff;border-radius:22px;box-shadow:var(--shadow);padding:1rem 1.25rem;max-width:270px;border:1px solid var(--line)}
+.hero-card b{color:var(--navy);display:block}
+.hero-card span{font-size:.88rem;color:var(--muted)}
+.hero-badge{position:absolute;top:.6rem;right:.4rem;background:var(--navy);color:#fff;border-radius:999px;padding:.55rem 1.05rem;font-weight:800;font-size:.86rem;box-shadow:var(--shadow)}
+/* marquee */
+.marquee{background:var(--navy);color:#cfeeff;overflow:hidden;padding:.95rem 0;transform:rotate(-.6deg) scale(1.02)}
+.marquee-track{display:flex;gap:2.6rem;width:max-content;animation:scroll 30s linear infinite;font-weight:700;letter-spacing:.04em;white-space:nowrap}
+.marquee-track span::after{content:"✦";margin-left:2.6rem;color:var(--sky)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+/* about */
+.about-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.about-media{position:relative}
+.about-media img{border-radius:var(--radius) var(--radius) var(--radius) 90px;box-shadow:var(--shadow);aspect-ratio:4/3.4;object-fit:cover;width:100%}
+.about-media figcaption{font-size:.82rem;color:var(--muted);margin-top:.7rem}
+.about h2{margin:1.1rem 0 1rem}
+.facility-list{list-style:none;margin-top:1.6rem;display:grid;gap:.8rem}
+.facility-list li{background:#fff;border:1px solid var(--line);border-radius:18px;padding:.95rem 1.15rem;display:flex;gap:.85rem;align-items:flex-start}
+.facility-list .dot{flex:none;width:34px;height:34px;border-radius:12px;background:var(--sky-soft);display:grid;place-items:center;font-size:1rem}
+.facility-list b{color:var(--navy)}
+.facility-list p{color:var(--muted);font-size:.94rem}
+/* services */
+.services{background:linear-gradient(180deg,#eaf7fe,#fff)}
+.sec-head{max-width:720px;margin-bottom:2.6rem}
+.sec-head h2{margin:1.1rem 0 .8rem}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.8rem;transition:transform .3s,box-shadow .3s}
+.svc:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.svc .icon{width:56px;height:56px;border-radius:20px 20px 20px 6px;background:linear-gradient(140deg,var(--sky-soft),#c4e9fa);display:grid;place-items:center;font-size:1.55rem;margin-bottom:1.1rem}
+.svc h3{color:var(--navy);font-size:1.18rem;margin-bottom:.5rem}
+.svc p{color:var(--muted);font-size:.96rem}
+.svc ul{list-style:none;margin-top:.9rem;display:flex;flex-wrap:wrap;gap:.45rem}
+.svc li{font-size:.8rem;font-weight:700;color:#0d7fb8;background:var(--sky-pale);border:1px solid var(--line);padding:.3rem .7rem;border-radius:999px}
+.surgery-band{margin-top:2.2rem;background:linear-gradient(120deg,var(--navy),var(--navy2));color:#e6f5ff;border-radius:var(--radius);padding:clamp(1.8rem,4vw,2.8rem);display:grid;grid-template-columns:1fr 1.4fr;gap:2rem;align-items:center}
+.surgery-band h3{font-family:"Fraunces",serif;font-size:clamp(1.5rem,3vw,2.1rem);color:#fff;line-height:1.15}
+.surgery-band p{color:#b9d9ee;margin-top:.6rem;font-size:.97rem}
+.surgery-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.surgery-list li{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:.8rem 1rem;font-weight:700;font-size:.95rem}
+/* doctors */
+.doc-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+.doc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:grid;grid-template-columns:190px 1fr;box-shadow:0 18px 44px -28px rgba(11,62,110,.35)}
+.doc img{width:100%;height:100%;object-fit:cover;min-height:230px}
+.doc-initial{display:grid;place-items:center;background:linear-gradient(150deg,var(--sky),var(--navy2));color:#fff;font-family:"Fraunces",serif;font-size:3.4rem;min-height:230px}
+.doc-body{padding:1.7rem}
+.doc-body h3{color:var(--navy);font-size:1.35rem}
+.doc-body .qual{color:#0d7fb8;font-weight:800;font-size:.92rem;margin:.25rem 0 .7rem}
+.doc-body p{color:var(--muted);font-size:.95rem}
+/* locations */
+.locations{background:linear-gradient(180deg,#fff,#eaf7fe)}
+.loc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem}
+.loc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem}
+.loc.main-loc{background:var(--navy);color:#dcefff;border-color:var(--navy)}
+.loc h3{font-size:1.15rem;margin-bottom:.55rem}
+.loc.main-loc h3{color:#fff}
+.loc p{font-size:.93rem;color:var(--muted)}
+.loc.main-loc p{color:#b9d9ee}
+.loc a{display:inline-block;margin-top:.9rem;font-weight:800;text-decoration:none;color:#0d7fb8}
+.loc.main-loc a{color:#7fd4f7}
+.tag{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;background:var(--sky-soft);color:#0d7fb8;border-radius:999px;padding:.28rem .7rem;margin-bottom:.8rem}
+.main-loc .tag{background:rgba(255,255,255,.14);color:#aee3fb}
+.hours-card{margin-top:1.5rem;background:#fff;border:1px dashed #9fd4f2;border-radius:var(--radius);padding:1.6rem 1.9rem;display:flex;flex-wrap:wrap;gap:1rem 3rem;align-items:center;justify-content:space-between}
+.hours-card b{color:var(--navy);font-size:1.1rem}
+.hours-card p{color:var(--muted);font-size:.95rem}
+/* faq + booking */
+.faq-book{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:start}
+details{background:#fff;border:1px solid var(--line);border-radius:20px;padding:1.15rem 1.35rem;margin-bottom:.85rem}
+summary{font-weight:800;color:var(--navy);cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--sky);font-size:1.3rem;line-height:1}
+details[open ] summary::after{content:"–"}
+details p{color:var(--muted);font-size:.95rem;margin-top:.6rem}
+.book-card{background:linear-gradient(160deg,#fff,#eaf7fe);border:1px solid var(--line);border-radius:34px;padding:clamp(1.8rem,4vw,2.6rem);box-shadow:var(--shadow)}
+.book-card h2{font-size:clamp(1.7rem,3.4vw,2.3rem);margin:.9rem 0 .6rem}
+form{display:grid;gap:1rem;margin-top:1.4rem}
+label{font-weight:700;font-size:.9rem;color:var(--navy);display:grid;gap:.4rem}
+input,select,textarea{font:inherit;font-weight:500;padding:.85rem 1rem;border:1.5px solid var(--line);border-radius:16px;background:#fff;color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:3px solid #bfe9fb;border-color:var(--sky)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.confirm{display:none;background:#e8f9ee;border:1px solid #a9e5bf;color:#14532d;border-radius:18px;padding:1.1rem 1.25rem;font-size:.95rem}
+.confirm.show{display:block}
+.confirm a{font-weight:800}
+/* footer */
+footer{background:var(--navy);color:#b9d9ee;padding:3.5rem 0 7.5rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2.5rem}
+footer h3{color:#fff;margin-bottom:.8rem;font-size:1.05rem}
+footer a{color:#dcefff;text-decoration:none}
+footer ul{list-style:none;display:grid;gap:.5rem;font-size:.95rem}
+.sample-note{margin-top:2.8rem;border-top:1px solid rgba(255,255,255,.16);padding-top:1.6rem;font-size:.92rem}
+/* floating */
+.floaters{position:fixed;right:1rem;bottom:1rem;z-index:60;display:flex;flex-direction:column;gap:.65rem}
+.floaters a{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;text-decoration:none;color:#fff;box-shadow:0 14px 30px -10px rgba(11,42,74,.5);transition:transform .25s;position:relative}
+.floaters a:hover{transform:scale(1.08)}
+.floaters svg{width:24px;height:24px;fill:currentColor}
+.f-book{background:linear-gradient(140deg,var(--sky),#1d8fd0)}
+.f-wa{background:#22b358}
+.f-call{background:var(--navy)}
+.floaters a::after{content:attr(data-label);position:absolute;right:calc(100% + .6rem);top:50%;transform:translateY(-50%);background:var(--navy);color:#fff;font-size:.78rem;font-weight:700;padding:.35rem .75rem;border-radius:999px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s}
+.floaters a:hover::after,.floaters a:focus-visible::after{opacity:1}
+/* reveal (JS adds .pre only when JS runs, so no-JS sees everything) */
+.pre{opacity:0;transform:translateY(34px)}
+.pre.in{opacity:1;transform:none;transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .marquee-track{animation:none}
+  .pre{opacity:1;transform:none}
+  *{transition:none!important}
+}
+@media (max-width:980px){
+  .hero-grid,.about-grid,.faq-book{grid-template-columns:1fr}
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .loc-grid{grid-template-columns:1fr 1fr}
+  .doc-grid{grid-template-columns:1fr}
+  .surgery-band{grid-template-columns:1fr}
+  .nav-links{display:none}
+  .hero-card{left:.6rem}
+}
+@media (max-width:600px){
+  .svc-grid,.loc-grid,.form-row,.surgery-list,.foot-grid{grid-template-columns:1fr}
+  .doc{grid-template-columns:1fr}
+  .doc img{aspect-ratio:16/10;min-height:0}
+  .doc-initial{min-height:150px}
+  .nav-call .btn{padding:.7rem 1.1rem;font-size:.88rem}
+  .logo span{display:none}
+  .floaters a{width:52px;height:52px}
+  .hero-badge{right:0}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="Aashwi ENT Hospital home">
+      <span class="logo-mark">a</span>
+      <span><b>Aashwi ENT Hospital</b><span>Bodakdev · Ahmedabad</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#about">About</a><a href="#services">Services</a><a href="#doctors">Doctors</a>
+      <a href="#locations">Locations</a><a href="#faq">FAQ</a>
+    </nav>
+    <span class="nav-call"><a class="btn btn-navy" href="tel:+919979891672">☎ +91 99798 91672</a></span>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div data-reveal>
+      <span class="eyebrow">Ear · Nose · Throat · Skull Base</span>
+      <h1>Care you can trust, <em>treatment you can believe.</em></h1>
+      <p>Aashwi ENT Hospital on Drive-In Road, Bodakdev is a specialised hospital for diseases of the ear, nose and throat — along with skull base, sleep apnea, snoring and head &amp; neck cancer care.</p>
+      <div class="hero-cta">
+        <a class="btn btn-sky" href="#book">Book an appointment</a>
+        <a class="btn btn-ghost" href="#services">Explore services ↓</a>
+      </div>
+      <div class="hero-facts">
+        <span class="chip">★ 4.7 <small>· 896 ratings on JustDial</small></span>
+        <span class="chip">4 centres <small>Drive-In · Bopal · Chandlodiya · Gandhinagar</small></span>
+        <span class="chip">Mon–Sat <small>10 AM – 5 PM (hospital listing)</small></span>
+      </div>
+    </div>
+    <div class="hero-media" data-reveal>
+      <div class="main"><img src="https://images.jdmagicbox.com/comp/ahmedabad/78/079ppe12978/catalogue/aashwi-ent-hospital-bodakdev-ahmedabad-ent-doctors-4rjgbzwa1l.jpg" alt="Aashwi ENT Hospital building, Bodakdev, Ahmedabad" fetchpriority="high"></div>
+      <span class="hero-badge">Opp. Drive-In Cinema gate</span>
+      <div class="hero-card"><b>25, Sumangalam Society</b><span>Drive-In Road, Bodakdev, Ahmedabad – 380054</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee">
+  <span>Micro Ear Surgery</span><span>Endoscopic Sinus Care</span><span>Cochlear Implant</span><span>Sleep Apnea &amp; Snoring</span><span>Voice &amp; Thyroid</span><span>Vertigo</span><span>Head &amp; Neck Cancer</span><span>Hearing Aids &amp; Audiometry</span>
+</div></div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <figure class="about-media" data-reveal>
+      <img src="https://drmanishgoyal.com/wp-content/uploads/2015/05/8DrManishGoyalSAlHospital-img-10.jpg" alt="Dr. Manish Goyal at Aashwi ENT Hospital" loading="lazy">
+      <figcaption>Dr. Manish Goyal at Aashwi ENT Hospital. Photo: drmanishgoyal.com</figcaption>
+    </figure>
+    <div data-reveal>
+      <span class="eyebrow">About the hospital</span>
+      <h2>A specialised ENT hospital, built around one focus.</h2>
+      <p class="lead">Aashwi ENT Hospital specialises in treating ear, nose and throat diseases, as well as most head and neck ailments — with microsurgery supported by diagnostic and therapeutic equipment, flexible and rigid endoscopes, a video camera system and fine binocular microscopes in the outpatient department.</p>
+      <ul class="facility-list">
+        <li><span class="dot">🕐</span><div><b>24-hour support under one roof</b><p>The hospital lists a dedicated 24-hour pharmacy, ICCU, pathology, stretcher and lift for patient support.</p></div></li>
+        <li><span class="dot">🔬</span><div><b>Operating microscope &amp; endocamera</b><p>For ear and microlaryngeal surgeries, with endoscopes for nose and sinus procedures.</p></div></li>
+        <li><span class="dot">🎧</span><div><b>Sound-treated audiometry room</b><p>Audiometry and tympanometry for hearing assessment, alongside hearing-aid services.</p></div></li>
+        <li><span class="dot">🧪</span><div><b>Automated diagnostic laboratory</b><p>Bar-coded, bi-directionally interfaced lab with an intelligent laboratory information system.</p></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <span class="eyebrow">What we treat</span>
+      <h2>Diagnostics &amp; care, from ear to skull base.</h2>
+      <p class="lead">The hospital's listed diagnostics cover micro ear, endoscopic nose &amp; sinus, voice, thyroid, vertigo and head &amp; neck cancer.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc" data-reveal><div class="icon">👂</div><h3>Ear Care</h3><p>Hearing loss, ear infections, tinnitus and vertigo — with audiological evaluations, hearing aids, tympanoplasty and cochlear implants.</p><ul><li>Micro ear</li><li>Audiometry</li><li>Hearing aids</li></ul></article>
+      <article class="svc" data-reveal><div class="icon">👃</div><h3>Nasal &amp; Sinus Care</h3><p>Chronic sinusitis, nasal polyps, deviated septum and allergic rhinitis — medical management, endoscopic sinus surgery and functional rhinoplasty.</p><ul><li>Endoscopy</li><li>FESS</li><li>Allergy</li></ul></article>
+      <article class="svc" data-reveal><div class="icon">🗣️</div><h3>Throat &amp; Voice Care</h3><p>Vocal cord nodules, laryngitis, tonsillitis and swallowing difficulties — voice therapy, phonosurgery and tonsillectomy.</p><ul><li>Voice</li><li>Speech therapy</li><li>Tonsils</li></ul></article>
+      <article class="svc" data-reveal><div class="icon">🧒</div><h3>Pediatric ENT Care</h3><p>ENT care for children — ear infections, tonsillitis, adenoid problems and speech disorders.</p><ul><li>Adenoids</li><li>Ear infections</li></ul></article>
+      <article class="svc" data-reveal><div class="icon">🌙</div><h3>Sleep Apnea &amp; Snoring</h3><p>A named specialisation of the hospital, including sleep apnea surgery for snoring and sleep-disordered breathing.</p><ul><li>Sleep apnea surgery</li><li>Snoring</li></ul></article>
+      <article class="svc" data-reveal><div class="icon">🩺</div><h3>Head &amp; Neck Surgery</h3><p>Thyroidectomy, parotidectomy and neck dissection, plus thyroid and head &amp; neck cancer care.</p><ul><li>Thyroid</li><li>Cancer surgery</li></ul></article>
+    </div>
+    <div class="surgery-band" data-reveal>
+      <div><h3>Surgeries listed by the hospital</h3><p>Advanced procedures the hospital lists on its own website — ask the team what is right for your condition.</p></div>
+      <ul class="surgery-list">
+        <li>Sleep Apnea Surgery</li><li>Head &amp; Neck Cancer Surgery</li>
+        <li>Coblation Surgery</li><li>Cochlear Implant</li>
+        <li>CSF Leak Repair</li><li>Skull Base Surgery</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- DOCTORS -->
+<section id="doctors">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <span class="eyebrow">Experienced team</span>
+      <h2>Meet the specialists.</h2>
+      <p class="lead">The medical specialists named on the hospital's website.</p>
+    </div>
+    <div class="doc-grid">
+      <article class="doc" data-reveal>
+        <img src="https://healthfinder.in/media/doctors/dr-manish-goyal.webp" alt="Portrait of Dr. Manish Goyal" loading="lazy">
+        <div class="doc-body">
+          <h3>Dr. Manish Goyal</h3>
+          <p class="qual">MBBS, MS (ENT)</p>
+          <p>ENT specialist at Aashwi ENT Hospital, Bodakdev. Lybrate lists 20 years of experience; his practice spans the hospital's Drive-In, Bopal, Chandlodiya and Gandhinagar centres.</p>
+        </div>
+      </article>
+      <article class="doc" data-reveal>
+        <div class="doc-initial" aria-hidden="true">M</div>
+        <div class="doc-body">
+          <h3>Dr. Mihir Mehta</h3>
+          <p class="qual">MS (ENT), DLO</p>
+          <p>ENT specialist named on the hospital's team page. Lybrate lists 24 years of experience with MS-ENT and a Diploma in Otorhinolaryngology (DLO).</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATIONS -->
+<section class="locations" id="locations">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <span class="eyebrow">Timings &amp; location</span>
+      <h2>Four centres, one phone call away.</h2>
+      <p class="lead">Drive-In Road is the main hospital; Bopal, Chandlodiya and Gandhinagar bring Aashwi ENT care closer to home.</p>
+    </div>
+    <div class="loc-grid">
+      <article class="loc main-loc" data-reveal><span class="tag">Main hospital</span><h3>Drive-In Road, Bodakdev</h3><p>25, Sumangalam Co-operative Housing Society, opp. Drive-In Cinema Main Gate, Bodakdev, Ahmedabad – 380054</p><a href="tel:+919979891672">☎ +91 99798 91672</a></article>
+      <article class="loc" data-reveal><span class="tag">Centre</span><h3>Bopal</h3><p>116, Gala Magnus, Safal Parisar Road, South Bopal, Ahmedabad</p><a href="tel:+919825622240">☎ 98256 22240</a></article>
+      <article class="loc" data-reveal><span class="tag">Centre</span><h3>Chandlodiya</h3><p>308, Shlok Infinity, Gota Road, opp. Vishwakarma Temple, Chandlodiya, Ahmedabad – 382481</p><a href="tel:+919825622230">☎ 98256 22230</a></article>
+      <article class="loc" data-reveal><span class="tag">Centre</span><h3>Gandhinagar</h3><p>G 14/15, Sarthak Mall, KH Road, near Atria Business Hub, Sargasan, Gandhinagar – 382423</p><a href="tel:+919265468244">☎ 92654 68244</a></article>
+    </div>
+    <div class="hours-card" data-reveal>
+      <div><b>Hospital hours: Monday – Saturday, 10:00 AM – 5:00 PM</b><p>As listed on the hospital website. Doctor consultation timings can differ by centre — please call to confirm your slot. Email: <a href="mailto:info@aashwient.com">info@aashwient.com</a></p></div>
+      <a class="btn btn-navy" href="https://www.google.com/maps/search/?api=1&amp;query=Aashwi+ENT+Hospital+Drive+In+Road+Bodakdev+Ahmedabad+380054" target="_blank" rel="noopener">Get directions ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ + BOOK -->
+<section id="faq">
+  <div class="wrap faq-book">
+    <div data-reveal>
+      <span class="eyebrow">Good to know</span>
+      <h2 style="margin:1.1rem 0 1.6rem">Questions, answered.</h2>
+      <details><summary>Where is Aashwi ENT Hospital?</summary><p>The main hospital is at 25, Sumangalam Co-operative Housing Society, opposite the Drive-In Cinema main gate on Drive-In Road, Bodakdev, Ahmedabad – 380054. There are also centres in Bopal, Chandlodiya and Gandhinagar.</p></details>
+      <details><summary>What does the hospital specialise in?</summary><p>Diseases of the ear, nose and throat, along with skull base conditions, sleep apnea and snoring, and head &amp; neck cancer. Listed diagnostics include micro ear, endoscopic nose &amp; sinus, voice, thyroid and vertigo.</p></details>
+      <details><summary>How do I book an appointment?</summary><p>Call or WhatsApp <a href="tel:+919979891672">+91 99798 91672</a>, or use the appointment form on this page to prepare your request.</p></details>
+      <details><summary>What are the hospital timings?</summary><p>The hospital website lists Monday to Saturday, 10:00 AM to 5:00 PM. Individual doctor timings may vary by centre, so a quick call before visiting is best.</p></details>
+      <details><summary>Is hearing testing available?</summary><p>Yes — the hospital lists a sound-treated audiometry room with audiometry and tympanometry, along with hearing-aid services.</p></details>
+    </div>
+    <div class="book-card" id="book" data-reveal>
+      <span class="eyebrow">Book a visit</span>
+      <h2>Request an appointment</h2>
+      <p class="lead" style="font-size:1rem">Fill this in and we'll prepare your request — then confirm instantly on WhatsApp or by phone.</p>
+      <form id="bookForm" novalidate>
+        <div class="form-row">
+          <label>Your name<input name="name" required autocomplete="name" placeholder="Full name"></label>
+          <label>Mobile number<input name="phone" required type="tel" autocomplete="tel" placeholder="10-digit mobile"></label>
+        </div>
+        <div class="form-row">
+          <label>Centre
+            <select name="centre"><option>Drive-In Road, Bodakdev</option><option>Bopal</option><option>Chandlodiya</option><option>Gandhinagar</option></select>
+          </label>
+          <label>Concern
+            <select name="concern"><option>Ear / hearing</option><option>Nose / sinus / allergy</option><option>Throat / voice</option><option>Snoring / sleep apnea</option><option>Vertigo</option><option>Child ENT</option><option>Other</option></select>
+          </label>
+        </div>
+        <label>Preferred date<input name="date" type="date"></label>
+        <label>Anything we should know? <span style="color:var(--muted);font-weight:500">(optional)</span><textarea name="note" rows="3" placeholder="Briefly describe your concern"></textarea></label>
+        <button class="btn btn-sky" type="submit" style="justify-content:center">Request appointment →</button>
+        <div class="confirm" id="confirm" role="status"></div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>Aashwi ENT Hospital</h3>
+        <p>25, Sumangalam Co-operative Housing Society,<br>opp. Drive-In Cinema Main Gate, Drive-In Road,<br>Bodakdev, Ahmedabad – 380054</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="tel:+919979891672">☎ +91 99798 91672</a></li>
+          <li><a href="https://wa.me/919979891672" target="_blank" rel="noopener">WhatsApp us</a></li>
+          <li><a href="mailto:info@aashwient.com">info@aashwient.com</a></li>
+          <li>Mon–Sat · 10 AM – 5 PM</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Centres</h3>
+        <ul><li>Drive-In Road, Bodakdev</li><li>Bopal</li><li>Chandlodiya</li><li>Gandhinagar</li></ul>
+      </div>
+    </div>
+    <p class="sample-note"><strong style="color:#fff">Sample website concept by KILN. — Creative + Technology Studio. Not the official website.</strong><br>
+    Details shown are drawn from the hospital's public website and listings for demonstration; please confirm timings and availability with the hospital.</p>
+  </div>
+</footer>
+
+<div class="floaters">
+  <a class="f-book" href="#book" data-label="Book appointment" aria-label="Book an appointment">
+    <svg viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 16H5V10h14v10zM5 8V6h14v2H5z"/></svg>
+  </a>
+  <a class="f-wa" href="https://wa.me/919979891672" target="_blank" rel="noopener" data-label="WhatsApp" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+  </a>
+  <a class="f-call" href="tel:+919979891672" data-label="Call hospital" aria-label="Call Aashwi ENT Hospital">
+    <svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+  </a>
+</div>
+
+<script>
+// Reveal on scroll — classes added by JS only, so content is fully visible without JS.
+(function(){
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els = document.querySelectorAll('[data-reveal]');
+  if (reduced || !('IntersectionObserver' in window)) return;
+  els.forEach(function(el){ el.classList.add('pre'); });
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+  els.forEach(function(el){ io.observe(el); });
+  // Safety: reveal anything still hidden after 3.5s
+  setTimeout(function(){ els.forEach(function(el){ el.classList.add('in'); }); }, 3500);
+})();
+// Duplicate marquee content for a seamless loop
+(function(){
+  var t = document.getElementById('marquee');
+  if (t) t.innerHTML += t.innerHTML;
+})();
+// Appointment form — front-end only, prepares a WhatsApp request
+document.getElementById('bookForm').addEventListener('submit', function(ev){
+  ev.preventDefault();
+  var f = ev.target, c = document.getElementById('confirm');
+  var name = f.name.value.trim(), phone = f.phone.value.trim();
+  if (!name || phone.replace(/\D/g,'').length < 10){
+    c.className = 'confirm show';
+    c.style.background = '#fdecec'; c.style.borderColor = '#f3b8b8'; c.style.color = '#7a1f1f';
+    c.textContent = 'Please add your name and a valid 10-digit mobile number so the hospital can reach you.';
+    return;
+  }
+  var msg = 'Hello Aashwi ENT Hospital, I would like to book an appointment.%0A'
+    + 'Name: ' + encodeURIComponent(name) + '%0A'
+    + 'Mobile: ' + encodeURIComponent(phone) + '%0A'
+    + 'Centre: ' + encodeURIComponent(f.centre.value) + '%0A'
+    + 'Concern: ' + encodeURIComponent(f.concern.value)
+    + (f.date.value ? '%0APreferred date: ' + encodeURIComponent(f.date.value) : '')
+    + (f.note.value.trim() ? '%0ANote: ' + encodeURIComponent(f.note.value.trim()) : '');
+  c.className = 'confirm show';
+  c.style.background = ''; c.style.borderColor = ''; c.style.color = '';
+  c.innerHTML = '<strong>Thank you, ' + name.replace(/</g,'&lt;') + '.</strong> Your appointment request is ready. '
+    + '<a href="https://wa.me/919979891672?text=' + msg + '" target="_blank" rel="noopener">Send it on WhatsApp →</a> '
+    + 'or call <a href="tel:+919979891672">+91 99798 91672</a> to confirm your slot.';
+  c.scrollIntoView({behavior:'smooth', block:'nearest'});
+});
+</script>
+</body>
+</html>

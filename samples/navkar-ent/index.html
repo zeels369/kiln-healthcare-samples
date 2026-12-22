@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Navkar ENT Hospital · Kansara Hospital — Paldi, Ahmedabad | ENT &amp; Dental Care Since 1988</title>
+<meta name="description" content="Navkar ENT Hospital / Kansara ENT & Dental Hospital, Mahalaxmi Five Roads, Paldi, Ahmedabad. ENT and dental treatment under one roof since 1988 — ear, nose, throat, head & neck, jaw and teeth.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --royal:#0a2463; --royal-2:#123a8f; --royal-3:#1d4fc4; --ink:#0b1633;
+  --silver:#c7cedb; --silver-2:#e8ecf3; --silver-3:#f4f6fa; --line:#d9dfea;
+  --muted:#55627d; --white:#fff; --wa:#1faa55;
+  --serif:'Fraunces',Georgia,serif; --sans:'Inter',system-ui,-apple-system,sans-serif;
+  --shadow:0 24px 60px -24px rgba(10,36,99,.35);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--silver-3);line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92%);margin:0 auto}
+h1,h2,h3{font-family:var(--serif);line-height:1.12;font-weight:600}
+.eyebrow{letter-spacing:.28em;text-transform:uppercase;font-size:.7rem;font-weight:800;color:var(--royal-3)}
+.eyebrow::before{content:"";display:inline-block;width:34px;height:1px;background:linear-gradient(90deg,transparent,var(--silver));vertical-align:middle;margin-right:12px}
+/* reveal — content visible without JS; .js gates the hidden start state */
+.js .rv{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+.js .rv.d1{transition-delay:.12s}.js .rv.d2{transition-delay:.24s}.js .rv.d3{transition-delay:.36s}
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:60;transition:background .4s,box-shadow .4s;color:#fff}
+header.scrolled{background:rgba(8,28,79,.92);backdrop-filter:blur(14px);box-shadow:0 10px 40px -18px rgba(0,0,0,.5)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0}
+.brand{display:flex;align-items:center;gap:13px;min-width:0}
+.crest{flex:0 0 auto;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-weight:700;font-size:1.25rem;color:var(--royal);
+  background:conic-gradient(from 210deg,#f7f9fc,#aeb9cc,#eef1f7,#93a2ba,#f7f9fc);box-shadow:inset 0 0 0 2px rgba(255,255,255,.7),0 8px 20px -8px rgba(0,0,0,.45)}
+.brand b{font-family:var(--serif);font-size:1.08rem;display:block;line-height:1.15;white-space:nowrap}
+.brand span{font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:var(--silver)}
+nav.links{display:flex;gap:28px;font-size:.88rem;font-weight:600}
+nav.links a{opacity:.88;position:relative;padding:4px 0}
+nav.links a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:linear-gradient(90deg,var(--silver),#fff);transition:width .35s}
+nav.links a:hover{opacity:1}nav.links a:hover::after{width:100%}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 26px;border-radius:999px;font-weight:700;font-size:.92rem;border:1px solid transparent;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn-silver{background:linear-gradient(135deg,#fdfefe,#c3cddd 55%,#eef1f7);color:var(--royal);box-shadow:0 14px 30px -12px rgba(0,0,0,.45)}
+.btn-royal{background:linear-gradient(135deg,var(--royal-3),var(--royal));color:#fff;box-shadow:0 16px 34px -14px rgba(10,36,99,.6)}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff;background:rgba(255,255,255,.06)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.nav .btn{padding:10px 20px}
+/* hero */
+.hero{position:relative;color:#fff;padding:158px 0 0;overflow:hidden;
+  background:radial-gradient(900px 520px at 85% -10%,rgba(64,116,230,.55),transparent 60%),
+             radial-gradient(700px 500px at -10% 110%,rgba(29,79,196,.5),transparent 60%),
+             linear-gradient(160deg,#071a4a 0%,var(--royal) 46%,#0d2f7d 100%)}
+.hero::before{content:"";position:absolute;inset:0;background:
+  repeating-linear-gradient(115deg,transparent 0 90px,rgba(255,255,255,.025) 90px 91px);pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center;padding-bottom:74px}
+.pill{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(199,206,219,.45);border-radius:999px;padding:7px 16px;font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--silver-2);background:rgba(255,255,255,.05)}
+.pill i{width:7px;height:7px;border-radius:50%;background:#7ee2a8;box-shadow:0 0 0 0 rgba(126,226,168,.6);animation:pulse 2.4s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(126,226,168,0)}100%{box-shadow:0 0 0 0 rgba(126,226,168,0)}}
+.hero h1{font-size:clamp(2.5rem,5.4vw,4.3rem);margin:24px 0 8px;font-weight:600}
+.hero h1 em{font-style:italic;background:linear-gradient(100deg,#fff,#b9c6de 60%,#eef2f9);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{font-size:clamp(1rem,1.6vw,1.16rem);color:#ccd6ea;max-width:34rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin:32px 0 38px}
+.hero-facts{display:flex;flex-wrap:wrap;gap:0;border-top:1px solid rgba(199,206,219,.3)}
+.hero-facts div{padding:16px 26px 4px 0;margin-right:26px}
+.hero-facts b{font-family:var(--serif);font-size:1.55rem;display:block;line-height:1}
+.hero-facts span{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--silver)}
+.arch{position:relative}
+.arch img{width:100%;height:min(560px,68vh);object-fit:cover;border-radius:230px 230px 22px 22px;
+  border:1px solid rgba(255,255,255,.35);box-shadow:var(--shadow)}
+.arch::after{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid rgba(199,206,219,.5);border-radius:230px 230px 22px 22px;z-index:-1}
+.arch-card{position:absolute;left:-26px;bottom:34px;background:rgba(255,255,255,.96);color:var(--ink);border-radius:16px;padding:15px 19px;box-shadow:var(--shadow);max-width:270px}
+.arch-card b{font-family:var(--serif);font-size:1rem;display:block}
+.arch-card span{font-size:.8rem;color:var(--muted)}
+/* marquee */
+.marquee{background:linear-gradient(90deg,#dfe5ef,#f7f9fc,#d3dbe9);border-block:1px solid var(--line);overflow:hidden;padding:15px 0}
+.mq-track{display:flex;gap:0;width:max-content;animation:mq 34s linear infinite}
+.mq-track span{font-family:var(--serif);font-style:italic;font-size:1.02rem;color:var(--royal);padding:0 26px;white-space:nowrap}
+.mq-track span::after{content:"✦";font-style:normal;font-size:.7rem;color:#8fa0bd;margin-left:52px;vertical-align:2px}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* sections */
+section{padding:96px 0}
+.sec-head{max-width:44rem;margin-bottom:52px}
+.sec-head h2{font-size:clamp(1.9rem,3.6vw,2.9rem);margin:14px 0 14px;color:var(--royal)}
+.sec-head p{color:var(--muted)}
+.center{margin-inline:auto;text-align:center}
+.center .eyebrow::after{content:"";display:inline-block;width:34px;height:1px;background:linear-gradient(90deg,var(--silver),transparent);vertical-align:middle;margin-left:12px}
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about-imgs{position:relative;padding-bottom:56px}
+.about-imgs .main{width:86%;height:430px;object-fit:cover;border-radius:22px;box-shadow:var(--shadow)}
+.about-imgs .small{position:absolute;right:0;bottom:0;width:52%;height:240px;object-fit:cover;border-radius:18px;border:6px solid var(--silver-3);box-shadow:var(--shadow)}
+.since{position:absolute;top:-22px;left:-8px;background:linear-gradient(150deg,var(--royal-3),var(--royal));color:#fff;border-radius:16px;padding:14px 20px;box-shadow:var(--shadow);text-align:center}
+.since b{font-family:var(--serif);font-size:1.7rem;display:block;line-height:1}
+.since span{font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;color:var(--silver)}
+.about-copy p{color:var(--muted);margin-bottom:16px}
+.about-copy p strong{color:var(--ink)}
+.checks{list-style:none;margin:24px 0 30px;display:grid;grid-template-columns:1fr 1fr;gap:12px 22px}
+.checks li{display:flex;gap:10px;font-size:.93rem;font-weight:600}
+.checks li::before{content:"✓";flex:0 0 auto;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:.72rem;color:#fff;background:linear-gradient(140deg,var(--royal-3),var(--royal))}
+/* services */
+#services{background:linear-gradient(180deg,#fff,var(--silver-3));border-block:1px solid var(--line)}
+.svc-cols{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.svc-panel{border-radius:24px;padding:38px 36px;position:relative;overflow:hidden}
+.svc-panel.ent{background:linear-gradient(160deg,#0d2f7d,var(--royal) 60%,#071a4a);color:#fff;box-shadow:var(--shadow)}
+.svc-panel.dental{background:#fff;border:1px solid var(--line);box-shadow:0 20px 44px -28px rgba(10,36,99,.3)}
+.svc-panel h3{font-size:1.7rem;margin:10px 0 6px}
+.svc-panel.ent h3{color:#fff}.svc-panel.dental h3{color:var(--royal)}
+.svc-panel .lede{font-size:.94rem;margin-bottom:24px}
+.svc-panel.ent .lede{color:#c4d0e8}.svc-panel.dental .lede{color:var(--muted)}
+.svc-icon{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;font-size:1.45rem}
+.ent .svc-icon{background:rgba(255,255,255,.1);border:1px solid rgba(199,206,219,.4)}
+.dental .svc-icon{background:var(--silver-2);border:1px solid var(--line)}
+.svc-list{list-style:none;display:grid;gap:0}
+.svc-list li{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12.5px 2px;font-size:.95rem;font-weight:600}
+.ent .svc-list li{border-bottom:1px solid rgba(199,206,219,.18)}
+.dental .svc-list li{border-bottom:1px solid var(--silver-2)}
+.svc-list li:last-child{border-bottom:0}
+.svc-list li i{font-style:normal;font-size:.78rem;color:#93a5c6;transition:transform .3s}
+.svc-list li:hover i{transform:translateX(4px)}
+.facility{margin-top:26px;background:#fff;border:1px solid var(--line);border-radius:24px;padding:34px 36px}
+.facility h3{color:var(--royal);font-size:1.35rem;margin-bottom:18px}
+.fac-tags{display:flex;flex-wrap:wrap;gap:10px}
+.fac-tags span{font-size:.85rem;font-weight:600;color:var(--royal);background:linear-gradient(135deg,var(--silver-3),var(--silver-2));border:1px solid var(--line);border-radius:999px;padding:8px 16px;transition:transform .25s}
+.fac-tags span:hover{transform:translateY(-2px)}
+/* doctors */
+.doc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.doc{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:transform .4s,box-shadow .4s}
+.doc:hover{transform:translateY(-8px);box-shadow:var(--shadow)}
+.doc .ph{height:250px;overflow:hidden;background:linear-gradient(160deg,var(--silver-2),#cdd6e6);position:relative}
+.doc .ph img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.doc:hover .ph img{transform:scale(1.06)}
+.doc .mono{height:100%;display:grid;place-items:center;font-family:var(--serif);font-size:3.4rem;color:var(--royal);background:
+  radial-gradient(240px 180px at 50% 0%,rgba(29,79,196,.18),transparent),linear-gradient(160deg,#eef1f7,#ccd6e8)}
+.doc .body{padding:22px}
+.doc h3{font-size:1.16rem;color:var(--royal)}
+.doc .role{font-size:.74rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--royal-3);margin:5px 0 10px}
+.doc p{font-size:.88rem;color:var(--muted)}
+.doc-note{margin-top:22px;font-size:.85rem;color:var(--muted);text-align:center}
+/* visit */
+#visit{background:linear-gradient(160deg,#071a4a,var(--royal) 55%,#0d2f7d);color:#fff;position:relative;overflow:hidden}
+#visit::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 420px at 90% 0%,rgba(64,116,230,.45),transparent 60%)}
+#visit .wrap{position:relative}
+#visit .sec-head h2{color:#fff}#visit .sec-head p{color:#c4d0e8}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr 1.15fr;gap:22px}
+.vcard{background:rgba(255,255,255,.06);border:1px solid rgba(199,206,219,.32);border-radius:22px;padding:30px;backdrop-filter:blur(6px)}
+.vcard h3{font-size:1.25rem;margin-bottom:16px}
+.vcard .ic{font-size:1.5rem;margin-bottom:12px;display:block}
+.hours{list-style:none;font-size:.94rem}
+.hours li{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid rgba(199,206,219,.18)}
+.hours li:last-child{border:0}
+.hours b{color:#fff}.hours span{color:#c4d0e8;text-align:right}
+.vcard p{color:#c4d0e8;font-size:.94rem}
+.vcard a.tel{font-family:var(--serif);font-size:1.45rem;color:#fff;display:block;margin:6px 0 4px}
+.mapbox{border-radius:22px;overflow:hidden;border:1px solid rgba(199,206,219,.32);min-height:300px}
+.mapbox iframe{width:100%;height:100%;min-height:300px;border:0;display:block;filter:saturate(.85)}
+/* faq */
+.faq{max-width:820px;margin:0 auto;display:grid;gap:14px}
+details{background:#fff;border:1px solid var(--line);border-radius:18px;padding:0 26px;transition:box-shadow .3s}
+details[open]{box-shadow:0 18px 40px -26px rgba(10,36,99,.35)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font-weight:700;color:var(--royal);font-size:1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--serif);font-size:1.5rem;color:var(--royal-3);transition:transform .35s;flex:0 0 auto}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 22px;color:var(--muted);font-size:.94rem}
+/* appointment */
+#book{background:linear-gradient(180deg,var(--silver-3),#e6ebf4)}
+.book-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:56px;align-items:center}
+.book-copy h2{font-size:clamp(1.9rem,3.4vw,2.7rem);color:var(--royal);margin:14px 0}
+.book-copy p{color:var(--muted);margin-bottom:14px}
+.book-points{list-style:none;margin-top:20px;display:grid;gap:12px;font-weight:600;font-size:.95rem}
+.book-points li{display:flex;gap:11px;align-items:center}
+.book-points li::before{content:"";width:9px;height:9px;border-radius:50%;background:linear-gradient(140deg,var(--royal-3),var(--royal));flex:0 0 auto}
+form.card{background:#fff;border:1px solid var(--line);border-radius:26px;padding:38px;box-shadow:var(--shadow)}
+form.card h3{color:var(--royal);font-size:1.45rem;margin-bottom:6px}
+form.card .hint{font-size:.87rem;color:var(--muted);margin-bottom:24px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{margin-bottom:16px}
+label{display:block;font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--royal);margin-bottom:7px}
+input,select,textarea{width:100%;padding:13px 15px;border:1.5px solid var(--line);border-radius:12px;font:inherit;font-size:.95rem;background:var(--silver-3);transition:border-color .25s,background .25s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--royal-3);background:#fff}
+textarea{resize:vertical;min-height:82px}
+form .btn{width:100%;justify-content:center;padding:16px;font-size:1rem}
+.confirm{display:none;text-align:center;padding:22px 6px 8px}
+.confirm.show{display:block;animation:pop .55s cubic-bezier(.2,.9,.3,1.4)}
+@keyframes pop{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:scale(1)}}
+.confirm .tick{width:70px;height:70px;margin:0 auto 16px;border-radius:50%;display:grid;place-items:center;font-size:1.9rem;color:#fff;background:linear-gradient(140deg,var(--royal-3),var(--royal));box-shadow:var(--shadow)}
+.confirm h3{color:var(--royal);font-size:1.5rem;margin-bottom:8px}
+.confirm p{color:var(--muted);font-size:.94rem;max-width:26rem;margin:0 auto 20px}
+.confirm .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+/* footer */
+footer{background:#060f2c;color:#aebad2;padding:64px 0 34px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:44px;padding-bottom:40px;border-bottom:1px solid rgba(199,206,219,.16)}
+footer h4{font-family:var(--serif);color:#fff;font-size:1.15rem;margin-bottom:14px}
+footer p,footer li{font-size:.9rem}
+footer ul{list-style:none;display:grid;gap:9px}
+footer a:hover{color:#fff}
+.sample-note{padding-top:26px;font-size:.82rem;text-align:center;color:#8b99b8}
+/* floating buttons */
+.fabs{position:fixed;right:18px;bottom:18px;z-index:70;display:flex;flex-direction:column;gap:11px}
+.fab{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;color:#fff;box-shadow:0 14px 30px -10px rgba(0,0,0,.5);transition:transform .25s;position:relative}
+.fab:hover{transform:translateY(-3px) scale(1.05)}
+.fab svg{width:21px;height:21px;fill:currentColor}
+.fab.book{background:linear-gradient(140deg,var(--royal-3),var(--royal))}
+.fab.wa{background:linear-gradient(140deg,#27c463,var(--wa))}
+.fab.call{background:linear-gradient(140deg,#fdfefe,#b9c4d8);color:var(--royal)}
+.fab span{position:absolute;right:56px;top:50%;transform:translateY(-50%) translateX(6px);background:var(--ink);color:#fff;font-size:.72rem;font-weight:700;padding:5px 11px;border-radius:999px;white-space:nowrap;opacity:0;pointer-events:none;transition:.25s}
+.fab:hover span{opacity:1;transform:translateY(-50%)}
+@media(max-width:1020px){
+  .doc-grid{grid-template-columns:1fr 1fr}
+  .visit-grid{grid-template-columns:1fr 1fr}.mapbox{grid-column:1/-1}
+}
+@media(max-width:860px){
+  nav.links{display:none}
+  .hero{padding-top:128px}
+  .hero-grid,.about-grid,.svc-cols,.book-grid{grid-template-columns:1fr;gap:44px}
+  .arch img{height:420px}
+  .arch-card{left:12px}
+  section{padding:68px 0}
+  .foot-grid{grid-template-columns:1fr;gap:30px}
+  .visit-grid{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+  .brand b{font-size:.95rem}.brand span{display:none}
+  .nav .btn{display:none}
+  .doc-grid{grid-template-columns:1fr}
+  .checks{grid-template-columns:1fr}
+  .frow{grid-template-columns:1fr}
+  form.card{padding:28px 22px}
+  .svc-panel,.facility{padding:28px 22px}
+  .about-imgs .main{height:320px}
+  .hero-facts div{padding-right:16px;margin-right:16px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
+  .js .rv{opacity:1;transform:none}
+  .mq-track{animation:none;flex-wrap:wrap;width:auto}
+}
+</style>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Navkar ENT Hospital — Kansara Hospital, home">
+      <span class="crest">N</span>
+      <span><b>Navkar ENT Hospital</b><span>Kansara ENT &amp; Dental · Paldi</span></span>
+    </a>
+    <nav class="links" aria-label="Primary">
+      <a href="#about">About</a><a href="#services">Treatments</a><a href="#doctors">Doctors</a>
+      <a href="#visit">Visit Us</a><a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-silver" href="#book">Book Appointment</a>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill rv"><i></i> Paldi, Ahmedabad · Since 1988</span>
+      <h1 class="rv d1">Ear, nose, throat —<br>and the smile<br><em>under one roof.</em></h1>
+      <p class="sub rv d2">Navkar ENT Hospital / Kansara ENT &amp; Dental Hospital has served Paldi since 1988, bringing advanced diagnostic and therapeutic care for the ear, nose, throat, head &amp; neck, jaw and teeth together in one hospital.</p>
+      <div class="hero-cta rv d2">
+        <a class="btn btn-silver" href="#book">Book an Appointment →</a>
+        <a class="btn btn-ghost" href="tel:+916351155061">☎ +91 63511 55061</a>
+      </div>
+      <div class="hero-facts rv d3">
+        <div><b>1988</b><span>Serving Paldi since</span></div>
+        <div><b>ENT + Dental</b><span>One hospital</span></div>
+        <div><b>OT + Indoor</b><span>Rooms &amp; theatre</span></div>
+      </div>
+    </div>
+    <div class="arch rv d1">
+      <img src="https://files.yappe.in/place/full/dr-atul-h-kansara-dr-anuj-a-kansara-3071022.webp" alt="Entrance of Kansara Hospital, rooms 204–205, Merlin Pentagon, Paldi, Ahmedabad" fetchpriority="high">
+      <div class="arch-card">
+        <b>202–205, Merlin Pentagon</b>
+        <span>Mahalaxmi Five Roads, Paldi, Ahmedabad – 380007</span>
+      </div>
+    </div>
+  </div>
+  <div class="marquee" aria-hidden="true"><div class="mq-track" id="mq">
+    <span>Micro Surgery of Ear</span><span>Endoscopic Sinus Surgery</span><span>Audiogram &amp; Hearing Care</span><span>Head &amp; Neck Surgery</span><span>Root Canal Treatment</span><span>Dental Implants</span><span>Orthodontics</span><span>Speech Therapy</span>
+  </div></div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="about-imgs rv">
+      <div class="since"><b>1988</b><span>Established</span></div>
+      <img class="main" src="https://find.gonukkad.com/s3-image/image/business/1034465_merchant_6a149b50c0a52.jpeg" alt="Waiting area inside Kansara Hospital, Paldi" loading="lazy">
+      <img class="small" src="https://content.jdmagicbox.com/v2/comp/ahmedabad/36/079p81236/catalogue/navkar-ent-hospital-paldi-ahmedabad-hospitals-sy1ej-250.jpg" alt="Indoor patient care area at Navkar ENT Hospital, Paldi" loading="lazy">
+    </div>
+    <div class="about-copy">
+      <p class="eyebrow rv">The Hospital</p>
+      <h2 class="rv" style="font-size:clamp(1.9rem,3.6vw,2.8rem);color:var(--royal);margin:14px 0 18px">A Paldi institution,<br>built on preventive care.</h2>
+      <p class="rv">Running since <strong>1988 at a prime location of Paldi</strong>, the hospital is a centre for all kinds of ENT &amp; dental treatment under one roof — with a <strong>fully equipped operation theatre, comfortable indoor rooms</strong>, and advanced surgical machines and instruments.</p>
+      <p class="rv">From your initial examination, diagnosis and treatment plan, reference is always made to current best practice — with treatments for maintenance, rehabilitation, aesthetics and relief delivered keeping your comfort in mind. The hospital believes <strong>preventive care and patient education</strong> are the keys to optimal health.</p>
+      <ul class="checks rv">
+        <li>Consulting rooms with minor &amp; major OT</li>
+        <li>3 indoor rooms with AC, TV &amp; refrigerator</li>
+        <li>Zeiss microscope for microsurgery</li>
+        <li>Karl Storz endoscopy unit</li>
+        <li>Audiology &amp; speech therapy</li>
+        <li>Digital X-ray (Kodak RVG)</li>
+      </ul>
+      <a class="btn btn-royal rv" href="#doctors">Meet the Doctors</a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <p class="eyebrow">Treatments</p>
+      <h2>Two specialities. One address.</h2>
+      <p>ENT and dental care planned together — especially valuable where the ear, jaw, teeth and head &amp; neck meet.</p>
+    </div>
+    <div class="svc-cols">
+      <article class="svc-panel ent rv">
+        <div class="svc-icon" aria-hidden="true">👂</div>
+        <h3>ENT &amp; Head–Neck</h3>
+        <p class="lede">All types of ear, nose and throat surgeries, with audiology and endoscopy on site.</p>
+        <ul class="svc-list">
+          <li>Micro surgery of ear — tympanoplasty, mastoidectomy, stapedectomy <i>→</i></li>
+          <li>Endoscopic sinus surgery <i>→</i></li>
+          <li>Micro surgery of larynx <i>→</i></li>
+          <li>Head &amp; neck surgery — thyroid &amp; parotid gland <i>→</i></li>
+          <li>Diagnosis &amp; treatment of head and neck cancer <i>→</i></li>
+          <li>Audiogram — pure tone &amp; impedance audiology <i>→</i></li>
+          <li>Endoscopy <i>→</i></li>
+          <li>Guidance for cochlear implant surgery <i>→</i></li>
+          <li>Speech therapy <i>→</i></li>
+        </ul>
+      </article>
+      <article class="svc-panel dental rv d1">
+        <div class="svc-icon" aria-hidden="true">🦷</div>
+        <h3>Dental, Jaw &amp; Smile</h3>
+        <p class="lede">From routine cleaning to oral &amp; maxillofacial surgery, implants and smile design.</p>
+        <ul class="svc-list">
+          <li>Root canal treatment <i>→</i></li>
+          <li>Dental implants, caps &amp; bridges <i>→</i></li>
+          <li>Fixed &amp; removable dentures <i>→</i></li>
+          <li>Extraction &amp; wisdom tooth removal <i>→</i></li>
+          <li>Teeth cleaning / scaling &amp; pyorrhea treatment <i>→</i></li>
+          <li>Aesthetic smile designing, veneers &amp; whitening <i>→</i></li>
+          <li>Orthodontic treatment <i>→</i></li>
+          <li>Paediatric dental treatments <i>→</i></li>
+          <li>Oral cyst, tumour &amp; jaw fracture treatment <i>→</i></li>
+        </ul>
+      </article>
+    </div>
+    <div class="facility rv">
+      <h3>Facilities &amp; equipment, as listed by the hospital</h3>
+      <div class="fac-tags">
+        <span>Minor &amp; major operation theatre</span><span>3 indoor patient rooms</span>
+        <span>Zeiss microscope</span><span>Karl Storz endoscopy unit</span><span>Xomed microdebrider</span>
+        <span>Bayne air micro drill</span><span>Radio frequency cautery</span><span>Satellac P5 scaler</span>
+        <span>Kodak RVG digital X-ray</span><span>Audiology unit</span><span>Speech therapy</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DOCTORS -->
+<section id="doctors">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow">Our Team</p>
+      <h2>Doctors of the house of Kansara</h2>
+      <p>A family-led team spanning ENT surgery, oral &amp; maxillofacial surgery and cosmetic dentistry.</p>
+    </div>
+    <div class="doc-grid">
+      <article class="doc rv">
+        <div class="ph"><img src="https://kansarahospital.com/images/doctorpics/dr2.jpg" alt="Dr. Atul Kansara, MS (ENT)" loading="lazy"></div>
+        <div class="body">
+          <h3>Dr. Atul Kansara</h3>
+          <p class="role">MS (ENT) · Founder</p>
+          <p>Pioneer of Kansara Hospital. Passed MS ENT in 1984 from Ahmedabad Civil Hospital and practising for more than three decades. Professor &amp; Head of ENT at LG General Hospital and AMC MET Medical College, Ahmedabad, and honorary ENT Surgeon to H.E. the Governor of Gujarat.</p>
+        </div>
+      </article>
+      <article class="doc rv d1">
+        <div class="ph"><div class="mono" aria-hidden="true">AK</div></div>
+        <div class="body">
+          <h3>Dr. Anuj Kansara</h3>
+          <p class="role">MBBS, DLO · ENT</p>
+          <p>ENT doctor at the hospital, part of the team providing ear, nose, throat and head &amp; neck care at Paldi.</p>
+        </div>
+      </article>
+      <article class="doc rv d2">
+        <div class="ph"><div class="mono" aria-hidden="true">AK</div></div>
+        <div class="body">
+          <h3>Dr. Aniket Kansara</h3>
+          <p class="role">MDS · Oral &amp; Maxillofacial Surgeon</p>
+          <p>Leads oral and maxillofacial surgery — including jaw, oral cyst and tumour care — within the hospital's dental practice.</p>
+        </div>
+      </article>
+      <article class="doc rv d3">
+        <div class="ph"><img src="https://kansarahospital.com/images/doctorpics/dr3.jpg" alt="Dr. Manjita Kansara, BDS, Cosmetic Dentist" loading="lazy"></div>
+        <div class="body">
+          <h3>Dr. Manjita Kansara</h3>
+          <p class="role">BDS · Cosmetic Dentist</p>
+          <p>BDS (2011) from Manubhai Patel Dental College, Vadodara, where she also tutored in endodontics &amp; conservative dentistry. Trained through workshops in cosmetic-aesthetic, paediatric and restorative dentistry; member of the Indian Dental Association.</p>
+        </div>
+      </article>
+    </div>
+    <p class="doc-note rv">Doctor details as published by the hospital. Please call to confirm which doctor is consulting on the day of your visit.</p>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section id="visit">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow" style="color:var(--silver)">Visit Us</p>
+      <h2>At Mahalaxmi Five Roads, Paldi</h2>
+      <p>Morning and evening consulting sessions, Monday to Saturday.</p>
+    </div>
+    <div class="visit-grid">
+      <div class="vcard rv">
+        <span class="ic" aria-hidden="true">🕐</span>
+        <h3>Consulting Hours</h3>
+        <ul class="hours">
+          <li><b>Mon – Sat</b><span>11:00 AM – 1:00 PM</span></li>
+          <li><b>Mon – Sat</b><span>6:00 PM – 8:00 PM</span></li>
+          <li><b>Sunday</b><span>Closed</span></li>
+        </ul>
+        <p style="margin-top:14px;font-size:.85rem">Session timings can vary by doctor — please call ahead to confirm today's timings.</p>
+      </div>
+      <div class="vcard rv d1">
+        <span class="ic" aria-hidden="true">📍</span>
+        <h3>Reach the Hospital</h3>
+        <p>202–205, Merlin Pentagon,<br>Mahalaxmi Five Roads, Paldi,<br>Ahmedabad – 380007, Gujarat</p>
+        <a class="tel" href="tel:+916351155061">+91 63511 55061</a>
+        <p><a href="mailto:info@kansarahospital.com">info@kansarahospital.com</a></p>
+        <p style="margin-top:14px"><a class="btn btn-silver" style="padding:10px 20px" href="https://www.google.com/maps/search/?api=1&amp;query=Kansara+ENT+Hospital+Mahalaxmi+Five+Roads+Paldi+Ahmedabad" target="_blank" rel="noopener">Get Directions ↗</a></p>
+      </div>
+      <div class="mapbox rv d2">
+        <iframe title="Map — Kansara ENT Hospital, Mahalaxmi Five Roads, Paldi, Ahmedabad" loading="lazy"
+          src="https://www.google.com/maps?q=Kansara%20ENT%20Hospital%2C%20Mahalaxmi%20Five%20Roads%2C%20Paldi%2C%20Ahmedabad%20380007&amp;output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <p class="eyebrow">Questions</p>
+      <h2>Before you visit</h2>
+    </div>
+    <div class="faq">
+      <details class="rv"><summary>Where exactly is the hospital?</summary>
+        <p>202–205, Merlin Pentagon, Mahalaxmi Five Roads, Paldi, Ahmedabad – 380007. Rooms 204–205 are signposted “Kansara Hospital” at the entrance.</p></details>
+      <details class="rv"><summary>What are the consulting timings?</summary>
+        <p>Monday to Saturday, in morning and evening sessions (listed as 11:00 AM – 1:00 PM and 6:00 PM – 8:00 PM), with Sunday closed. Individual doctors' sessions may differ, so please call <a href="tel:+916351155061"><strong>+91 63511 55061</strong></a> to confirm before you travel.</p></details>
+      <details class="rv"><summary>Do you treat both ENT and dental problems?</summary>
+        <p>Yes — the hospital is a centre for ENT and dental treatment under one roof, covering ear, nose, throat, head &amp; neck, jaw and teeth, with an operation theatre and indoor rooms on site.</p></details>
+      <details class="rv"><summary>Is hearing testing available?</summary>
+        <p>Yes. The hospital lists audiology comprising pure tone audiology and impedance audiology (audiogram), along with guidance for cochlear implant surgery and speech therapy.</p></details>
+      <details class="rv"><summary>How do I book an appointment?</summary>
+        <p>Use the appointment form below, message on WhatsApp, or call <a href="tel:+916351155061"><strong>+91 63511 55061</strong></a>. The hospital will confirm your session.</p></details>
+      <details class="rv"><summary>Which panels / cashless facilities are listed?</summary>
+        <p>The hospital's website lists empanelment with BSNL, ISRO &amp; PRL, and cashless facility with Star Health, Apollo Munich, Paramount Health Care &amp; JSVY. Please confirm current panel status with the hospital before admission, as panels change.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- BOOK -->
+<section id="book">
+  <div class="wrap book-grid">
+    <div class="book-copy rv">
+      <p class="eyebrow">Appointments</p>
+      <h2>Request your<br>consultation.</h2>
+      <p>Tell us who is coming and what you need seen — ear, nose, throat, head &amp; neck, jaw or teeth — and your preferred session. We will confirm on call or WhatsApp.</p>
+      <ul class="book-points">
+        <li>Morning &amp; evening sessions, Mon–Sat</li>
+        <li>ENT and dental under one roof</li>
+        <li>Mahalaxmi Five Roads, Paldi</li>
+      </ul>
+      <p style="margin-top:26px">Prefer to talk? <a href="tel:+916351155061"><strong style="color:var(--royal)">+91 63511 55061</strong></a></p>
+    </div>
+    <form class="card rv d1" id="apptForm" novalidate>
+      <div id="formFields">
+        <h3>Book an appointment</h3>
+        <p class="hint">Front-end request form — confirmation is completed by the hospital on call / WhatsApp.</p>
+        <div class="frow">
+          <div class="field"><label for="fName">Patient name *</label><input id="fName" name="name" required autocomplete="name" placeholder="Full name"></div>
+          <div class="field"><label for="fPhone">Mobile number *</label><input id="fPhone" name="phone" required inputmode="tel" autocomplete="tel" placeholder="10-digit mobile"></div>
+        </div>
+        <div class="frow">
+          <div class="field"><label for="fDept">Department</label>
+            <select id="fDept" name="dept">
+              <option>ENT (Ear, Nose, Throat)</option><option>Dental / Jaw</option>
+              <option>Head &amp; Neck</option><option>Hearing Test (Audiogram)</option><option>Not sure — please guide me</option>
+            </select></div>
+          <div class="field"><label for="fSession">Preferred session</label>
+            <select id="fSession" name="session">
+              <option>Morning (11 AM – 1 PM)</option><option>Evening (6 PM – 8 PM)</option><option>Earliest available</option>
+            </select></div>
+        </div>
+        <div class="field"><label for="fDate">Preferred date</label><input id="fDate" name="date" type="date"></div>
+        <div class="field"><label for="fMsg">What would you like seen?</label><textarea id="fMsg" name="message" placeholder="e.g. ear blockage and hearing difficulty since two weeks"></textarea></div>
+        <p id="formErr" role="alert" style="display:none;color:#b3261e;font-size:.88rem;font-weight:600;margin-bottom:14px"></p>
+        <button class="btn btn-royal" type="submit">Request Appointment →</button>
+      </div>
+      <div class="confirm" id="confirmBox" role="status" aria-live="polite">
+        <div class="tick">✓</div>
+        <h3>Request noted</h3>
+        <p id="confirmText"></p>
+        <div class="row">
+          <a class="btn btn-royal" id="waConfirm" href="https://wa.me/916351155061" target="_blank" rel="noopener">Send on WhatsApp</a>
+          <a class="btn" style="border-color:var(--line);color:var(--royal)" href="tel:+916351155061">Call Hospital</a>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>Navkar ENT Hospital · Kansara Hospital</h4>
+        <p>ENT &amp; dental treatment under one roof at Paldi, Ahmedabad — serving since 1988, with a fully equipped operation theatre and indoor rooms.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#about">About the Hospital</a></li>
+          <li><a href="#services">Treatments &amp; Facilities</a></li>
+          <li><a href="#doctors">Our Doctors</a></li>
+          <li><a href="#book">Book Appointment</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>202–205, Merlin Pentagon, Mahalaxmi Five Roads, Paldi, Ahmedabad – 380007</li>
+          <li><a href="tel:+916351155061">+91 63511 55061</a></li>
+          <li><a href="mailto:info@kansarahospital.com">info@kansarahospital.com</a></li>
+          <li>Mon–Sat · Morning &amp; evening sessions</li>
+        </ul>
+      </div>
+    </div>
+    <p class="sample-note">Sample website concept by KILN. — Creative + Technology Studio. Not the official website.</p>
+  </div>
+</footer>
+
+<div class="fabs">
+  <a class="fab book" href="#book" aria-label="Book appointment"><span>Book</span>
+    <svg viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 16H5V10h14v10zM5 8V6h14v2H5zm7 4h5v5h-5z"/></svg></a>
+  <a class="fab wa" href="https://wa.me/916351155061?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment%20at%20Navkar%20ENT%20Hospital%20%2F%20Kansara%20Hospital%2C%20Paldi." target="_blank" rel="noopener" aria-label="WhatsApp the hospital"><span>WhatsApp</span>
+    <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.8l.5-.6c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.9.9-1.1 2.2-.2 3.9a11.6 11.6 0 0 0 4.5 4c1.7.8 2.4.9 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.2z"/></svg></a>
+  <a class="fab call" href="tel:+916351155061" aria-label="Call the hospital"><span>Call</span>
+    <svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2c1.1.4 2.3.6 3.6.6a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.4 21 3 13.6 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.2.2 2.4.6 3.6a1 1 0 0 1-.3 1l-2.2 2.2z"/></svg></a>
+</div>
+
+<script>
+document.documentElement.classList.add('js');
+/* header state */
+var hdr=document.getElementById('hdr');
+addEventListener('scroll',function(){hdr.classList.toggle('scrolled',scrollY>40)},{passive:true});
+hdr.classList.toggle('scrolled',scrollY>40);
+/* duplicate marquee for seamless loop */
+var mq=document.getElementById('mq'); mq.innerHTML+=mq.innerHTML;
+/* scroll reveal */
+var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(reduced||!('IntersectionObserver' in window)){
+  document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in')});
+}else{
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}
+  })},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+}
+/* appointment form */
+var form=document.getElementById('apptForm');
+var dateEl=document.getElementById('fDate');
+dateEl.min=new Date().toISOString().split('T')[0];
+form.addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var name=document.getElementById('fName').value.trim();
+  var phone=document.getElementById('fPhone').value.replace(/\D/g,'').slice(-10);
+  var err=document.getElementById('formErr');
+  if(name.length<2||phone.length!==10){
+    err.textContent='Please add the patient name and a valid 10-digit mobile number.';
+    err.style.display='block'; return;
+  }
+  err.style.display='none';
+  var dept=document.getElementById('fDept').value;
+  var session=document.getElementById('fSession').value;
+  var date=dateEl.value?new Date(dateEl.value+'T00:00:00').toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short',year:'numeric'}):'earliest available';
+  var msg=document.getElementById('fMsg').value.trim();
+  document.getElementById('confirmText').textContent=
+    'Thank you, '+name+'. Your request for '+dept+' ('+session+', '+date+') is noted. '+
+    'Please send it on WhatsApp or call +91 63511 55061 so the hospital can confirm your session.';
+  var wa='Hello, I would like to book an appointment at Navkar ENT Hospital / Kansara Hospital, Paldi.\n'+
+         'Name: '+name+'\nMobile: '+phone+'\nDepartment: '+dept+'\nSession: '+session+'\nPreferred date: '+date+
+         (msg?'\nConcern: '+msg:'');
+  document.getElementById('waConfirm').href='https://wa.me/916351155061?text='+encodeURIComponent(wa);
+  document.getElementById('formFields').style.display='none';
+  document.getElementById('confirmBox').classList.add('show');
+});
+</script>
+</body>
+</html>

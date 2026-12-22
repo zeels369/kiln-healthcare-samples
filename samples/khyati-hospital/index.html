@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khyati Multispeciality Hospital, Bodakdev — Sample Website Concept by KILN.</title>
+<meta name="description" content="Sample website concept by KILN. — Creative + Technology Studio for Khyati Multispeciality Hospital, Bodakdev, Ahmedabad. Not the official website.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#0e7c74;--teal2:#0a5c56;--deep:#06302e;--ink:#10201f;--mut:#5a6d6b;--line:#d8e6e3;--bg:#f4f8f7;--white:#fff;--amber:#f2b544;--r:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.6}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.08;margin:0;letter-spacing:-.02em}
+a{color:inherit}img{max-width:100%;display:block}
+.wrap{width:min(1180px,92%);margin:auto}
+.samplebar{background:var(--deep);color:#cfe8e4;text-align:center;font-size:.82rem;padding:.55rem 1rem;font-weight:600}
+.samplebar b{color:#fff}
+.topbar{border-bottom:1px solid var(--line);font-size:.85rem;color:var(--mut)}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
+.topbar a{font-weight:700;color:var(--teal2);text-decoration:none}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.brand{display:flex;align-items:center;gap:.75rem;text-decoration:none}
+.mark{width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,var(--teal),var(--deep));color:#fff;display:grid;place-items:center;font-family:Archivo;font-weight:800;font-size:1.35rem;position:relative}
+.mark:after{content:"";position:absolute;right:8px;top:8px;width:7px;height:7px;border-radius:50%;background:var(--amber)}
+.brand strong{font-family:Archivo;font-size:1.12rem;display:block;line-height:1.1}
+.brand span{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);font-weight:700}
+.links{display:flex;gap:1.4rem;font-weight:600;font-size:.93rem}
+.links a{text-decoration:none}.links a:hover{color:var(--teal)}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--teal);color:#fff!important;padding:.8rem 1.35rem;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--teal);transition:.25s;cursor:pointer;font-size:.95rem}
+.btn:hover{background:var(--deep);border-color:var(--deep);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--teal2)!important}
+.btn.ghost:hover{background:var(--bg)}
+/* HERO — corporate grid */
+.hero{background:linear-gradient(180deg,#eef6f4,#fff);border-bottom:1px solid var(--line);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;padding:4.2rem 0 3rem}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .85rem;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal2)}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px #dcfce7}
+.hero h1{font-size:clamp(2.4rem,5.2vw,4rem);margin:1.1rem 0}
+.hero h1 em{font-style:normal;color:var(--teal)}
+.hero p.lead{font-size:1.12rem;color:var(--mut);max-width:34rem}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.hero-note{font-size:.85rem;color:var(--mut);margin-top:.9rem}
+.hero-media{position:relative}
+.hero-media figure{margin:0;border-radius:24px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 60px -25px rgba(6,48,46,.35)}
+.hero-media img{width:100%;height:460px;object-fit:cover}
+.hero-media figcaption{font-size:.75rem;color:var(--mut);padding:.5rem .2rem 0}
+.rating-card{position:absolute;left:-18px;bottom:34px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:.9rem 1.1rem;box-shadow:0 18px 40px -18px rgba(6,48,46,.4);display:flex;gap:.8rem;align-items:center}
+.rating-card b{font-family:Archivo;font-size:1.6rem;color:var(--deep)}
+.rating-card span{font-size:.8rem;color:var(--mut);line-height:1.35;display:block}
+.stars{color:var(--amber);letter-spacing:2px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin:0 0 3.5rem;background:#fff}
+.stat{padding:1.4rem 1.2rem;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat b{font-family:Archivo;font-size:1.9rem;color:var(--deep);display:block;line-height:1}
+.stat span{font-size:.85rem;color:var(--mut)}
+section{padding:4.5rem 0}
+.sec-head{max-width:44rem;margin-bottom:2.4rem}
+.kicker{font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--teal)}
+.sec-head h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin:.6rem 0}
+.sec-head p{color:var(--mut)}
+/* Departments grid */
+#departments{background:var(--bg);border-block:1px solid var(--line)}
+.dept-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.dept{background:#fff;border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:14px;padding:1.4rem;transition:.3s}
+.dept:hover{transform:translateY(-5px);box-shadow:0 20px 35px -22px rgba(6,48,46,.45);border-top-color:var(--amber)}
+.dept .num{font-family:Archivo;font-weight:800;color:#b9d6d1;font-size:.85rem;letter-spacing:.1em}
+.dept h3{font-size:1.08rem;margin:.55rem 0 .45rem}
+.dept p{margin:0;font-size:.9rem;color:var(--mut)}
+.dept a{font-size:.85rem;font-weight:700;color:var(--teal2);text-decoration:none;display:inline-block;margin-top:.8rem}
+/* About + facilities */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
+.checks{list-style:none;padding:0;margin:1.4rem 0 0;display:grid;gap:.7rem}
+.checks li{display:flex;gap:.65rem;align-items:flex-start}
+.checks li:before{content:"✓";flex:0 0 24px;height:24px;border-radius:50%;background:#e2f1ee;color:var(--teal2);display:grid;place-items:center;font-weight:800;font-size:.8rem;margin-top:.15rem}
+.fac-table{border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.fac-row{display:grid;grid-template-columns:1fr 1.4fr;gap:1rem;padding:1rem 1.2rem;border-bottom:1px solid var(--line);background:#fff}
+.fac-row:nth-child(even){background:var(--bg)}
+.fac-row:last-child{border-bottom:0}
+.fac-row b{font-family:Archivo;color:var(--deep)}
+.fac-row span{color:var(--mut);font-size:.93rem}
+.gallery{display:grid;grid-template-columns:1.2fr .8fr;gap:1rem;margin-top:2.5rem}
+.gallery figure{margin:0;border-radius:var(--r);overflow:hidden;position:relative}
+.gallery img{width:100%;height:320px;object-fit:cover;transition:transform .6s}
+.gallery figure:hover img{transform:scale(1.04)}
+.gallery figcaption{position:absolute;left:12px;bottom:12px;background:rgba(6,48,46,.85);color:#fff;font-size:.75rem;padding:.3rem .7rem;border-radius:999px}
+/* Visit / FAQ / form */
+#visit{background:var(--deep);color:#e6f2f0}
+#visit .kicker{color:var(--amber)}#visit .sec-head p{color:#a9c6c1}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
+.info-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:var(--r);padding:1.6rem}
+.info-card h3{color:#fff;margin-bottom:.8rem}
+.info-card p{color:#c4dbd7}
+.info-card a{color:#fff;font-weight:700}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.3rem;margin-bottom:.8rem}
+summary{font-family:Archivo;font-weight:700;cursor:pointer;color:var(--deep)}
+details p{color:var(--mut);margin:.7rem 0 0}
+.form-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:3rem;align-items:start}
+form{background:#fff;border:1px solid var(--line);border-radius:20px;padding:1.8rem;box-shadow:0 25px 50px -30px rgba(6,48,46,.4)}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+label{font-size:.85rem;font-weight:700;display:block;margin-bottom:.35rem;color:var(--deep)}
+input,select,textarea{width:100%;padding:.8rem .9rem;border:1.5px solid var(--line);border-radius:12px;font:inherit;margin-bottom:1rem;background:#fbfdfd}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--teal);border-color:transparent}
+.confirm{display:none;background:#e8f6f0;border:1px solid #a7dfc4;color:#14532d;border-radius:14px;padding:1rem 1.2rem;margin-top:1rem;font-weight:600}
+.confirm.show{display:block}
+footer{background:#04211f;color:#9dbcb7;padding:3rem 0 6.5rem;font-size:.9rem}
+.foot{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+footer b{color:#fff;font-family:Archivo}
+footer a{color:#cfe8e4}
+/* Floating Book / Call buttons (landline) */
+.floats{position:fixed;right:16px;bottom:16px;z-index:80;display:flex;flex-direction:column;gap:10px}
+.floats a{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;color:#fff;text-decoration:none;box-shadow:0 12px 26px -10px rgba(6,48,46,.65);transition:.25s}
+.floats a:hover{transform:scale(1.1)}
+.floats .book{background:var(--teal)}
+.floats .call{background:var(--deep);border:2px solid var(--amber)}
+.floats svg{width:21px;height:21px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+/* Reveal — only hidden when JS is running */
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media(max-width:960px){.hero-grid,.about-grid,.visit-grid,.form-grid{grid-template-columns:1fr}.dept-grid{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}.stat{border-bottom:1px solid var(--line)}.links{display:none}.rating-card{left:12px}.hero-media img{height:340px}}
+@media(max-width:560px){.dept-grid,.frow,.gallery{grid-template-columns:1fr}.fac-row{grid-template-columns:1fr;gap:.2rem}.hero-grid{padding-top:2.6rem}section{padding:3.2rem 0}.topbar .addr{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}.js .reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="samplebar">Sample website concept by <b>KILN. — Creative + Technology Studio</b>. Not the official website.</div>
+<div class="topbar"><div class="wrap">
+<span class="addr">Opp. Rajpath Club Road, Sarkhej–Gandhinagar Hwy, Bodakdev, Ahmedabad 380015</span>
+<span>Open 24 hours (Google listing) &nbsp;·&nbsp; <a href="tel:+917966556655">Call +91 79 6655 6655</a></span>
+</div></div>
+
+<header><div class="wrap nav">
+<a class="brand" href="#top" aria-label="Khyati Multispeciality Hospital — home"><span class="mark">K</span><span><strong>Khyati Multispeciality</strong><span>Hospital · Bodakdev</span></span></a>
+<nav class="links" aria-label="Main">
+<a href="#about">About</a><a href="#departments">Departments</a><a href="#facilities">Facilities</a><a href="#visit">Visit Us</a><a href="#faq">FAQ</a>
+</nav>
+<a class="btn" href="#book">Book Appointment</a>
+</div></header>
+
+<main id="top">
+<!-- HERO -->
+<div class="hero"><div class="wrap">
+<div class="hero-grid">
+<div class="reveal">
+<span class="eyebrow"><i></i> Multispeciality Hospital · SG Highway, Bodakdev</span>
+<h1>Complete hospital care, <em>right on SG Highway.</em></h1>
+<p class="lead">Khyati Multispeciality Hospital in Bodakdev brings together medical and surgical specialities, intensive care, and in-house diagnostics — opposite Rajpath Club Road, minutes from SG Highway.</p>
+<div class="hero-cta">
+<a class="btn" href="#book">Request an Appointment</a>
+<a class="btn ghost" href="tel:+917966556655">Call +91 79 6655 6655</a>
+</div>
+<p class="hero-note">Listed as open 24 hours on Google. For emergencies, please call the hospital directly.</p>
+</div>
+<div class="hero-media reveal">
+<figure>
+<img src="https://healthfinder.in/media/facilities/khyati-multispeciality-hospital.webp" alt="Khyati Multispeciality Hospital building in Bodakdev, Ahmedabad" width="1000" height="750" fetchpriority="high">
+<figcaption>Photo: Khyati Multispeciality Hospital, Bodakdev (via its Google profile / HealthFinder).</figcaption>
+</figure>
+<div class="rating-card"><b>4.7</b><span><span class="stars">★★★★★</span><br>998 Google reviews<br>(Oct 2026)</span></div>
+</div>
+</div>
+<div class="stats reveal" aria-label="Hospital at a glance">
+<div class="stat"><b>~100</b><span>Beds, as reported in hospital directories</span></div>
+<div class="stat"><b>24 hrs</b><span>Open, per Google listing</span></div>
+<div class="stat"><b>4.7 ★</b><span>Google rating · 998 reviews (Oct 2026)</span></div>
+<div class="stat"><b>2021</b><span>Relaunched as Khyati Multispeciality Hospital</span></div>
+</div>
+</div></div>
+
+<!-- ABOUT -->
+<section id="about"><div class="wrap">
+<div class="about-grid">
+<div class="reveal">
+<div class="sec-head" style="margin-bottom:0">
+<span class="kicker">About the Hospital</span>
+<h2>A multispeciality hospital for Bodakdev &amp; west Ahmedabad</h2>
+<p>Directory and hospital descriptions present Khyati as a reported 100-bed, multispeciality tertiary-care hospital in the prime Bodakdev area, relaunched under the Khyati name in 2021. It provides both outpatient (OPD) and inpatient care, supported by in-house diagnostic services.</p>
+</div>
+<ul class="checks">
+<li>Outpatient and inpatient care under one roof</li>
+<li>ICU and trauma care listed among its services</li>
+<li>In-house pathology laboratory and imaging</li>
+<li>Wheelchair-friendly premises (directory listing)</li>
+</ul>
+</div>
+<div class="reveal">
+<div class="fac-table" aria-label="Hospital facts">
+<div class="fac-row"><b>Location</b><span>Opp. Rajpath Club Road, Sarkhej–Gandhinagar Hwy, Bodakdev, Ahmedabad 380015</span></div>
+<div class="fac-row"><b>Phone</b><span><a href="tel:+917966556655">+91 79 6655 6655</a> (landline)</span></div>
+<div class="fac-row"><b>Hours</b><span>Open 24 hours, per Google listing — call to confirm OPD timings</span></div>
+<div class="fac-row"><b>Care type</b><span>Multispeciality — medical, surgical &amp; super-specialities</span></div>
+<div class="fac-row"><b>Diagnostics</b><span>Pathology lab; X-ray, ultrasonography, Doppler, echocardiography &amp; CT scan</span></div>
+</div>
+<p style="color:var(--mut);font-size:.88rem;margin-top:1rem">Bed count and service details are as reported in public hospital directories; please confirm current services with the hospital.</p>
+</div>
+</div>
+<div class="gallery reveal">
+<figure><img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=1400&q=80&auto=format&fit=crop" alt="Illustrative photo of a modern hospital corridor" loading="lazy"><figcaption>Illustrative image</figcaption></figure>
+<figure><img src="https://images.unsplash.com/photo-1666214280557-f1b5022eb634?w=1000&q=80&auto=format&fit=crop" alt="Illustrative photo of a doctor consulting a patient" loading="lazy"><figcaption>Illustrative image</figcaption></figure>
+</div>
+</div></section>
+
+<!-- DEPARTMENTS -->
+<section id="departments"><div class="wrap">
+<div class="sec-head reveal">
+<span class="kicker">Departments &amp; Specialities</span>
+<h2>Specialities listed for Khyati</h2>
+<p>Departments below reflect public directory listings for the hospital (HexaHealth and related sources). Availability of individual doctors and procedures should be confirmed by phone.</p>
+</div>
+<div class="dept-grid">
+<article class="dept reveal"><span class="num">01</span><h3>Cardiology</h3><p>Heart care, with echocardiography among the in-house imaging services.</p><a href="#book">Enquire →</a></article>
+<article class="dept reveal"><span class="num">02</span><h3>GI &amp; Bariatric Surgery</h3><p>Gastrointestinal and weight-loss (bariatric) surgery are core listed specialities.</p><a href="#book">Enquire →</a></article>
+<article class="dept reveal"><span class="num">03</span><h3>Orthopaedics &amp; Spine</h3><p>Bone, joint and spine care, including joint replacement listings.</p><a href="#book">Enquire →</a></article>
+<article class="dept reveal"><span class="num">04</span><h3>Neurosurgery</h3><p>Brain and spine surgery listed among the hospital's super-specialities.</p><a href="#book">Enquire →</a></article>
+<article class="dept reveal"><span class="num">05</span><h3>ENT</h3><p>Ear, nose and throat care and surgery.</p><a href="#book">Enquire →</a></article>
+<article class="dept reveal"><span class="num">06</span><h3>Urology</h3><p>Kidney, urinary tract and prostate care.</p><a href="#book">Enquire →</a></article>
+<article class="dept reveal"><span class="num">07</span><h3>Neurology &amp; Gastroenterology</h3><p>Medical specialities listed alongside the surgical departments.</p><a href="#book">Enquire →</a></article>
+<article class="dept reveal"><span class="num">08</span><h3>ICU &amp; Trauma Care</h3><p>Intensive care and emergency/trauma services, with intensivist support listed.</p><a href="tel:+917966556655">Call the hospital →</a></article>
+</div>
+</div></section>
+
+<!-- FACILITIES -->
+<section id="facilities"><div class="wrap">
+<div class="sec-head reveal">
+<span class="kicker">Facilities &amp; Diagnostics</span>
+<h2>Diagnostics and support services in-house</h2>
+<p>As listed in public hospital directories and the hospital's published description.</p>
+</div>
+<div class="about-grid">
+<div class="fac-table reveal">
+<div class="fac-row"><b>Imaging</b><span>CT scan, X-ray, ultrasonography (USG), Doppler, echocardiography</span></div>
+<div class="fac-row"><b>Laboratory</b><span>In-house pathology laboratory</span></div>
+<div class="fac-row"><b>Critical care</b><span>ICU with intensivist and anaesthesiologist support listed</span></div>
+<div class="fac-row"><b>Surgery</b><span>Operation theatres (OT) listed</span></div>
+</div>
+<div class="fac-table reveal">
+<div class="fac-row"><b>OPD</b><span>Outpatient department available</span></div>
+<div class="fac-row"><b>Pharmacy</b><span>In-house pharmacy listed</span></div>
+<div class="fac-row"><b>Insurance</b><span>Cashless insurance listed — confirm your insurer/TPA by phone</span></div>
+<div class="fac-row"><b>Access</b><span>Wheelchair-friendly premises listed</span></div>
+</div>
+</div>
+</div></section>
+
+<!-- VISIT -->
+<section id="visit"><div class="wrap">
+<div class="sec-head reveal">
+<span class="kicker">Location &amp; Contact</span>
+<h2>Find us opposite Rajpath Club Road</h2>
+<p>On the Sarkhej–Gandhinagar Highway service road in Bodakdev — easy to reach from SG Highway, Thaltej, Vastrapur and Satellite.</p>
+</div>
+<div class="visit-grid">
+<div class="info-card reveal">
+<h3>Hospital address</h3>
+<p>Khyati Multispeciality Hospital<br>Opp. Rajpath Club Road, Sarkhej–Gandhinagar Hwy,<br>Bodakdev, Ahmedabad, Gujarat 380015</p>
+<p><a href="https://www.google.com/maps/search/?api=1&query=Khyati+Multispeciality+Hospital+Bodakdev+Ahmedabad" target="_blank" rel="noopener">Open in Google Maps →</a></p>
+</div>
+<div class="info-card reveal">
+<h3>Call the hospital</h3>
+<p>Phone (landline): <a href="tel:+917966556655">+91 79 6655 6655</a><br>
+Hours: Open 24 hours, per Google listing.<br>
+OPD and visiting hours may differ — please call to confirm before visiting.</p>
+<p><a class="btn" href="#book">Request an Appointment</a></p>
+</div>
+</div>
+</div></section>
+
+<!-- FAQ -->
+<section id="faq"><div class="wrap">
+<div class="sec-head reveal"><span class="kicker">Frequently Asked Questions</span><h2>Before you visit</h2></div>
+<div class="reveal">
+<details><summary>Where is Khyati Multispeciality Hospital located?</summary><p>Opp. Rajpath Club Road, Sarkhej–Gandhinagar Hwy, Bodakdev, Ahmedabad 380015 — on the SG Highway corridor in west Ahmedabad.</p></details>
+<details><summary>How do I book an appointment?</summary><p>Call the hospital on <a href="tel:+917966556655">+91 79 6655 6655</a>, or send an enquiry using the form below and the hospital can confirm doctor availability and timings with you.</p></details>
+<details><summary>Is the hospital open 24 hours?</summary><p>Google lists the hospital as open 24 hours. OPD and visiting hours can differ from emergency hours, so please call to confirm.</p></details>
+<details><summary>Which specialities are available?</summary><p>Public listings include cardiology, GI &amp; bariatric surgery, orthopaedics &amp; spine, neurosurgery, ENT, urology, neurology, gastroenterology, and ICU/trauma care. Please confirm the current doctor roster by phone.</p></details>
+<details><summary>Are diagnostics available in-house?</summary><p>Listings describe an in-house pathology laboratory and imaging including X-ray, ultrasonography, Doppler, echocardiography and CT scan.</p></details>
+<details><summary>Is cashless insurance accepted?</summary><p>Directory listings mention cashless insurance. Please call <a href="tel:+917966556655">+91 79 6655 6655</a> to confirm whether your insurer or TPA is currently empanelled.</p></details>
+</div>
+</div></section>
+
+<!-- BOOK -->
+<section id="book" style="background:var(--bg);border-top:1px solid var(--line)"><div class="wrap">
+<div class="form-grid">
+<div class="reveal">
+<span class="kicker">Appointment Enquiry</span>
+<h2 style="font-size:clamp(1.9rem,3.4vw,2.6rem);margin:.6rem 0">Request an appointment</h2>
+<p style="color:var(--mut)">Tell us which department you need and your preferred time. In a live website, this enquiry would go straight to the hospital's front desk.</p>
+<p style="color:var(--mut)">Prefer to talk? Call <a href="tel:+917966556655" style="font-weight:700;color:var(--teal2)">+91 79 6655 6655</a>.</p>
+<p style="font-size:.85rem;color:var(--mut)">This sample form is front-end only and does not send or store your details. For medical emergencies, call the hospital directly.</p>
+</div>
+<form id="apptForm" class="reveal" novalidate>
+<div class="frow">
+<div><label for="name">Full name *</label><input id="name" name="name" required autocomplete="name" placeholder="Your name"></div>
+<div><label for="phone">Mobile number *</label><input id="phone" name="phone" required type="tel" autocomplete="tel" placeholder="+91 …"></div>
+</div>
+<div class="frow">
+<div><label for="dept">Department</label>
+<select id="dept" name="dept">
+<option>General enquiry</option><option>Cardiology</option><option>GI &amp; Bariatric Surgery</option><option>Orthopaedics &amp; Spine</option><option>Neurosurgery</option><option>ENT</option><option>Urology</option><option>Neurology</option><option>Gastroenterology</option><option>Diagnostics / Health check</option>
+</select></div>
+<div><label for="date">Preferred date</label><input id="date" name="date" type="date"></div>
+</div>
+<label for="msg">Your message</label>
+<textarea id="msg" name="msg" rows="3" placeholder="Briefly describe what you need…"></textarea>
+<button class="btn" type="submit" style="width:100%;justify-content:center">Send Enquiry</button>
+<div class="confirm" id="confirm" role="status"></div>
+</form>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap foot">
+<div><b>Khyati Multispeciality Hospital</b><br>Opp. Rajpath Club Road, Sarkhej–Gandhinagar Hwy,<br>Bodakdev, Ahmedabad 380015<br><a href="tel:+917966556655">+91 79 6655 6655</a></div>
+<div><b>Explore</b><br><a href="#about">About</a> · <a href="#departments">Departments</a> · <a href="#facilities">Facilities</a><br><a href="#visit">Visit Us</a> · <a href="#faq">FAQ</a> · <a href="#book">Book Appointment</a></div>
+<div><b>Sample concept</b><br>Sample website concept by KILN. — Creative +<br>Technology Studio. Not the official website.<br>Details from public listings; confirm with hospital.</div>
+</div></footer>
+
+<div class="floats">
+<a class="book" href="#book" aria-label="Book an appointment" title="Book appointment"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18M12 13v4M10 15h4"/></svg></a>
+<a class="call" href="tel:+917966556655" aria-label="Call Khyati Multispeciality Hospital on +91 79 6655 6655" title="Call +91 79 6655 6655"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.5 2.9.7a2 2 0 0 1 1.6 1.9z"/></svg></a>
+</div>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    els.forEach(function(e){e.classList.add('in')});
+  }else{
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});
+    },{threshold:.12});
+    els.forEach(function(e){io.observe(e)});
+  }
+  document.getElementById('apptForm').addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var name=document.getElementById('name').value.trim();
+    var phone=document.getElementById('phone').value.trim();
+    var dept=document.getElementById('dept').value;
+    var box=document.getElementById('confirm');
+    if(!name||!phone){box.textContent='Please add your name and mobile number so the hospital can reach you.';box.classList.add('show');return;}
+    box.textContent='Thank you, '+name+'. Your '+dept+' enquiry is noted in this sample. To confirm an appointment, please call +91 79 6655 6655.';
+    box.classList.add('show');
+    this.reset();
+  });
+})();
+</script>
+</body>
+</html>

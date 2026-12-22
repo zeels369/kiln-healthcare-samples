@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trident Dental &amp; Maxillofacial Center — Bodakdev, Ahmedabad | Dr. Sachin Modi</title>
+<meta name="description" content="Trident Dental and Maxillofacial Center, Bodakdev, Ahmedabad. Dental implants, clear aligners, root canal, smile design and oral surgery by Dr. Sachin Modi, MDS Oral & Maxillofacial Surgery. Call +91 90331 06896.">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#0a0908; --coal:#12100d; --coal2:#1a1712; --gold:#c9a45c; --gold2:#e6c98a; --gold-dim:rgba(201,164,92,.35);
+  --cream:#f3ead9; --muted:#b8ab90; --line:rgba(201,164,92,.22); --radius:18px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--cream);font-family:'Manrope',system-ui,sans-serif;line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.serif{font-family:'Playfair Display',Georgia,serif;font-weight:500;line-height:1.12}
+.wrap{width:min(1180px,92%);margin:0 auto}
+.eyebrow{letter-spacing:.34em;text-transform:uppercase;font-size:.68rem;font-weight:700;color:var(--gold)}
+.gold-rule{width:64px;height:1px;background:linear-gradient(90deg,var(--gold),transparent);margin:18px 0}
+section{padding:clamp(72px,10vw,130px) 0;position:relative}
+.sec-head{max-width:720px;margin-bottom:clamp(36px,6vw,64px)}
+.sec-head h2{font-size:clamp(2rem,5vw,3.4rem);margin-top:14px}
+.sec-head h2 em{color:var(--gold2);font-style:italic}
+.sec-head p{color:var(--muted);margin-top:16px;font-size:1.02rem}
+
+/* reveal — only when JS is on, so content is fully visible without JS */
+.js .reveal{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s cubic-bezier(.22,1,.36,1)}
+.js .reveal.in{opacity:1;transform:none}
+.js .reveal.d1{transition-delay:.12s}.js .reveal.d2{transition-delay:.24s}.js .reveal.d3{transition-delay:.36s}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto 0;z-index:60;backdrop-filter:blur(14px);background:rgba(10,9,8,.72);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand svg{flex:0 0 auto}
+.brand b{font-family:'Playfair Display',serif;font-size:1.25rem;letter-spacing:.22em;font-weight:600;white-space:nowrap}
+.brand small{display:block;font-family:'Manrope';font-size:.58rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.nav-links{display:flex;gap:30px;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--muted)}
+.nav-links a:hover{color:var(--gold2)}
+.nav-call{border:1px solid var(--gold-dim);color:var(--gold2);padding:9px 18px;border-radius:999px;font-size:.82rem;font-weight:700;white-space:nowrap;transition:.3s}
+.nav-call:hover{background:var(--gold);color:#141005}
+@media(max-width:860px){.nav-links{display:none}}
+
+/* hero */
+.hero{min-height:100svh;display:flex;align-items:flex-end;padding:140px 0 0;overflow:hidden}
+.hero-bg{position:absolute;inset:-12% 0;background:url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=1800&auto=format&fit=crop') center/cover;filter:grayscale(55%) brightness(.42) sepia(.28);will-change:transform}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,9,8,.55),rgba(10,9,8,.15) 40%,rgba(10,9,8,.94) 88%),radial-gradient(60% 50% at 78% 30%,rgba(201,164,92,.20),transparent 70%)}
+.hero-in{position:relative;z-index:2;width:min(1180px,92%);margin:0 auto;padding-bottom:56px}
+.hero .eyebrow{display:flex;align-items:center;gap:14px}
+.hero .eyebrow::before{content:"";width:44px;height:1px;background:var(--gold)}
+.hero h1{font-size:clamp(3.4rem,11vw,8.2rem);letter-spacing:.06em;margin:18px 0 6px;text-transform:uppercase}
+.hero h1 em{display:block;font-size:.42em;letter-spacing:.02em;text-transform:none;color:var(--gold2);font-style:italic;margin-top:10px}
+.hero p.lead{max-width:600px;color:#e8dcc2;font-size:clamp(1rem,2vw,1.15rem);margin-top:20px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 30px;border-radius:999px;font-weight:800;font-size:.92rem;letter-spacing:.04em;transition:.3s;border:1px solid transparent}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#171106}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(201,164,92,.32)}
+.btn-ghost{border-color:var(--gold-dim);color:var(--cream)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold2)}
+.hero-meta{display:flex;flex-wrap:wrap;gap:0;margin-top:52px;border-top:1px solid var(--line)}
+.hero-meta div{padding:20px 34px 4px 0;margin-right:34px}
+.hero-meta b{font-family:'Playfair Display',serif;font-size:1.7rem;color:var(--gold2);display:block;line-height:1.1}
+.hero-meta span{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.photo-note{position:relative;z-index:2;width:min(1180px,92%);margin:0 auto;padding:0 0 18px;font-size:.68rem;color:rgba(243,234,217,.45);letter-spacing:.06em}
+
+/* marquee */
+.marquee{border-block:1px solid var(--line);background:var(--coal);overflow:hidden;padding:18px 0}
+.marquee-track{display:flex;gap:56px;width:max-content;animation:scroll 30s linear infinite;font-family:'Playfair Display',serif;font-size:1.15rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.marquee-track i{color:var(--gold);font-style:normal}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(36px,6vw,80px);align-items:center}
+.about-grid h2{font-size:clamp(2rem,4.6vw,3.2rem);margin-top:14px}
+.about-grid h2 em{color:var(--gold2)}
+.about-grid p{color:var(--muted);margin-top:18px}
+.about-points{margin-top:28px;display:grid;gap:0}
+.about-points li{list-style:none;display:flex;gap:16px;padding:16px 0;border-top:1px solid var(--line);align-items:baseline}
+.about-points b{color:var(--gold);font-family:'Playfair Display',serif;font-size:1.05rem;flex:0 0 auto}
+.about-points span{color:#ddd0b4;font-size:.96rem}
+.signage{position:relative}
+.signage::before{content:"";position:absolute;inset:-18px 18px 18px -18px;border:1px solid var(--gold-dim);border-radius:var(--radius);z-index:0}
+.signage img{position:relative;z-index:1;border-radius:var(--radius);width:100%;aspect-ratio:4/3;object-fit:cover;background:#fff}
+.signage figcaption{margin-top:14px;font-size:.78rem;color:var(--muted);letter-spacing:.05em}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr}}
+
+/* doctor */
+.doctor{background:linear-gradient(180deg,var(--coal),var(--black));border-block:1px solid var(--line)}
+.doc-card{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(36px,6vw,80px);align-items:center}
+.doc-visual{position:relative;border:1px solid var(--gold-dim);border-radius:var(--radius);padding:clamp(28px,4vw,48px);background:radial-gradient(80% 90% at 50% 0%,rgba(201,164,92,.14),transparent 65%),var(--coal2);text-align:center}
+.doc-visual .mono{font-family:'Playfair Display',serif;font-size:clamp(4.5rem,9vw,7rem);color:var(--gold2);line-height:1}
+.doc-visual .role{letter-spacing:.3em;text-transform:uppercase;font-size:.68rem;color:var(--gold);font-weight:800;margin-top:14px}
+.doc-visual img{margin:26px auto 0;border-radius:12px;max-height:190px;width:auto;object-fit:contain;background:#fff;padding:6px}
+.doc-card h2{font-size:clamp(2.1rem,4.6vw,3.3rem);margin-top:12px}
+.doc-card .qual{color:var(--gold2);font-weight:700;letter-spacing:.06em;margin-top:10px}
+.doc-card p{color:var(--muted);margin-top:16px}
+.cred{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.cred span{border:1px solid var(--line);border-radius:999px;padding:9px 18px;font-size:.82rem;color:#e4d7ba;background:rgba(201,164,92,.05)}
+.cred b{color:var(--gold2)}
+@media(max-width:860px){.doc-card{grid-template-columns:1fr}}
+
+/* services */
+.svc-row{display:grid;grid-template-columns:90px 1fr 1.2fr auto;gap:clamp(16px,3vw,44px);align-items:center;padding:clamp(24px,3.4vw,38px) 10px;border-top:1px solid var(--line);transition:background .35s,padding-left .35s}
+.svc-row:last-child{border-bottom:1px solid var(--line)}
+.svc-row:hover{background:linear-gradient(90deg,rgba(201,164,92,.08),transparent);padding-left:22px}
+.svc-num{font-family:'Playfair Display',serif;font-style:italic;color:var(--gold);font-size:1.3rem}
+.svc-row h3{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+.svc-row p{color:var(--muted);font-size:.96rem}
+.svc-arrow{width:46px;height:46px;border:1px solid var(--gold-dim);border-radius:50%;display:grid;place-items:center;color:var(--gold2);font-size:1.05rem;flex:0 0 auto}
+@media(max-width:760px){.svc-row{grid-template-columns:52px 1fr;grid-template-rows:auto auto}.svc-row p{grid-column:2}.svc-arrow{display:none}}
+
+/* spotlight */
+.spot{background:var(--coal);border-block:1px solid var(--line);overflow:hidden}
+.spot-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,80px);align-items:center}
+.spot-img{position:relative;border-radius:var(--radius);overflow:hidden}
+.spot-img img{width:100%;height:100%;min-height:340px;object-fit:cover;filter:brightness(.82) sepia(.18)}
+.spot-img figcaption{position:absolute;left:16px;bottom:14px;font-size:.68rem;letter-spacing:.08em;color:rgba(255,255,255,.75);background:rgba(10,9,8,.55);padding:5px 12px;border-radius:999px}
+.spot h2{font-size:clamp(2rem,4.6vw,3.2rem);margin-top:14px}
+.spot h2 em{color:var(--gold2)}
+.spot p{color:var(--muted);margin-top:16px}
+.price-line{display:flex;align-items:baseline;gap:16px;margin-top:30px;flex-wrap:wrap}
+.price-line b{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,5vw,3.4rem);color:var(--gold2);line-height:1}
+.price-line span{color:var(--muted);font-size:.88rem;max-width:300px}
+.steps{margin-top:34px;display:grid;gap:18px}
+.steps li{list-style:none;display:flex;gap:18px;align-items:flex-start}
+.steps i{flex:0 0 auto;width:38px;height:38px;border:1px solid var(--gold-dim);border-radius:50%;display:grid;place-items:center;font-family:'Playfair Display',serif;font-style:italic;color:var(--gold2)}
+.steps div b{display:block;color:var(--cream)}
+.steps div span{color:var(--muted);font-size:.94rem}
+@media(max-width:860px){.spot-grid{grid-template-columns:1fr}}
+
+/* visit */
+.visit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.visit-card{border:1px solid var(--line);border-radius:var(--radius);padding:clamp(26px,3.4vw,40px);background:linear-gradient(160deg,rgba(201,164,92,.07),transparent 55%),var(--coal)}
+.visit-card .eyebrow{font-size:.62rem}
+.visit-card h3{font-size:1.55rem;margin:14px 0 10px}
+.visit-card p,.visit-card li{color:var(--muted);font-size:.96rem}
+.visit-card ul{list-style:none}
+.visit-card li{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px dashed rgba(201,164,92,.16)}
+.visit-card li:last-child{border-bottom:0}
+.visit-card li b{color:var(--cream);font-weight:700;text-align:right}
+.visit-card .note{font-size:.8rem;margin-top:14px;color:#9c8f6f}
+.visit-card a.big{font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--gold2);display:block;margin:8px 0 4px}
+@media(max-width:900px){.visit-grid{grid-template-columns:1fr}}
+
+/* faq */
+.faq{max-width:860px}
+details{border-top:1px solid var(--line);padding:6px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 4px;font-family:'Playfair Display',serif;font-size:clamp(1.1rem,2.4vw,1.35rem)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold);font-size:1.5rem;line-height:1;flex:0 0 auto;transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);padding:0 4px 22px;max-width:720px}
+
+/* form */
+.book{background:linear-gradient(180deg,var(--black),var(--coal));border-top:1px solid var(--line)}
+.book-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(36px,6vw,80px);align-items:start}
+.book h2{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:14px}
+.book h2 em{color:var(--gold2)}
+.book .intro{color:var(--muted);margin-top:16px}
+.book img.side{border-radius:var(--radius);margin-top:32px;width:100%;aspect-ratio:16/10;object-fit:cover;filter:brightness(.85) sepia(.15)}
+form{border:1px solid var(--gold-dim);border-radius:var(--radius);padding:clamp(26px,4vw,44px);background:rgba(201,164,92,.04)}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.field{margin-bottom:18px}
+label{display:block;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:800;color:var(--gold);margin-bottom:8px}
+input,select,textarea{width:100%;background:#0e0c09;border:1px solid var(--line);border-radius:12px;color:var(--cream);padding:14px 16px;font:inherit;font-size:.98rem;outline:none;transition:border-color .3s;color-scheme:dark}
+input:focus,select:focus,textarea:focus{border-color:var(--gold)}
+textarea{resize:vertical;min-height:96px}
+form .btn{width:100%;justify-content:center;border:0;cursor:pointer;font-family:inherit}
+.form-note{font-size:.8rem;color:#9c8f6f;margin-top:14px;text-align:center}
+.confirm{display:none;border:1px solid var(--gold-dim);border-radius:var(--radius);padding:clamp(30px,4vw,48px);background:radial-gradient(80% 100% at 50% 0%,rgba(201,164,92,.14),transparent),var(--coal2);text-align:center}
+.confirm.show{display:block}
+.confirm .tick{width:64px;height:64px;margin:0 auto 20px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold2);font-size:1.7rem}
+.confirm h3{font-size:1.9rem;margin-bottom:12px}
+.confirm p{color:var(--muted);max-width:440px;margin:0 auto 26px}
+@media(max-width:900px){.book-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.f-row{grid-template-columns:1fr}}
+
+/* footer */
+footer{border-top:1px solid var(--line);padding:64px 0 110px;background:#070605}
+.foot{display:flex;flex-wrap:wrap;gap:36px;justify-content:space-between;align-items:flex-start}
+.foot .brand b{font-size:1.5rem}
+.foot p{color:var(--muted);font-size:.92rem;max-width:380px;margin-top:14px}
+.foot-links{display:grid;gap:10px;font-size:.92rem;color:var(--muted)}
+.foot-links a:hover{color:var(--gold2)}
+.foot-base{margin-top:48px;padding-top:24px;border-top:1px solid rgba(201,164,92,.14);display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.8rem;color:#8d8065}
+
+/* floating buttons */
+.floaters{position:fixed;right:18px;bottom:18px;z-index:70;display:flex;flex-direction:column;gap:12px}
+.floaters a{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.5);transition:transform .25s;border:1px solid rgba(255,255,255,.14)}
+.floaters a:hover{transform:translateY(-3px) scale(1.05)}
+.floaters .f-book{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#171106}
+.floaters .f-wa{background:#1faa55;color:#fff}
+.floaters .f-call{background:#1c1913;color:var(--gold2);border-color:var(--gold-dim)}
+.floaters svg{width:21px;height:21px;fill:currentColor}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
+  .js .reveal{opacity:1;transform:none}
+  .marquee-track{animation:none;flex-wrap:wrap;width:auto}
+}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="Trident Dental home">
+      <svg width="26" height="34" viewBox="0 0 26 34" fill="none" aria-hidden="true"><path d="M13 2v30M13 14c-5 0-8-3.4-8-9M13 14c5 0 8-3.4 8-9M5 2v6M21 2v6" stroke="#c9a45c" stroke-width="2" stroke-linecap="round"/></svg>
+      <span><b>TRIDENT</b><small>Dental &amp; Maxillofacial</small></span>
+    </a>
+    <div class="nav-links">
+      <a href="#about">About</a><a href="#doctor">Doctor</a><a href="#services">Treatments</a><a href="#visit">Visit</a><a href="#faq">FAQ</a>
+    </div>
+    <a class="nav-call" href="tel:+919033106896">+91 90331 06896</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-bg" id="heroBg" aria-hidden="true"></div>
+  <div class="hero-in">
+    <p class="eyebrow reveal">Bodakdev · Vastrapur · Ahmedabad</p>
+    <h1 class="reveal d1">Trident<em>Dental &amp; Maxillofacial Center</em></h1>
+    <p class="lead reveal d2">Implant and oral-surgery led dentistry by Dr. Sachin Modi, MDS — considered, unhurried care on Sandesh Press Road, opposite Page One Hotel.</p>
+    <div class="hero-cta reveal d3">
+      <a class="btn btn-gold" href="#book">Book a consultation</a>
+      <a class="btn btn-ghost" href="https://wa.me/919033106896?text=Hello%20Trident%20Dental%2C%20I%20would%20like%20to%20book%20a%20consultation." target="_blank" rel="noopener">WhatsApp the clinic</a>
+    </div>
+    <div class="hero-meta reveal d3">
+      <div><b>4.9 ★</b><span>69 Google reviews*</span></div>
+      <div><b>12 yrs</b><span>Doctor's experience†</span></div>
+      <div><b>Mon–Sat</b><span>3:00 – 7:30 PM‡</span></div>
+    </div>
+  </div>
+  <p class="photo-note">Hero image is illustrative. *Google rating as reported Oct 2026. †As listed on Practo. ‡Google-listed hours — please call to confirm.</p>
+</header>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marquee">
+    <span>Dental Implants</span><i>✦</i><span>Clear Aligners</span><i>✦</i><span>Root Canal</span><i>✦</i><span>Smile Design</span><i>✦</i><span>Oral Surgery</span><i>✦</i><span>Crowns</span><i>✦</i><span>Cleaning</span><i>✦</i>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <p class="eyebrow">The Clinic</p>
+      <h2>A specialist practice, <em>not a production line.</em></h2>
+      <div class="gold-rule"></div>
+      <p>Trident Dental and Maxillofacial Center is a multi-speciality dental practice at 403, Akshar Square, Sandesh Press Road, Bodakdev — near Lad Society and opposite Page One Hotel. Its work is anchored in dental implants and oral &amp; maxillofacial surgery, alongside everyday dentistry: root canals, crowns, cleaning, clear aligners and smile design.</p>
+      <p>Google reviewers rate the clinic 4.9 out of 5 across 69 reviews (as reported in October 2026), repeatedly mentioning gentle surgical work and clear explanations — including implant treatment for family members who travelled to Ahmedabad for care.</p>
+      <ul class="about-points">
+        <li><b>I.</b><span>Implant-led care — single-tooth to full-mouth restorations</span></li>
+        <li><b>II.</b><span>Surgical depth in-house — wisdom-tooth removal and oral surgery by an MDS surgeon</span></li>
+        <li><b>III.</b><span>One doctor, start to finish — Dr. Sachin Modi plans and performs your treatment</span></li>
+      </ul>
+    </div>
+    <figure class="signage reveal d1">
+      <img src="https://healthfinder.in/media/facilities/trident-dental-clinic.webp" alt="Trident Multi Speciality Dental and Maxillofacial Centre signage with Dr. Sachin Modi's name and qualifications" loading="lazy">
+      <figcaption>The clinic's own signage — Trident Multi Speciality Dental &amp; Maxillofacial Centre, Dr. Sachin Modi, BDS, MDS (Pune).</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="doctor" id="doctor">
+  <div class="wrap doc-card">
+    <div class="doc-visual reveal">
+      <div class="mono" aria-hidden="true">SM</div>
+      <p class="role">Oral &amp; Maxillofacial Surgeon</p>
+      <img src="https://cdn.eka.care/clinics/65a486bf2fec00001d9ce776/170528121586453/identity/85ea89e5f945126491a79b8a446f96578e32fa0329855f6d7a1a05bb089eb12c.jpeg" alt="Trident Clinic sign showing the shifted address: 403 Akshar Square, Sandesh Press Road, Bodakdev" loading="lazy">
+    </div>
+    <div class="reveal d1">
+      <p class="eyebrow">Meet Your Doctor</p>
+      <h2>Dr. Sachin Modi</h2>
+      <p class="qual">MDS — Oral &amp; Maxillofacial Surgery · BDS</p>
+      <p>Dr. Modi completed his BDS in 2010 and his MDS in Oral &amp; Maxillofacial Surgery from Bharti Vidyapeeth, Pune, in 2014. Practo lists 12 years of experience in dentistry and oral &amp; maxillofacial surgery, practising at Trident in Bodakdev.</p>
+      <p>That surgical training is the clinic's signature: implants, wisdom-tooth removal and other oral-surgical work are planned and carried out by the specialist himself, rather than referred out.</p>
+      <div class="cred">
+        <span><b>MDS</b> Bharti Vidyapeeth, Pune · 2014</span>
+        <span><b>BDS</b> · 2010</span>
+        <span><b>12 years</b> experience (Practo)</span>
+        <span><b>4.9 ★</b> Google · 69 reviews</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Treatments</p>
+      <h2>Considered dentistry, <em>treatment by treatment</em></h2>
+      <p>The treatments Trident is known and listed for. Every case begins with a consultation and an honest plan — call or WhatsApp to discuss yours.</p>
+    </div>
+    <div>
+      <article class="svc-row reveal"><span class="svc-num">No. 01</span><h3>Dental Implants</h3><p>Single-tooth and full-mouth implants, finished with crowns — the clinic's anchor treatment, planned and placed by an oral surgeon.</p><a class="svc-arrow" href="#book" aria-label="Book for dental implants">→</a></article>
+      <article class="svc-row reveal"><span class="svc-num">No. 02</span><h3>Oral &amp; Maxillofacial Surgery</h3><p>Wisdom-tooth removal and surgical extractions under local anaesthesia, handled with the gentle technique reviewers keep mentioning.</p><a class="svc-arrow" href="#book" aria-label="Book for oral surgery">→</a></article>
+      <article class="svc-row reveal"><span class="svc-num">No. 03</span><h3>Clear Aligners</h3><p>Near-invisible aligner treatment for straighter teeth — crystal-clear, smooth-contoured and precision-fitted, as the clinic describes it.</p><a class="svc-arrow" href="#book" aria-label="Book for clear aligners">→</a></article>
+      <article class="svc-row reveal"><span class="svc-num">No. 04</span><h3>Root Canal Treatment</h3><p>Expert RCT to save a painful or infected tooth, completed over sittings and protected with a crown where needed.</p><a class="svc-arrow" href="#book" aria-label="Book for root canal treatment">→</a></article>
+      <article class="svc-row reveal"><span class="svc-num">No. 05</span><h3>Smile Design &amp; Crowns</h3><p>Smile-design and crown work to restore shape, strength and confidence — planned around your face, not a template.</p><a class="svc-arrow" href="#book" aria-label="Book for smile design">→</a></article>
+      <article class="svc-row reveal"><span class="svc-num">No. 06</span><h3>Cleaning &amp; Check-ups</h3><p>Routine examinations and professional cleaning &amp; scaling to keep small problems small.</p><a class="svc-arrow" href="#book" aria-label="Book for cleaning and check-up">→</a></article>
+    </div>
+  </div>
+</section>
+
+<section class="spot">
+  <div class="wrap spot-grid">
+    <figure class="spot-img reveal">
+      <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=1400&auto=format&fit=crop" alt="Dentist reviewing dental implant scans on a lightbox (illustrative image)" loading="lazy">
+      <figcaption>Illustrative image — implant planning</figcaption>
+    </figure>
+    <div class="reveal d1">
+      <p class="eyebrow">Implant Spotlight</p>
+      <h2>Missing teeth, <em>replaced properly.</em></h2>
+      <p>An implant replaces a missing tooth with a titanium post that integrates into the jawbone; once healed, a crown completes the tooth. At Trident, that whole journey — assessment, surgery, crown — sits with one specialist.</p>
+      <div class="price-line">
+        <b>₹27,000</b>
+        <span>Implant price advertised in the clinic's December 2026 social posts. Please confirm current pricing and what's included with the clinic.</span>
+      </div>
+      <ol class="steps">
+        <li><i>1</i><div><b>Consultation &amp; assessment</b><span>Your candidacy is checked and the plan is talked through before anything begins.</span></div></li>
+        <li><i>2</i><div><b>Implant placement</b><span>The titanium post is placed by Dr. Modi, with preparatory surgery in-house where needed.</span></div></li>
+        <li><i>3</i><div><b>Healing &amp; crown</b><span>Once integrated, a crown is fitted to complete the tooth — then aftercare guidance for home.</span></div></li>
+      </ol>
+      <p style="margin-top:32px"><a class="btn btn-gold" href="#book">Ask about implants</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Plan Your Visit</p>
+      <h2>Hours, location <em>&amp; contact</em></h2>
+    </div>
+    <div class="visit-grid">
+      <div class="visit-card reveal">
+        <p class="eyebrow">Clinic Hours</p>
+        <h3>When we're open</h3>
+        <ul>
+          <li><span>Monday – Saturday</span><b>3:00 – 7:30 PM</b></li>
+          <li><span>Sunday</span><b>Closed</b></li>
+        </ul>
+        <p class="note">Hours as listed on Google. Directory listings vary, so please call ahead to confirm before visiting.</p>
+      </div>
+      <div class="visit-card reveal d1">
+        <p class="eyebrow">Find Us</p>
+        <h3>Bodakdev, Ahmedabad</h3>
+        <p>403, Akshar Square, Sandesh Press Road,<br>near Lad Society, opposite Page One Hotel,<br>Bodakdev, Ahmedabad, Gujarat 380054</p>
+        <p class="note"><a href="https://www.google.com/maps/search/?api=1&amp;query=Trident+Dental+and+Maxillofacial+Center+Akshar+Square+Sandesh+Press+Road+Bodakdev+Ahmedabad" target="_blank" rel="noopener" style="color:var(--gold2);font-weight:700">Open in Google Maps →</a></p>
+      </div>
+      <div class="visit-card reveal d2">
+        <p class="eyebrow">Talk to the Clinic</p>
+        <h3>Call or WhatsApp</h3>
+        <a class="big" href="tel:+919033106896">+91 90331 06896</a>
+        <p>Appointments, treatment questions and pricing — one number for everything.</p>
+        <p class="note"><a href="https://wa.me/919033106896" target="_blank" rel="noopener" style="color:var(--gold2);font-weight:700">Message on WhatsApp →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Questions</p>
+      <h2>Before you <em>sit in the chair</em></h2>
+    </div>
+    <div class="faq reveal">
+      <details>
+        <summary>Where exactly is Trident Dental located?</summary>
+        <p>At 403, Akshar Square, Sandesh Press Road, near Lad Society and directly opposite Page One Hotel, Bodakdev, Ahmedabad 380054 — on the Bodakdev–Vastrapur side of the city. The clinic's own signage confirms this as its current address.</p>
+      </details>
+      <details>
+        <summary>Who will treat me?</summary>
+        <p>Dr. Sachin Modi — BDS (2010) and MDS in Oral &amp; Maxillofacial Surgery from Bharti Vidyapeeth, Pune (2014), with 12 years of experience as listed on Practo. Surgical work such as implants and wisdom-tooth removal is done by the specialist himself.</p>
+      </details>
+      <details>
+        <summary>How much does a dental implant cost here?</summary>
+        <p>The clinic advertised implants at ₹27,000 in its December 2026 social-media posts. Final cost depends on your case — bone condition, crown choice and any preparatory work — so confirm current pricing and inclusions directly with the clinic on +91 90331 06896.</p>
+      </details>
+      <details>
+        <summary>Do you offer clear aligners?</summary>
+        <p>Yes — clear aligner treatment is one of the clinic's promoted services, described as crystal-clear, smooth-contoured and precision-fitted. Suitability depends on your bite, which is assessed at consultation.</p>
+      </details>
+      <details>
+        <summary>What are the clinic timings?</summary>
+        <p>Google lists the clinic as open Monday to Saturday, 3:00 PM to 7:30 PM, closed Sunday. Other directories show different hours, so a quick call before visiting is wise.</p>
+      </details>
+      <details>
+        <summary>How do I book an appointment?</summary>
+        <p>Call or WhatsApp +91 90331 06896, or use the appointment form below — it prepares a WhatsApp message with your details that you can send to the clinic in one tap.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <div class="wrap book-grid">
+    <div class="reveal">
+      <p class="eyebrow">Appointments</p>
+      <h2>Book your <em>consultation</em></h2>
+      <p class="intro">Tell us what you need and when suits you. The form prepares a WhatsApp message to the clinic — nothing is sent until you tap send in WhatsApp. Prefer to talk? Call <a href="tel:+919033106896" style="color:var(--gold2);font-weight:700">+91 90331 06896</a>.</p>
+      <img class="side" src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?q=80&w=1400&auto=format&fit=crop" alt="Dentist discussing treatment with a patient (illustrative image)" loading="lazy">
+    </div>
+    <div class="reveal d1">
+      <form id="apptForm" novalidate>
+        <div class="f-row">
+          <div class="field"><label for="fName">Your name *</label><input id="fName" name="name" type="text" autocomplete="name" required placeholder="Full name"></div>
+          <div class="field"><label for="fPhone">Mobile number *</label><input id="fPhone" name="phone" type="tel" autocomplete="tel" required placeholder="+91 …"></div>
+        </div>
+        <div class="f-row">
+          <div class="field"><label for="fTreat">Treatment</label>
+            <select id="fTreat" name="treatment">
+              <option>Dental implant consultation</option>
+              <option>Clear aligners</option>
+              <option>Root canal treatment</option>
+              <option>Wisdom tooth / oral surgery</option>
+              <option>Smile design / crowns</option>
+              <option>Cleaning &amp; check-up</option>
+              <option>Something else</option>
+            </select>
+          </div>
+          <div class="field"><label for="fDate">Preferred date</label><input id="fDate" name="date" type="date"></div>
+        </div>
+        <div class="field"><label for="fMsg">Anything we should know?</label><textarea id="fMsg" name="message" placeholder="Pain, a missing tooth, an old report — a line or two helps."></textarea></div>
+        <button class="btn btn-gold" type="submit">Request appointment</button>
+        <p class="form-note" id="formError" role="alert"></p>
+        <p class="form-note">Front-end demo form — your details are not stored on this page.</p>
+      </form>
+      <div class="confirm" id="confirmBox" role="status">
+        <div class="tick">✓</div>
+        <h3>Almost done<span id="confirmName"></span></h3>
+        <p id="confirmText">Your appointment request is ready. Tap below to send it to Trident Dental on WhatsApp, and the clinic will confirm your slot.</p>
+        <a class="btn btn-gold" id="waSend" href="https://wa.me/919033106896" target="_blank" rel="noopener">Send via WhatsApp</a>
+        <p style="margin-top:20px"><a href="tel:+919033106896" style="color:var(--gold2);font-weight:700">Or call +91 90331 06896</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#top">
+          <svg width="26" height="34" viewBox="0 0 26 34" fill="none" aria-hidden="true"><path d="M13 2v30M13 14c-5 0-8-3.4-8-9M13 14c5 0 8-3.4 8-9M5 2v6M21 2v6" stroke="#c9a45c" stroke-width="2" stroke-linecap="round"/></svg>
+          <span><b>TRIDENT</b><small>Dental &amp; Maxillofacial Center</small></span>
+        </a>
+        <p>403, Akshar Square, Sandesh Press Road, near Lad Society, opposite Page One Hotel, Bodakdev, Ahmedabad, Gujarat 380054.</p>
+      </div>
+      <div class="foot-links">
+        <a href="#about">About the clinic</a>
+        <a href="#doctor">Dr. Sachin Modi</a>
+        <a href="#services">Treatments</a>
+        <a href="#book">Book a consultation</a>
+      </div>
+      <div class="foot-links">
+        <a href="tel:+919033106896">Call +91 90331 06896</a>
+        <a href="https://wa.me/919033106896" target="_blank" rel="noopener">WhatsApp the clinic</a>
+        <span>Mon–Sat · 3:00 – 7:30 PM (Google-listed)</span>
+        <span>4.9 ★ · 69 Google reviews (Oct 2026)</span>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>Sample website concept by KILN. — Creative + Technology Studio. Not the official website.</span>
+      <span>Some images are illustrative; clinic signage photos are the clinic's own.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="floaters">
+  <a class="f-book" href="#book" aria-label="Book an appointment" title="Book">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 16H5V10h14v10zM5 8V6h14v2H5z"/></svg>
+  </a>
+  <a class="f-wa" href="https://wa.me/919033106896?text=Hello%20Trident%20Dental%2C%20I%20would%20like%20to%20book%20a%20consultation." target="_blank" rel="noopener" aria-label="WhatsApp Trident Dental" title="WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.3A11.8 11.8 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41"/></svg>
+  </a>
+  <a class="f-call" href="tel:+919033106896" aria-label="Call Trident Dental" title="Call">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.4 21 3 13.6 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg>
+  </a>
+</div>
+
+<script>
+(function(){
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* duplicate marquee for seamless loop */
+  var track = document.getElementById('marquee');
+  if(track && !reduced){ track.innerHTML += track.innerHTML; }
+
+  /* scroll reveals */
+  var els = document.querySelectorAll('.reveal');
+  if(reduced || !('IntersectionObserver' in window)){
+    els.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(el){ io.observe(el); });
+  }
+
+  /* hero parallax */
+  var bg = document.getElementById('heroBg');
+  if(bg && !reduced){
+    var ticking = false;
+    window.addEventListener('scroll', function(){
+      if(!ticking){
+        ticking = true;
+        requestAnimationFrame(function(){
+          var y = window.scrollY;
+          if(y < window.innerHeight * 1.2){ bg.style.transform = 'translateY(' + (y * 0.28) + 'px)'; }
+          ticking = false;
+        });
+      }
+    }, {passive:true});
+  }
+
+  /* appointment form — front-end only, hands off to WhatsApp */
+  var form = document.getElementById('apptForm');
+  var dateInput = document.getElementById('fDate');
+  if(dateInput){ dateInput.min = new Date().toISOString().split('T')[0]; }
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var name = document.getElementById('fName').value.trim();
+    var phone = document.getElementById('fPhone').value.trim();
+    var err = document.getElementById('formError');
+    if(!name || phone.replace(/\D/g,'').length < 10){
+      err.textContent = 'Please add your name and a valid 10-digit mobile number.';
+      return;
+    }
+    err.textContent = '';
+    var treat = document.getElementById('fTreat').value;
+    var date = dateInput.value;
+    var msg = document.getElementById('fMsg').value.trim();
+    var lines = ['Hello Trident Dental, I would like to book a consultation.',
+      'Name: ' + name, 'Mobile: ' + phone, 'Treatment: ' + treat];
+    if(date){ lines.push('Preferred date: ' + date); }
+    if(msg){ lines.push('Note: ' + msg); }
+    document.getElementById('waSend').href =
+      'https://wa.me/919033106896?text=' + encodeURIComponent(lines.join('\n'));
+    document.getElementById('confirmName').textContent = ', ' + name.split(' ')[0];
+    document.getElementById('confirmText').textContent =
+      'Your ' + treat.toLowerCase() + ' request' + (date ? ' for ' + date : '') +
+      ' is ready. Tap below to send it to Trident Dental on WhatsApp, and the clinic will confirm your slot.';
+    form.style.display = 'none';
+    var box = document.getElementById('confirmBox');
+    box.classList.add('show');
+    box.scrollIntoView({behavior: reduced ? 'auto' : 'smooth', block:'center'});
+  });
+})();
+</script>
+</body>
+</html>

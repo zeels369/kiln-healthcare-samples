@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lotus Multispeciality Hospital &amp; Physiotherapy Center — Motera, Ahmedabad</title>
+<meta name="description" content="Lotus Multispeciality Hospital & Physiotherapy Center, Motera Stadium Road, Ahmedabad. Internal medicine, cardiology, diabetology, ICU and physiotherapy. Call +91 99090 07305.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#e86a92;--pink-soft:#fdeef3;--pink-mid:#f7c8d8;--teal:#0d5c5c;--teal-deep:#083f42;--teal-soft:#e6f2f1;--ink:#233333;--muted:#5d6f6e;--paper:#fffafb;--line:#eedde3}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.7;overflow-x:hidden}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.15;color:var(--teal-deep)}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.eyebrow{letter-spacing:.24em;text-transform:uppercase;font-size:.72rem;font-weight:800;color:var(--pink)}
+.btn{display:inline-block;padding:14px 30px;border-radius:999px;font-weight:800;text-decoration:none;font-size:.95rem;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn-pink{background:var(--pink);color:#fff;box-shadow:0 12px 28px rgba(232,106,146,.35)}
+.btn-ghost{border:1.5px solid var(--teal);color:var(--teal)}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,250,251,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo-mark{width:44px;height:44px;flex:none}
+.logo b{font-family:'Fraunces',serif;font-size:1.25rem;color:var(--teal-deep);display:block;line-height:1.1}
+.logo span{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.nav-links{display:flex;gap:26px;font-weight:700;font-size:.92rem}
+.nav-links a{text-decoration:none;color:var(--teal)}
+.nav-links a:hover{color:var(--pink)}
+.nav-call{background:var(--teal);color:#fff;padding:10px 20px;border-radius:999px;text-decoration:none;font-weight:800;font-size:.9rem;white-space:nowrap}
+/* hero */
+.hero{position:relative;padding:72px 0 84px;background:radial-gradient(700px 420px at 88% -10%,var(--pink-mid),transparent 65%),radial-gradient(640px 460px at -10% 110%,#bfe3df,transparent 60%),var(--pink-soft);overflow:hidden}
+.petal{position:absolute;border-radius:100% 0 100% 0;opacity:.16;pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;position:relative}
+.hero h1{font-size:clamp(2.4rem,5.2vw,4rem);margin:16px 0 18px}
+.hero h1 em{font-style:italic;color:var(--pink)}
+.hero p.lead{font-size:1.12rem;color:var(--muted);max-width:34rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin:30px 0 26px}
+.hero-facts{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:.85rem;font-weight:700;color:var(--teal)}
+.arch{border-radius:999px 999px 28px 28px;overflow:hidden;border:10px solid #fff;box-shadow:0 30px 60px rgba(8,63,66,.18);aspect-ratio:4/5}
+.arch img{width:100%;height:100%;object-fit:cover}
+.hero-card{position:relative}
+.hero-badge{position:absolute;left:-18px;bottom:34px;background:#fff;border-radius:18px;padding:16px 20px;box-shadow:0 18px 40px rgba(8,63,66,.16);max-width:250px}
+.hero-badge b{color:var(--teal-deep);font-family:'Fraunces',serif;font-size:1.05rem}
+.hero-badge p{font-size:.85rem;color:var(--muted);line-height:1.5}
+/* sections */
+section{padding:88px 0}
+.sec-head{max-width:44rem;margin-bottom:48px}
+.sec-head h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin:12px 0 14px}
+.sec-head p{color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;align-items:center}
+.about-img{border-radius:28px 999px 28px 28px;overflow:hidden;aspect-ratio:4/4.4;box-shadow:0 24px 50px rgba(8,63,66,.15)}
+.about-img img{width:100%;height:100%;object-fit:cover}
+.about-grid p{color:var(--muted);margin-bottom:16px}
+.about-points{list-style:none;margin-top:8px;display:grid;gap:12px}
+.about-points li{display:flex;gap:12px;align-items:flex-start;font-weight:600;color:var(--teal-deep)}
+.about-points li::before{content:"";flex:none;width:20px;height:20px;margin-top:4px;background:var(--pink);border-radius:100% 0 100% 0;transform:rotate(45deg)}
+/* services */
+.services{background:linear-gradient(180deg,var(--teal-soft),#f4faf9)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.svc{background:#fff;border-radius:26px;padding:32px 28px;border:1px solid #dcebe9;transition:transform .3s,box-shadow .3s}
+.svc:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(8,63,66,.12)}
+.svc .ic{width:56px;height:56px;border-radius:100% 0 100% 0;background:var(--pink-soft);display:grid;place-items:center;margin-bottom:18px}
+.svc .ic svg{width:28px;height:28px;stroke:var(--pink);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font-size:1.3rem;margin-bottom:8px}
+.svc p{color:var(--muted);font-size:.95rem}
+.svc ul{list-style:none;margin-top:12px;display:flex;flex-wrap:wrap;gap:8px}
+.svc li{font-size:.78rem;font-weight:700;background:var(--teal-soft);color:var(--teal);padding:5px 11px;border-radius:999px}
+/* doctors */
+.doc-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.doc{background:var(--pink-soft);border:1px solid var(--line);border-radius:30px;padding:38px}
+.doc .avatar{width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,var(--pink),var(--teal));color:#fff;display:grid;place-items:center;font-family:'Fraunces',serif;font-size:1.5rem;margin-bottom:20px}
+.doc h3{font-size:1.55rem}
+.doc .role{color:var(--pink);font-weight:800;font-size:.9rem;margin:4px 0 12px}
+.doc p{color:var(--muted);font-size:.96rem}
+/* visit */
+.visit{background:var(--teal-deep);color:#e8f3f2;border-radius:44px;margin:0 18px;padding:76px 0}
+.visit h2{color:#fff}
+.visit .eyebrow{color:var(--pink-mid)}
+.visit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.visit-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:24px;padding:30px}
+.visit-card h3{color:#fff;font-size:1.25rem;margin-bottom:10px}
+.visit-card p{color:#c4dcda;font-size:.95rem}
+.visit-card a{color:#fff;font-weight:800;text-decoration:none}
+.visit-card .big{font-family:'Fraunces',serif;font-size:1.5rem;color:#fff}
+/* faq + form */
+.faq-form{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+details{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 24px;margin-bottom:14px}
+summary{font-weight:800;color:var(--teal-deep);cursor:pointer}
+details p{color:var(--muted);margin-top:10px;font-size:.95rem}
+form{background:#fff;border:1px solid var(--line);border-radius:30px;padding:36px;box-shadow:0 24px 50px rgba(8,63,66,.08)}
+form h3{font-size:1.5rem;margin-bottom:6px}
+form .sub{color:var(--muted);font-size:.92rem;margin-bottom:22px}
+label{display:block;font-weight:700;font-size:.88rem;color:var(--teal-deep);margin:16px 0 6px}
+input,select,textarea{width:100%;padding:13px 16px;border:1.5px solid var(--line);border-radius:14px;font:inherit;font-size:.95rem;background:var(--paper)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--pink-mid);border-color:var(--pink)}
+form button{width:100%;margin-top:24px;border:0;cursor:pointer;font:inherit}
+.confirm{display:none;background:var(--teal-soft);border:1px solid #bfe3df;border-radius:18px;padding:22px;margin-top:20px;color:var(--teal-deep)}
+.confirm.show{display:block}
+footer{background:var(--teal-deep);color:#c4dcda;padding:56px 0 110px;margin-top:88px}
+footer .cols{display:flex;flex-wrap:wrap;gap:36px;justify-content:space-between}
+footer b{color:#fff;font-family:'Fraunces',serif;font-size:1.2rem}
+footer a{color:#fff}
+.sample-note{margin-top:36px;padding-top:22px;border-top:1px solid rgba(255,255,255,.15);font-size:.85rem}
+/* floating */
+.fabs{position:fixed;right:18px;bottom:18px;z-index:60;display:flex;flex-direction:column;gap:12px}
+.fab{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;text-decoration:none;box-shadow:0 12px 28px rgba(0,0,0,.22);transition:transform .25s}
+.fab:hover{transform:scale(1.08)}
+.fab svg{width:26px;height:26px;fill:#fff}
+.fab span{position:absolute;right:66px;background:var(--teal-deep);color:#fff;font-size:.75rem;font-weight:800;padding:5px 12px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .2s;white-space:nowrap}
+.fab:hover span{opacity:1}
+.fab-book{background:var(--pink)}.fab-wa{background:#25d366}.fab-call{background:var(--teal)}
+/* reveal (progressive enhancement) */
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media(max-width:900px){
+.nav-links{display:none}
+.hero-grid,.about-grid,.faq-form{grid-template-columns:1fr}
+.svc-grid,.visit-grid{grid-template-columns:1fr 1fr}
+.doc-grid{grid-template-columns:1fr}
+.hero{padding:48px 0 64px}section{padding:64px 0}
+.hero-badge{left:12px}
+}
+@media(max-width:560px){
+.svc-grid,.visit-grid{grid-template-columns:1fr}
+.logo span{display:none}
+.visit{margin:0 10px;border-radius:30px}
+form{padding:26px 22px}
+}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+*,*::before,*::after{transition:none!important;animation:none!important}
+.js .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#top" aria-label="Lotus Multispeciality Hospital home">
+<svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6c4 6 4 12 0 18-4-6-4-12 0-18Z" fill="#e86a92"/><path d="M8 16c7 1 12 5 14 11C15 27 10 23 8 16Z" fill="#f2a7bf"/><path d="M40 16c-7 1-12 5-14 11 7 0 12-4 14-11Z" fill="#f2a7bf"/><path d="M6 32c6 6 12 8 18 8s12-2 18-8c-3 8-10 12-18 12S9 40 6 32Z" fill="#0d5c5c"/></svg>
+<span style="display:block"><b>Lotus</b><span>Multispeciality Hospital</span></span></a>
+<nav class="nav-links"><a href="#about">About</a><a href="#services">Care</a><a href="#doctors">Doctors</a><a href="#visit">Visit</a><a href="#faq">FAQ</a></nav>
+<a class="nav-call" href="tel:+919909007305">Call +91 99090 07305</a>
+</div></header>
+
+<main id="top">
+<div class="hero">
+<div class="petal" style="width:220px;height:220px;background:#e86a92;top:-70px;right:6%"></div>
+<div class="petal" style="width:150px;height:150px;background:#0d5c5c;bottom:-50px;left:3%"></div>
+<div class="wrap hero-grid">
+<div>
+<p class="eyebrow">Motera · Ahmedabad</p>
+<h1>Better care.<br><em>Healthier life.</em></h1>
+<p class="lead">Lotus Multispeciality Hospital &amp; Physiotherapy Center on Motera Stadium Road — internal medicine, cardiology, diabetology, ICU care and physiotherapy, close to home for Motera and Chandkheda families.</p>
+<div class="hero-cta"><a class="btn btn-pink" href="#book">Book an appointment</a><a class="btn btn-ghost" href="https://wa.me/919909007305" target="_blank" rel="noopener">WhatsApp us</a></div>
+<div class="hero-facts"><span class="chip">OPD Mon–Sat</span><span class="chip">11 AM–1:30 PM · 6–8:30 PM</span><span class="chip">Emergency: +91 99090 07305</span></div>
+</div>
+<div class="hero-card">
+<div class="arch"><img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=1400&q=80&auto=format&fit=crop" alt="Calm lotus flowers on still water at sunrise"></div>
+<div class="hero-badge"><b>Beside Swastik School</b><p>Opposite Baliyadev Temple, Motera Stadium Road — easy to reach, easy to find.</p></div>
+</div>
+</div></div>
+
+<section id="about"><div class="wrap about-grid">
+<div class="about-img reveal"><img src="https://images.unsplash.com/photo-1512069772995-ec65ed45afd6?w=1000&q=80&auto=format&fit=crop" alt="Soft pink lotus bloom" loading="lazy"></div>
+<div class="reveal">
+<p class="eyebrow">About Lotus</p>
+<h2 style="font-size:clamp(1.9rem,3.6vw,2.7rem);margin:12px 0 16px">A neighbourhood hospital, rooted in Motera</h2>
+<p>Lotus Multispeciality Hospital serves families across Motera, Sabarmati and Chandkheda from its home on Motera Stadium Road, beside Swastik Higher Secondary School and opposite Baliyadev Temple.</p>
+<p>Physician-led care sits at the centre — internal medicine, cardiology and diabetology — supported by ICU care and an in-house physiotherapy centre for pain, injury and post-operative recovery. Medicines, X-rays and tests are available in-house, so treatment stays under one roof.</p>
+<ul class="about-points">
+<li>Physician, cardiology &amp; diabetes care in one place</li>
+<li>Dedicated physiotherapy centre for pain &amp; rehab</li>
+<li>ICU and emergency support on the same number</li>
+</ul>
+</div></div></section>
+
+<section class="services" id="services"><div class="wrap">
+<div class="sec-head reveal"><p class="eyebrow">Care at Lotus</p><h2>Departments &amp; services</h2><p>Focused, physician-led care — and a physiotherapy centre that helps you get back to active life.</p></div>
+<div class="svc-grid">
+<article class="svc reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.5-9C.9 8.9 2.6 5 6.2 5c2.2 0 3.7 1.2 4.6 2.6h2.4C14.1 6.2 15.6 5 17.8 5c3.6 0 5.3 3.9 3.7 7C19 16.4 12 21 12 21Z"/><path d="M4 12h4l2-3 3 5 2-2h5"/></svg></div><h3>Cardiology</h3><p>Heart care and risk assessment led by our consultant physician &amp; cardiologist, with ongoing follow-up close to home.</p></article>
+<article class="svc reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3c3 4.5 6 8.2 6 11.5a6 6 0 1 1-12 0C6 11.2 9 7.5 12 3Z"/></svg></div><h3>Diabetology</h3><p>Diabetes diagnosis, medication and long-term management — regular reviews that keep sugar, heart and kidney health in view together.</p></article>
+<article class="svc reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M6 3v6a4 4 0 0 0 8 0V3"/><circle cx="18" cy="15" r="3"/><path d="M10 13v3a5 5 0 0 0 5 5"/></svg></div><h3>Internal Medicine</h3><p>Everyday illness to complex medical conditions — fever, infections, blood pressure and general physician care for adults.</p></article>
+<article class="svc reveal"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="13" cy="4" r="2"/><path d="M13 8l-3 5 3 3v6M10 13l-4 2M13 16l4 3"/></svg></div><h3>Physiotherapy Centre</h3><p>Spine and pain management with Dr Himanshu Chauhan (BPT) — a plan built around returning to active life.</p><ul><li>Back &amp; neck pain</li><li>Sports injury</li><li>Post-op rehab</li><li>Joint pain</li><li>Needling</li><li>Cupping therapy</li></ul></article>
+<article class="svc reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg></div><h3>ICU &amp; Emergency</h3><p>Intensive care and emergency support when it matters most. For urgent help, call the hospital number directly.</p><ul><li>Emergency: +91 99090 07305</li></ul></article>
+<article class="svc reveal"><div class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M12 8v8M8 12h8"/></svg></div><h3>In-house Support</h3><p>Medicines, X-rays and tests available in-house, so most of your care happens without running across the city.</p></article>
+</div></div></section>
+
+<section id="doctors"><div class="wrap">
+<div class="sec-head reveal"><p class="eyebrow">Meet the team</p><h2>Doctors at Lotus</h2></div>
+<div class="doc-grid">
+<article class="doc reveal"><div class="avatar">MP</div><h3>Dr Micky Patel</h3><p class="role">MD Medicine · FCCS (USA) · ACMDC</p><p>Consultant Physician, Diabetologist &amp; Cardiologist. Dr Patel leads medical care at Lotus — from diabetes and heart health to ICU and emergency medicine.</p></article>
+<article class="doc reveal"><div class="avatar">HC</div><h3>Dr Himanshu Chauhan</h3><p class="role">Physiotherapist · BPT</p><p>Spine and pain management at the Lotus Physiotherapy Center — back and neck pain, sports injuries, joint pain and post-operative rehabilitation.</p></article>
+</div></div></section>
+
+<div class="visit" id="visit"><div class="wrap">
+<div class="sec-head reveal"><p class="eyebrow">Plan your visit</p><h2>Timings &amp; location</h2></div>
+<div class="visit-grid">
+<div class="visit-card reveal"><h3>OPD hours</h3><p class="big">Mon – Sat</p><p>Morning: 11:00 AM – 1:30 PM<br>Evening: 6:00 PM – 8:30 PM</p><p style="margin-top:10px">Please call to confirm your slot before visiting.</p></div>
+<div class="visit-card reveal"><h3>Find us</h3><p>Motera Stadium Rd, beside Swastik Higher Secondary School, opp. Baliyadev Temple, Motera, Ahmedabad, Gujarat 380005</p><p style="margin-top:12px"><a href="https://www.google.com/maps/search/?api=1&query=Lotus+Multispeciality+Hospital+Motera+Stadium+Road+Ahmedabad+380005" target="_blank" rel="noopener">Open in Google Maps →</a></p></div>
+<div class="visit-card reveal"><h3>Call or WhatsApp</h3><p class="big"><a href="tel:+919909007305">+91 99090 07305</a></p><p>Hospital, emergency &amp; ambulance enquiries on the same number.</p><p style="margin-top:12px"><a href="https://wa.me/919909007305" target="_blank" rel="noopener">Message on WhatsApp →</a></p></div>
+</div></div></div>
+
+<section id="faq"><div class="wrap faq-form">
+<div class="reveal">
+<p class="eyebrow">Good to know</p>
+<h2 style="font-size:clamp(1.9rem,3.4vw,2.5rem);margin:12px 0 28px">Frequently asked questions</h2>
+<details><summary>How do I book an appointment?</summary><p>Call or WhatsApp <a href="tel:+919909007305">+91 99090 07305</a>, or send the form here and we will confirm your slot. OPD runs Monday to Saturday, 11:00 AM–1:30 PM and 6:00–8:30 PM.</p></details>
+<details><summary>Where exactly is the hospital?</summary><p>On Motera Stadium Road, beside Swastik Higher Secondary School and opposite Baliyadev Temple, Motera, Ahmedabad 380005 — serving Motera, Sabarmati and Chandkheda.</p></details>
+<details><summary>What should I bring for admission?</summary><p>A legal photo ID (such as Aadhaar or driving licence), your previous medical reports, and your insurance card if you have one.</p></details>
+<details><summary>Which payment modes are accepted?</summary><p>Cashless and online payments are accepted, including debit/credit card, UPI and internet banking, along with cash.</p></details>
+<details><summary>Is physiotherapy available at Lotus?</summary><p>Yes — the Lotus Physiotherapy Center treats back and neck pain, sports injuries, joint pain and post-operative recovery, including needling and cupping therapy.</p></details>
+</div>
+<div class="reveal" id="book">
+<form id="apptForm" novalidate>
+<h3>Book an appointment</h3>
+<p class="sub">Tell us what you need — we will call you back to confirm. For emergencies, please call <a href="tel:+919909007305">+91 99090 07305</a> instead.</p>
+<label for="name">Your name</label><input id="name" name="name" required autocomplete="name" placeholder="Full name">
+<label for="phone">Mobile number</label><input id="phone" name="phone" required type="tel" autocomplete="tel" placeholder="10-digit mobile number">
+<label for="dept">Department</label>
+<select id="dept" name="dept"><option>Internal Medicine</option><option>Cardiology</option><option>Diabetology</option><option>Physiotherapy</option><option>ICU / Emergency enquiry</option><option>Other</option></select>
+<label for="pref">Preferred time</label>
+<select id="pref" name="pref"><option>Morning OPD (11 AM – 1:30 PM)</option><option>Evening OPD (6 – 8:30 PM)</option><option>Earliest available</option></select>
+<label for="msg">Anything we should know? (optional)</label><textarea id="msg" name="msg" rows="3" placeholder="Symptoms, reports, questions…"></textarea>
+<button class="btn btn-pink" type="submit">Request appointment</button>
+<div class="confirm" id="confirm" role="status"></div>
+</form>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<div class="cols">
+<div><b>Lotus Multispeciality Hospital</b><p style="max-width:22rem;margin-top:8px">&amp; Physiotherapy Center<br>Motera Stadium Rd, beside Swastik Higher Secondary School, opp. Baliyadev Temple, Motera, Ahmedabad 380005</p></div>
+<div><b>Contact</b><p style="margin-top:8px"><a href="tel:+919909007305">+91 99090 07305</a><br><a href="https://wa.me/919909007305" target="_blank" rel="noopener">WhatsApp</a><br>OPD Mon–Sat: 11 AM–1:30 PM · 6–8:30 PM</p></div>
+<div><b>Care</b><p style="margin-top:8px">Cardiology · Diabetology<br>Internal Medicine · ICU<br>Physiotherapy Centre</p></div>
+</div>
+<p class="sample-note">Sample website concept by KILN. — Creative + Technology Studio. Not the official website.</p>
+</div></footer>
+
+<div class="fabs">
+<a class="fab fab-book" href="#book" aria-label="Book an appointment"><span>Book</span><svg viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 16H5V10h14v10ZM5 8V6h14v2H5Z"/></svg></a>
+<a class="fab fab-wa" href="https://wa.me/919909007305" target="_blank" rel="noopener" aria-label="WhatsApp the hospital"><span>WhatsApp</span><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg></a>
+<a class="fab fab-call" href="tel:+919909007305" aria-label="Call the hospital"><span>Call</span><svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg></a>
+</div>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var els=document.querySelectorAll('.reveal');
+if(reduce||!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});}
+else{var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)});}
+document.getElementById('apptForm').addEventListener('submit',function(ev){
+ev.preventDefault();
+var name=document.getElementById('name').value.trim();
+var phone=document.getElementById('phone').value.replace(/\D/g,'');
+var dept=document.getElementById('dept').value;
+var pref=document.getElementById('pref').value;
+var box=document.getElementById('confirm');
+if(!name||phone.length<10){box.className='confirm show';box.innerHTML='<strong>Almost there.</strong> Please add your name and a valid 10-digit mobile number so we can call you back.';return;}
+box.className='confirm show';
+box.innerHTML='<strong>Thank you, '+name.replace(/</g,'&lt;')+'.</strong> Your request for <strong>'+dept+'</strong> ('+pref+') has been noted. We will call <strong>'+phone.slice(-10)+'</strong> to confirm your appointment. For anything urgent, call <a href="tel:+919909007305">+91 99090 07305</a>.';
+this.querySelector('button[type=submit]').textContent='Request sent ✓';
+});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maninagar Dental Hospital &amp; Implant Center — Sample Concept by KILN.</title>
+<meta name="description" content="Sample website concept by KILN. for Maninagar Dental Hospital & Implant Center, Maninagar, Ahmedabad. Dr. Nakul Ameta (Joshi), B.D.S, M.D.S.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#0c2e24; --green2:#123c2e; --green3:#1a5240;
+  --cream:#f7f1e3; --cream2:#efe5d0; --paper:#fbf7ec;
+  --gold:#c39a4a; --gold2:#e3c37e; --ink:#1c2a24; --muted:#5d6d63;
+  --line:rgba(12,46,36,.14); --radius:22px;
+  --shadow:0 24px 60px rgba(12,46,36,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.serif{font-family:'Fraunces',Georgia,serif;font-weight:500;line-height:1.12;letter-spacing:-.01em}
+.wrap{width:min(1180px,92%);margin:0 auto}
+.eyebrow{font-size:.72rem;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:.8rem}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--gold)}
+section{padding:clamp(64px,9vw,118px) 0}
+.sec-head{max-width:720px;margin-bottom:clamp(34px,5vw,56px)}
+.sec-head h2{font-size:clamp(2rem,4.6vw,3.3rem);margin:.7rem 0 .9rem;color:var(--green)}
+.sec-head p{color:var(--muted);font-size:1.02rem}
+em{font-style:italic;color:var(--green3)}
+.btn{display:inline-flex;align-items:center;gap:.55rem;padding:.92rem 1.7rem;border-radius:999px;font-weight:700;font-size:.95rem;transition:transform .25s,background .25s,box-shadow .25s;border:1px solid transparent;cursor:pointer}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:var(--gold);color:#231a05;box-shadow:0 12px 28px rgba(195,154,74,.35)}
+.btn-gold:hover{background:var(--gold2)}
+.btn-ghost{border-color:rgba(247,241,227,.45);color:var(--cream)}
+.btn-ghost:hover{background:rgba(247,241,227,.12)}
+.btn-green{background:var(--green);color:var(--cream)}
+.btn-green:hover{background:var(--green3)}
+
+/* sample ribbon */
+.ribbon{background:#081f17;color:#d9c9a3;text-align:center;font-size:.78rem;font-weight:600;letter-spacing:.04em;padding:.55rem 1rem;position:relative;z-index:60}
+.ribbon b{color:var(--gold2)}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(251,247,236,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.brand{display:flex;align-items:center;gap:.8rem;min-width:0}
+.mark{width:44px;height:44px;flex:0 0 44px;border-radius:44px 44px 12px 12px;background:linear-gradient(160deg,var(--green3),var(--green));color:var(--gold2);display:grid;place-items:center;font-family:'Fraunces',serif;font-size:1.25rem;border:1px solid rgba(195,154,74,.5)}
+.brand strong{font-family:'Fraunces',serif;font-weight:600;font-size:1.02rem;color:var(--green);display:block;line-height:1.2}
+.brand span{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.links{display:flex;gap:1.9rem;font-size:.92rem;font-weight:600;color:var(--green2)}
+.links a{position:relative;padding:.3rem 0}
+.links a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--gold);transition:width .3s}
+.links a:hover::after{width:100%}
+.nav-cta{display:flex;align-items:center;gap:.9rem}
+.nav-phone{font-weight:800;color:var(--green);font-size:.92rem;white-space:nowrap}
+.nav .btn{padding:.62rem 1.25rem;font-size:.88rem}
+@media(max-width:900px){.links{display:none}}
+@media(max-width:560px){.nav-phone{display:none}.brand span{display:none}.brand strong{font-size:.92rem}}
+
+/* hero */
+.hero{background:radial-gradient(900px 520px at 88% -10%,rgba(195,154,74,.28),transparent 60%),radial-gradient(700px 500px at -10% 110%,rgba(26,82,64,.55),transparent 60%),linear-gradient(155deg,var(--green2),var(--green) 55%,#081f17);color:var(--cream);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -120px -260px auto;width:560px;height:560px;border:1px solid rgba(227,195,126,.22);border-radius:50%;box-shadow:0 0 0 70px rgba(227,195,126,.05),0 0 0 150px rgba(227,195,126,.04);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(2rem,5vw,4.5rem);align-items:center;padding:clamp(56px,8vw,96px) 0 clamp(64px,8vw,100px);position:relative;z-index:1}
+.hero .eyebrow{color:var(--gold2)}
+.hero h1{font-size:clamp(2.6rem,6vw,4.6rem);font-weight:400;margin:1.1rem 0 1.2rem}
+.hero h1 em{color:var(--gold2)}
+.hero p.lead{color:#d8e2d8;font-size:1.08rem;max-width:34rem}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:.9rem;margin:2rem 0 2.4rem}
+.hero-proof{display:flex;flex-wrap:wrap;gap:1.6rem 2.4rem;border-top:1px solid rgba(247,241,227,.18);padding-top:1.5rem}
+.proof b{font-family:'Fraunces',serif;font-size:1.55rem;font-weight:600;color:#fff;display:block;line-height:1.1}
+.proof span{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:#b9c9bb;font-weight:700}
+.stars{color:var(--gold2);letter-spacing:.18em;font-size:.85rem}
+.arch-wrap{position:relative;justify-self:center;width:min(430px,100%)}
+.arch{border-radius:999px 999px 26px 26px;overflow:hidden;border:1px solid rgba(227,195,126,.55);box-shadow:var(--shadow);aspect-ratio:4/5.1;background:linear-gradient(160deg,var(--green3),var(--green))}
+.arch img{width:100%;height:100%;object-fit:cover}
+.arch-ring{position:absolute;inset:-16px;border:1px solid rgba(227,195,126,.35);border-radius:999px 999px 34px 34px;pointer-events:none}
+.hero-card{position:absolute;left:-8%;bottom:34px;background:rgba(251,247,236,.97);color:var(--ink);border-radius:18px;padding:1rem 1.2rem;box-shadow:var(--shadow);max-width:250px}
+.hero-card b{font-family:'Fraunces',serif;color:var(--green);font-size:1.02rem;display:block;line-height:1.3}
+.hero-card span{font-size:.82rem;color:var(--muted)}
+.img-note{font-size:.7rem;color:rgba(247,241,227,.55);margin-top:.7rem;text-align:center;letter-spacing:.03em}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.arch-wrap{order:2;width:min(380px,88%)}.hero-card{left:0}}
+@media(max-width:420px){.hero-card{position:static;max-width:none;margin-top:1rem}}
+
+/* marquee */
+.strip{background:var(--cream2);border-block:1px solid var(--line);overflow:hidden;padding:.95rem 0}
+.strip-track{display:flex;gap:3rem;width:max-content;animation:scroll 30s linear infinite;font-family:'Fraunces',serif;font-size:1.05rem;color:var(--green2);white-space:nowrap}
+.strip-track span::after{content:"✦";color:var(--gold);margin-left:3rem;font-size:.8rem}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.about-imgs{position:relative}
+.about-main{border-radius:999px 999px 24px 24px;overflow:hidden;aspect-ratio:4/4.6;background:var(--cream2);box-shadow:var(--shadow)}
+.about-main img{width:100%;height:100%;object-fit:cover}
+.about-badge{position:absolute;right:-6px;bottom:28px;background:var(--green);color:var(--cream);border-radius:18px;padding:1.1rem 1.3rem;box-shadow:var(--shadow);max-width:230px}
+.about-badge b{font-family:'Fraunces',serif;font-size:1.5rem;color:var(--gold2);display:block;line-height:1.1}
+.about-badge span{font-size:.8rem;color:#cfe0d2}
+.about-copy h2{font-size:clamp(2rem,4.4vw,3.1rem);color:var(--green);margin:.7rem 0 1rem}
+.about-copy p{color:var(--muted);margin-bottom:1rem}
+.checks{list-style:none;margin:1.4rem 0 1.8rem;display:grid;gap:.75rem}
+.checks li{display:flex;gap:.75rem;align-items:flex-start;font-weight:600;color:var(--green2)}
+.checks li::before{content:"✓";flex:0 0 24px;width:24px;height:24px;border-radius:50%;background:rgba(195,154,74,.2);color:#8a6a24;display:grid;place-items:center;font-size:.78rem;font-weight:800;margin-top:.1rem}
+@media(max-width:900px){.about-grid{grid-template-columns:1fr}.about-imgs{width:min(420px,92%);margin:0 auto}}
+
+/* services */
+.services{background:linear-gradient(180deg,var(--cream),var(--paper))}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.9rem 1.7rem;transition:transform .3s,box-shadow .3s,border-color .3s;position:relative;overflow:hidden}
+.svc::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,var(--gold),transparent);opacity:0;transition:opacity .3s}
+.svc:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(195,154,74,.5)}
+.svc:hover::before{opacity:1}
+.svc .num{font-family:'Fraunces',serif;font-style:italic;color:var(--gold);font-size:1rem}
+.svc .icon{width:52px;height:52px;border-radius:52px 52px 14px 14px;background:linear-gradient(160deg,rgba(26,82,64,.14),rgba(195,154,74,.18));display:grid;place-items:center;font-size:1.35rem;margin:.9rem 0 1rem}
+.svc h3{font-size:1.32rem;color:var(--green);margin-bottom:.55rem}
+.svc p{color:var(--muted);font-size:.94rem}
+.svc.featured{background:linear-gradient(160deg,var(--green2),var(--green));color:var(--cream);border-color:transparent}
+.svc.featured h3{color:#fff}.svc.featured p{color:#cfe0d2}
+.svc.featured .icon{background:rgba(227,195,126,.18)}
+@media(max-width:960px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.svc-grid{grid-template-columns:1fr}}
+
+/* doctor */
+.doctor{background:radial-gradient(700px 420px at 100% 0,rgba(195,154,74,.22),transparent 60%),var(--green);color:var(--cream)}
+.doc-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.mono{width:min(360px,88%);margin:0 auto;aspect-ratio:4/5;border-radius:999px 999px 26px 26px;border:1px solid rgba(227,195,126,.55);background:radial-gradient(420px 320px at 50% 0,rgba(227,195,126,.28),transparent 65%),linear-gradient(170deg,var(--green3),#081f17);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.6rem;text-align:center;padding:2rem;position:relative}
+.mono::after{content:"";position:absolute;inset:14px;border:1px solid rgba(227,195,126,.3);border-radius:999px 999px 20px 20px;pointer-events:none}
+.mono .initials{font-family:'Fraunces',serif;font-size:4.6rem;color:var(--gold2);line-height:1}
+.mono b{font-family:'Fraunces',serif;font-size:1.25rem;font-weight:500}
+.mono span{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:#b9c9bb;font-weight:700}
+.doc-copy h2{font-size:clamp(2rem,4.4vw,3.1rem);margin:.7rem 0 1rem}
+.doc-copy h2 em{color:var(--gold2)}
+.doc-copy p{color:#d8e2d8;margin-bottom:1rem;max-width:36rem}
+.cred{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.5rem 0 2rem}
+.cred span{border:1px solid rgba(227,195,126,.45);color:var(--gold2);border-radius:999px;padding:.42rem 1rem;font-size:.83rem;font-weight:700}
+@media(max-width:900px){.doc-grid{grid-template-columns:1fr}}
+
+/* visit */
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.panel{border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.6rem,3.5vw,2.4rem);background:#fff}
+.panel.dark{background:linear-gradient(160deg,var(--green2),var(--green));color:var(--cream);border-color:transparent}
+.panel h3{font-size:1.55rem;color:var(--green);margin-bottom:1.1rem}
+.panel.dark h3{color:#fff}
+.hours{list-style:none}
+.hours li{display:flex;justify-content:space-between;gap:1rem;padding:.72rem 0;border-bottom:1px dashed var(--line);font-size:.96rem}
+.hours li:last-child{border-bottom:0}
+.hours b{color:var(--green)}
+.panel.dark .hours li{border-color:rgba(247,241,227,.2)}
+.panel.dark .hours b{color:var(--gold2)}
+.addr{color:var(--muted);margin-bottom:1.2rem}
+.addr b{color:var(--green)}
+.panel .btn{margin-top:.4rem}
+.note{font-size:.82rem;color:var(--muted);margin-top:1rem}
+.panel.dark .note{color:#b9c9bb}
+@media(max-width:820px){.visit-grid{grid-template-columns:1fr}}
+
+/* faq */
+.faq-list{max-width:820px}
+details{border-bottom:1px solid var(--line);padding:1.15rem .2rem}
+summary{cursor:pointer;font-family:'Fraunces',serif;font-size:1.18rem;color:var(--green);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:'Manrope',sans-serif;color:var(--gold);font-size:1.4rem;font-weight:400;flex:0 0 auto}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);padding:.7rem 2rem 0 0;font-size:.96rem}
+
+/* booking */
+.booking{background:linear-gradient(180deg,var(--cream),var(--cream2))}
+.book-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2rem,5vw,4rem);align-items:start}
+.book-copy h2{font-size:clamp(2rem,4.4vw,3.1rem);color:var(--green);margin:.7rem 0 1rem}
+.book-copy p{color:var(--muted);margin-bottom:1.2rem}
+form{background:#fff;border:1px solid var(--line);border-radius:26px;padding:clamp(1.6rem,3.5vw,2.4rem);box-shadow:var(--shadow)}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+label{display:block;font-size:.82rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--green2);margin-bottom:1rem}
+input,select,textarea{width:100%;margin-top:.45rem;padding:.85rem 1rem;border:1px solid var(--line);border-radius:14px;font:inherit;font-size:.97rem;background:var(--paper);color:var(--ink);text-transform:none;letter-spacing:0;font-weight:500}
+input:focus,select:focus,textarea:focus{outline:2px solid rgba(195,154,74,.55);border-color:var(--gold)}
+textarea{resize:vertical;min-height:92px}
+form .btn{width:100%;justify-content:center}
+.confirm{display:none;margin-top:1.1rem;background:rgba(26,82,64,.09);border:1px solid rgba(26,82,64,.3);color:var(--green2);border-radius:14px;padding:1rem 1.15rem;font-size:.93rem}
+.confirm.show{display:block}
+.form-note{font-size:.8rem;color:var(--muted);text-align:center;margin-top:.9rem}
+@media(max-width:900px){.book-grid{grid-template-columns:1fr}}
+@media(max-width:540px){.frow{grid-template-columns:1fr}}
+
+/* footer */
+footer{background:#081f17;color:#b9c9bb;padding:64px 0 110px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2.5rem;margin-bottom:2.6rem}
+footer h4{font-family:'Fraunces',serif;color:var(--cream);font-size:1.2rem;font-weight:500;margin-bottom:.9rem}
+footer p,footer li{font-size:.92rem}
+footer ul{list-style:none;display:grid;gap:.5rem}
+footer a:hover{color:var(--gold2)}
+.foot-brand{font-family:'Fraunces',serif;font-size:1.5rem;color:#fff;margin-bottom:.7rem}
+.foot-bottom{border-top:1px solid rgba(247,241,227,.14);padding-top:1.4rem;display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:space-between;font-size:.83rem}
+.foot-bottom b{color:var(--gold2)}
+@media(max-width:820px){.foot-grid{grid-template-columns:1fr}}
+
+/* floating actions */
+.floaters{position:fixed;right:16px;bottom:16px;z-index:70;display:flex;flex-direction:column;gap:10px}
+.floaters a{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;box-shadow:0 10px 26px rgba(8,31,23,.35);transition:transform .25s}
+.floaters a:hover{transform:translateY(-3px) scale(1.05)}
+.floaters svg{width:21px;height:21px;fill:#fff}
+.f-book{background:var(--gold)}.f-book svg{fill:#231a05}
+.f-wa{background:#25d366}
+.f-call{background:var(--green3)}
+
+/* reveal — content visible by default; JS adds .pre then .in */
+.reveal{transition:opacity .8s ease,transform .8s ease}
+.reveal.pre{opacity:0;transform:translateY(28px)}
+.reveal.pre.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal.pre{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<div class="ribbon">Sample website concept by <b>KILN. — Creative + Technology Studio</b>. Not the official website.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Maninagar Dental Hospital and Implant Center — home">
+      <span class="mark" aria-hidden="true">M</span>
+      <span><strong>Maninagar Dental Hospital</strong><span>&amp; Implant Center</span></span>
+    </a>
+    <nav class="links" aria-label="Primary">
+      <a href="#about">About</a><a href="#treatments">Treatments</a><a href="#doctor">Doctor</a><a href="#visit">Visit Us</a><a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="nav-phone" href="tel:+918530450250">+91 85304 50250</a>
+      <a class="btn btn-green" href="#book">Book a Visit</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div class="reveal">
+        <p class="eyebrow">Maninagar · Ahmedabad</p>
+        <h1>A calmer kind of <em>implant dentistry</em>, close to home.</h1>
+        <p class="lead">Maninagar Dental Hospital &amp; Implant Center is led by Dr. Nakul Ameta (Joshi), B.D.S, M.D.S. — Periodontist and Oral Implantologist — at Krishna Baug, opposite Vijay Sales.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-gold" href="#book">Request an Appointment</a>
+          <a class="btn btn-ghost" href="https://wa.me/918530450250" target="_blank" rel="noopener">WhatsApp the Clinic</a>
+        </div>
+        <div class="hero-proof">
+          <div class="proof"><span class="stars" aria-hidden="true">★★★★★</span><b>5.0</b><span>346 Google reviews*</span></div>
+          <div class="proof"><b>M.D.S.</b><span>Specialist-led care</span></div>
+          <div class="proof"><b>9 am – 9 pm</b><span>Open daily†</span></div>
+        </div>
+      </div>
+      <div class="arch-wrap reveal">
+        <div class="arch-ring" aria-hidden="true"></div>
+        <div class="arch">
+          <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=1000&q=80&auto=format&fit=crop" alt="Generic photograph of a modern dental treatment room (placeholder imagery, not this clinic)" loading="eager" onerror="this.style.display='none'">
+        </div>
+        <div class="hero-card">
+          <b>Implants · Crowns · Gum Care</b>
+          <span>Specialist treatment in the heart of Maninagar.</span>
+        </div>
+        <p class="img-note">Placeholder imagery — to be replaced with the clinic's own photographs.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="strip" aria-hidden="true">
+    <div class="strip-track" id="stripTrack">
+      <span>Dental Implants</span><span>Periodontics</span><span>Crowns &amp; Bridges</span><span>Root Canal Treatment</span><span>Laser Dentistry</span><span>Veneers</span><span>Dentures</span><span>Teeth Cleaning</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="about-imgs reveal">
+        <div class="about-main">
+          <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=1000&q=80&auto=format&fit=crop" alt="Generic photograph of dental treatment in progress (placeholder imagery, not this clinic)" loading="lazy" onerror="this.style.display='none'">
+        </div>
+        <div class="about-badge"><b>5.0 ★</b><span>from 346 Google reviews, as listed Oct 2026*</span></div>
+      </div>
+      <div class="about-copy reveal">
+        <p class="eyebrow">About the Center</p>
+        <h2>Specialist care, explained <em>step by step.</em></h2>
+        <p>Located on the first floor of Sidhpura Complex at Krishna Baug, Maninagar — opposite Vijay Sales — the center focuses on dental implants, gum (periodontal) care and restorative dentistry such as crowns, bridges and dentures.</p>
+        <p>Google reviewers consistently mention clear explanations before treatment, a hygienic and well-maintained clinic, and a supportive team through follow-up visits.</p>
+        <ul class="checks">
+          <li>Treatments led by an M.D.S. specialist in periodontics &amp; oral implantology</li>
+          <li>Digital X-ray, intraoral camera and rotary endomotor listed among clinic equipment</li>
+          <li>Implant-supported dentures and full-arch implant options</li>
+          <li>Easy to reach — Krishna Baug, opposite Vijay Sales, Maninagar</li>
+        </ul>
+        <a class="btn btn-green" href="#treatments">Explore Treatments</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TREATMENTS -->
+  <section class="services" id="treatments">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Treatments</p>
+        <h2>Care for the tooth, the gum <em>and the bone beneath.</em></h2>
+        <p>The treatments below are those listed for this clinic across its public profiles. Your dentist will confirm what suits your case after an examination and X-ray.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc featured reveal"><span class="num">No. 01</span><div class="icon" aria-hidden="true">⚓</div><h3>Dental Implants</h3><p>Fixed replacements for missing teeth — from a single implant to full-arch and implant-supported denture options, planned by an oral implantologist.</p></article>
+        <article class="svc reveal"><span class="num">No. 02</span><div class="icon" aria-hidden="true">🌿</div><h3>Periodontics &amp; Gum Care</h3><p>Diagnosis and treatment of gum disease by a specialist periodontist — the foundation that keeps natural teeth and implants healthy.</p></article>
+        <article class="svc reveal"><span class="num">No. 03</span><div class="icon" aria-hidden="true">👑</div><h3>Crowns &amp; Bridges</h3><p>Crown replacement and bridge work to restore strength, shape and bite to damaged or missing teeth.</p></article>
+        <article class="svc reveal"><span class="num">No. 04</span><div class="icon" aria-hidden="true">◎</div><h3>Root Canal Treatment</h3><p>RCT carried out with a rotary endomotor for efficient, precise cleaning and shaping of the root canal.</p></article>
+        <article class="svc reveal"><span class="num">No. 05</span><div class="icon" aria-hidden="true">✦</div><h3>Laser Dentistry &amp; Veneers</h3><p>Laser-assisted procedures and veneers listed among the clinic's services for gum and smile correction.</p></article>
+        <article class="svc reveal"><span class="num">No. 06</span><div class="icon" aria-hidden="true">☰</div><h3>Cleaning, Dentures &amp; Extractions</h3><p>Scaling and teeth cleaning, denture-making, wisdom-tooth removal and tooth extraction services.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOCTOR -->
+  <section class="doctor" id="doctor">
+    <div class="wrap doc-grid">
+      <div class="reveal">
+        <div class="mono" role="img" aria-label="Monogram placeholder for Dr. Nakul Ameta (Joshi) — photograph to be added">
+          <span class="initials">NA</span>
+          <b>Dr. Nakul Ameta (Joshi)</b>
+          <span>Photograph to be added</span>
+        </div>
+      </div>
+      <div class="doc-copy reveal">
+        <p class="eyebrow">Meet Your Doctor</p>
+        <h2>Dr. Nakul Ameta (Joshi), <em>B.D.S, M.D.S.</em></h2>
+        <p>Dr. Ameta is a Periodontist and Oral Implantologist — a specialist in the gums and supporting bone, and in replacing missing teeth with dental implants. That combination matters: implants last longest when the gum and bone around them are treated by someone who specialises in both.</p>
+        <p>Reviewers on Google repeatedly note that he explains each step of treatment clearly before beginning, and stays supportive through follow-up — including patients who travel to Ahmedabad for implant care.</p>
+        <div class="cred"><span>B.D.S</span><span>M.D.S.</span><span>Periodontist</span><span>Oral Implantologist</span></div>
+        <a class="btn btn-gold" href="#book">Book a Consultation</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section id="visit">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Visit Us</p>
+        <h2>Timings &amp; <em>location.</em></h2>
+      </div>
+      <div class="visit-grid">
+        <div class="panel dark reveal">
+          <h3>Clinic Hours</h3>
+          <ul class="hours">
+            <li><span>Monday – Saturday</span><b>9:00 am – 9:00 pm</b></li>
+            <li><span>Sunday</span><b>10:00 am – 1:00 pm</b></li>
+          </ul>
+          <p class="note">† Hours as listed on the clinic website. Listings vary slightly — please call <a href="tel:+918530450250" style="text-decoration:underline">+91 85304 50250</a> to confirm before visiting.</p>
+        </div>
+        <div class="panel reveal">
+          <h3>Find the Clinic</h3>
+          <p class="addr"><b>Maninagar Dental Hospital &amp; Implant Center</b><br>
+          205, First Floor, Siddhpura Complex,<br>
+          Opp. Vijay Sales, Krishnabaug,<br>
+          Maninagar, Ahmedabad – 380008</p>
+          <a class="btn btn-green" href="https://www.google.com/maps/search/?api=1&amp;query=Maninagar+Dental+Hospital+%26+Implant+Center+Sidhpura+Complex+Krishna+Baug+Maninagar+Ahmedabad+380008" target="_blank" rel="noopener">Get Directions</a>
+          <a class="btn" href="tel:+918530450250" style="border-color:var(--line);color:var(--green)">Call +91 85304 50250</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Questions</p>
+        <h2>Before you <em>visit.</em></h2>
+      </div>
+      <div class="faq-list reveal">
+        <details><summary>Where exactly is the clinic?</summary><p>On the first floor of Siddhpura Complex (205), opposite Vijay Sales at Krishnabaug, Maninagar, Ahmedabad – 380008.</p></details>
+        <details><summary>What are the clinic timings?</summary><p>The clinic website lists 9:00 am – 9:00 pm, with Sunday hours of 10:00 am – 1:00 pm. Some listings show slightly different hours, so a quick call to +91 85304 50250 before visiting is recommended.</p></details>
+        <details><summary>Who will treat me?</summary><p>The center is led by Dr. Nakul Ameta (Joshi), B.D.S, M.D.S., a Periodontist and Oral Implantologist.</p></details>
+        <details><summary>Which treatments are offered?</summary><p>Dental implants (including full-arch and implant-supported dentures), periodontal/gum care, crowns and bridges, root canal treatment, laser dentistry, veneers, teeth cleaning, dentures and extractions including wisdom-tooth removal.</p></details>
+        <details><summary>How do I book an appointment?</summary><p>Call or WhatsApp +91 85304 50250, or use the appointment request form below and the clinic can confirm your slot.</p></details>
+        <details><summary>What do patients say?</summary><p>The clinic holds a 5.0 rating from 346 Google reviews (as listed in October 2026). Reviewers mention clear explanations, gentle treatment and supportive follow-up.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOK -->
+  <section class="booking" id="book">
+    <div class="wrap book-grid">
+      <div class="book-copy reveal">
+        <p class="eyebrow">Appointments</p>
+        <h2>Request your <em>visit.</em></h2>
+        <p>Tell us what you need and a preferred time. For anything urgent, calling or WhatsApp is fastest.</p>
+        <p><a class="btn btn-green" href="https://wa.me/918530450250" target="_blank" rel="noopener">Chat on WhatsApp</a></p>
+        <p style="margin-top:1rem;font-size:.92rem">Prefer to talk? <a href="tel:+918530450250" style="font-weight:800;color:var(--green);text-decoration:underline">+91 85304 50250</a></p>
+      </div>
+      <form id="bookForm" class="reveal" novalidate>
+        <div class="frow">
+          <label>Your Name<input type="text" name="name" autocomplete="name" placeholder="Full name" required></label>
+          <label>Mobile Number<input type="tel" name="phone" autocomplete="tel" placeholder="+91 …" required></label>
+        </div>
+        <div class="frow">
+          <label>Treatment
+            <select name="treatment">
+              <option>Dental Implants</option><option>Gum / Periodontal Care</option><option>Crowns &amp; Bridges</option>
+              <option>Root Canal Treatment</option><option>Laser Dentistry</option><option>Veneers</option>
+              <option>Teeth Cleaning</option><option>Dentures</option><option>Tooth Pain / Extraction</option><option>General Consultation</option>
+            </select>
+          </label>
+          <label>Preferred Date<input type="date" name="date"></label>
+        </div>
+        <label>Anything we should know?<textarea name="message" placeholder="Briefly describe your concern…"></textarea></label>
+        <button class="btn btn-gold" type="submit">Send Appointment Request</button>
+        <div class="confirm" id="confirmBox" role="status" aria-live="polite"></div>
+        <p class="form-note">Demo form on this sample concept — it does not send data yet. Please call or WhatsApp to book.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <p class="foot-brand">Maninagar Dental Hospital<br>&amp; Implant Center</p>
+        <p>Specialist implant and periodontal care at Krishna Baug, Maninagar, Ahmedabad.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul><li><a href="#about">About</a></li><li><a href="#treatments">Treatments</a></li><li><a href="#doctor">Doctor</a></li><li><a href="#visit">Timings &amp; Location</a></li><li><a href="#book">Book a Visit</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>205, First Floor, Siddhpura Complex, Opp. Vijay Sales, Krishnabaug, Maninagar, Ahmedabad – 380008</li>
+          <li><a href="tel:+918530450250">+91 85304 50250</a></li>
+          <li><a href="https://wa.me/918530450250" target="_blank" rel="noopener">WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>* Rating: 5.0 from 346 Google reviews, via HealthFinder listing, Oct 2026. Placeholder imagery shown; clinic photographs to be added.</span>
+      <span>Sample website concept by <b>KILN. — Creative + Technology Studio</b>. Not the official website.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="floaters">
+  <a class="f-book" href="#book" aria-label="Book an appointment" title="Book">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 16H5V10h14v10zM5 8V6h14v2H5z"/></svg>
+  </a>
+  <a class="f-wa" href="https://wa.me/918530450250" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" title="WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.3A11.8 11.8 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41"/></svg>
+  </a>
+  <a class="f-call" href="tel:+918530450250" aria-label="Call the clinic" title="Call">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.4 21 3 13.6 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg>
+  </a>
+</div>
+
+<script>
+(function(){
+  // Duplicate marquee content for a seamless loop
+  var track=document.getElementById('stripTrack');
+  if(track){track.innerHTML+=track.innerHTML;}
+
+  // Reveal on scroll — content is visible by default; JS only adds the animation.
+  var els=document.querySelectorAll('.reveal');
+  var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduced && 'IntersectionObserver' in window){
+    els.forEach(function(el){el.classList.add('pre');});
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}
+      });
+    },{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(el){io.observe(el);});
+    // Safety: reveal everything after 2.5s regardless
+    setTimeout(function(){els.forEach(function(el){el.classList.add('in');});},2500);
+  }
+
+  // Front-end-only appointment form
+  var form=document.getElementById('bookForm');
+  var box=document.getElementById('confirmBox');
+  form.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var name=form.name.value.trim(), phone=form.phone.value.trim();
+    if(!name||!phone){
+      box.textContent='Please add your name and mobile number so the clinic can reach you.';
+      box.classList.add('show'); return;
+    }
+    var t=form.treatment.value;
+    var d=form.date.value?(' for '+form.date.value):'';
+    box.innerHTML='<strong>Thank you, '+name.replace(/[<>&]/g,'')+'.</strong> Your request for '+t+d+' is noted in this demo. To confirm your appointment now, please call or WhatsApp <a href="tel:+918530450250" style="font-weight:800;text-decoration:underline">+91 85304 50250</a>.';
+    box.classList.add('show');
+    form.reset();
+  });
+})();
+</script>
+</body>
+</html>
