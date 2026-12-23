@@ -4,7 +4,7 @@
 <meta name="description" content="Sample website concept for HCC Multispeciality Hospital & ICU, Shivranjani Cross Road, Satellite, Ahmedabad. Orthopaedics, ophthalmology, general surgery, ENT, physician and paediatrics.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<script>document.documentElement.classList.add('js')</script>
+<script>document.documentElement.classList.add('js');window.__rvFallback=setTimeout(function(){document.documentElement.classList.add('rv-fallback')},3000)</script>
 <style>
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:Inter,system-ui,sans-serif;color:#1F2937;background:#FFFFFF;line-height:1.6;overflow-x:hidden}
 :root{--red:#C8102E;--dark:#1F2937;--graph:#111827;--mut:#666a72;--line:#E5E7EB}
@@ -58,6 +58,90 @@ footer{background:#08090b;color:#aeb2bb;padding:3rem 0 7rem}footer b{color:#fff;
 @media(max-width:900px){nav.links{display:none}.hero-grid,.split,.book-grid{grid-template-columns:1fr}.hero-img img{height:360px}.stats .wrap{grid-template-columns:1fr 1fr}.row{grid-template-columns:56px 1fr}.row p{grid-column:2}.gallery{grid-template-columns:1fr}.docs{grid-template-columns:1fr 1fr}.visit{grid-template-columns:1fr}}
 @media(max-width:560px){.docs,form{grid-template-columns:1fr}.badge{left:.5rem}.stat{padding:1rem .6rem}section{padding:3.5rem 0}.hero-grid{padding-top:3rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}}
+
+/* ===== upgrade: motion, alignment, premium (palette unchanged) ===== */
+html{scroll-padding-top:92px}
+.wrap{width:min(1180px,calc(100% - 48px))}
+header{transition:box-shadow .35s ease,background .35s ease}
+header .nav{transition:padding .35s ease}
+header.scrolled{box-shadow:0 14px 34px rgba(17,24,39,.38)}
+header.scrolled .nav{padding:.5rem 0}
+header.scrolled .mark{font-size:1.15rem}
+.mark{transition:font-size .35s ease}
+nav.links a{position:relative;padding:.25rem 0}
+nav.links a:after{content:"";position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
+nav.links a:hover:after,nav.links a:focus-visible:after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;text-align:center;position:relative;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(200,16,46,.35)}
+.btn:after{content:"";position:absolute;top:0;bottom:0;width:45%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);transition:left .55s ease;pointer-events:none}
+.btn:hover:after{left:120%}
+.hero:before{transform:translateY(var(--py,0px))}
+.hero-img{transform:translateY(var(--py2,0px));will-change:transform}
+.eyebrow:before{transform:scaleX(0);transform-origin:left;transition:transform .8s cubic-bezier(.22,1,.36,1) .15s}
+.in .eyebrow:before,.hero .eyebrow:before{transform:scaleX(1)}
+.badge,.stat{font-variant-numeric:tabular-nums}
+.badge{animation:badgeFloat 5s ease-in-out infinite}
+@keyframes badgeFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.pulse path{filter:drop-shadow(0 0 6px rgba(200,16,46,.65))}
+.stats .wrap{align-items:stretch}
+.stat{display:flex;flex-direction:column;justify-content:center;text-align:center;height:100%}
+.stat:first-child{border-left:0}
+.gallery,.docs,.visit{align-items:stretch}
+.gallery figure{height:100%;display:flex;flex-direction:column}
+.gallery img{flex:1}
+.doc,.card{height:100%;display:flex;flex-direction:column}
+.doc small{margin-top:auto;padding-top:.6rem}
+.doc{position:relative;overflow:hidden}
+.doc:before{content:"";position:absolute;top:0;left:0;height:5px;width:100%;background:var(--dark);transform:scaleX(0);transform-origin:left;transition:transform .7s ease .2s}
+.doc.in:before{transform:scaleX(1)}
+.row{align-items:center}
+.row .num{transition:transform .3s ease}
+.row:hover .num{transform:translateX(4px) scale(1.08)}
+.gallery figcaption{transition:background .3s ease,letter-spacing .3s ease}
+.gallery figure:hover figcaption{background:var(--red);letter-spacing:.04em}
+details{transition:border-color .3s ease,box-shadow .3s ease}
+details:hover{border-color:var(--red)}
+details[open]{box-shadow:0 12px 28px rgba(17,24,39,.08);border-left:5px solid var(--red)}
+summary::marker{color:var(--red)}
+form{align-items:start}
+input,select,textarea{transition:border-color .25s ease,box-shadow .25s ease}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--red);box-shadow:0 0 0 3px rgba(200,16,46,.25)}
+footer{padding-bottom:215px}
+.floats a{transition:transform .25s ease,box-shadow .25s ease}
+.floats a:hover{transform:translateY(-3px) scale(1.06)}
+.js .reveal{opacity:0;transform:translateY(30px);transition:opacity .75s cubic-bezier(.22,1,.36,1),transform .75s cubic-bezier(.22,1,.36,1);will-change:opacity,transform}
+.js .reveal.rv-l{transform:translateX(-44px)}
+.js .reveal.rv-r{transform:translateX(44px)}
+.js .reveal.rv-z{transform:translateY(18px) scale(.96)}
+.js .reveal.in{opacity:1;transform:none}
+.js .row.reveal.in:hover{transform:translateX(6px)}
+.js img.img-in{transform:scale(1.07);transition:transform 1.1s cubic-bezier(.22,1,.36,1)}
+.js img.img-in.in{transform:scale(1)}
+.js .gallery figure:hover img.img-in.in{transform:scale(1.05)}
+.rv-fallback .reveal,.rv-fallback img.img-in{opacity:1!important;transform:none!important}
+@media(max-width:900px){.hero-img{transform:none}.stat:nth-child(3){border-left:0}.stat{border-top:1px solid rgba(255,255,255,.3)}.stat:nth-child(-n+2){border-top:0}}
+@media(max-width:560px){
+ .wrap{width:calc(100% - 32px)}
+ h1{font-size:2.8rem}
+ header .btn{min-height:44px;padding:.6rem .75rem;font-size:.82rem}
+ .logo small{display:none}.mark{font-size:1.1rem}
+ .row{grid-template-columns:48px 1fr;gap:1rem;padding:1.35rem .35rem}
+ .row h3{font-size:1.32rem;overflow-wrap:anywhere}
+ .num{font-size:1.7rem}
+ .cta .btn{flex:1 1 100%}
+ .badge{left:.5rem;right:.5rem;max-width:calc(100% - 1rem)}
+ .floats{right:12px;bottom:12px;gap:8px}
+ .floats a{width:50px;height:50px}
+ footer{padding-bottom:200px}
+ .js .reveal.rv-l{transform:translateX(-24px)}
+ .js .reveal.rv-r{transform:translateX(24px)}
+}
+@media(prefers-reduced-motion:reduce){
+ .badge{animation:none}
+ .js .reveal,.js img.img-in{opacity:1;transform:none}
+ .eyebrow:before{transform:scaleX(1)}
+ .hero-img,.hero:before{transform:none}
+}
 </style></head><body>
 <div class="top"><div class="wrap"><span>24×7 Emergency &amp; Trauma · ICU — Shivranjani Cross Road, Satellite</span><a href="tel:+919593404040">Call +91 95934 04040</a></div></div>
 <header><div class="wrap nav"><a class="logo" href="#top"><span class="mark">HCC</span><span><b>HCC Multispeciality</b><small>Hospital &amp; ICU · Satellite</small></span></a>
@@ -163,4 +247,90 @@ const text=`Hello HCC Multispeciality Hospital, I would like to book an appointm
 const c=document.getElementById('confirm');c.className='show';
 c.innerHTML=`<strong>Thank you, ${f.get('name')}.</strong><br>Your ${f.get('dept')} appointment request is ready. Opening WhatsApp to send it to HCC at +91 95934 04040 — please press send there to confirm. You can also call the hospital directly.`;
 setTimeout(()=>window.open('https://wa.me/919593404040?text='+text,'_blank'),700);});
-</script></body></html>
+</script>
+<script>
+(function(){
+"use strict";
+if(window.__rvFallback){clearTimeout(window.__rvFallback);}
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var header=document.querySelector('header');
+var hero=document.querySelector('.hero');
+var groups=['.hero-grid > div','.stats .stat','.dept .row','.gallery figure','.docs .doc','.visit .card','.svc-grid .svc','.doc-grid .doc','.visit-grid .visit-card','.hero-facts .chip','#faq details','.faq-form details'];
+var seen=[];
+groups.forEach(function(sel){
+  var els=Array.prototype.slice.call(document.querySelectorAll(sel));
+  els.forEach(function(el,i){
+    if(seen.indexOf(el)>-1)return;seen.push(el);
+    el.classList.add('reveal');
+    if(sel.indexOf('hero-grid')===0){el.classList.add(i===0?'rv-l':'rv-r');}
+    else if(el.matches('.row,.svc,.doc,.visit-card,.card')){el.classList.add(i%3===0?'rv-l':(i%3===2?'rv-r':'rv-z'));}
+    else if(el.matches('figure,.chip')){el.classList.add('rv-z');}
+    if(!reduce){el.style.transitionDelay=Math.min(i,7)*75+'ms';}
+  });
+});
+var imgs=Array.prototype.slice.call(document.querySelectorAll('.hero img,.split img,.gallery img,.book-grid img,.arch img,.about-img img'));
+imgs.forEach(function(img){img.classList.add('img-in');});
+function settle(el){
+  el.classList.add('in');
+  var d=parseFloat(el.style.transitionDelay)||0;
+  setTimeout(function(){el.style.transitionDelay='0ms';el.classList.remove('reveal','rv-l','rv-r','rv-z');},950+d);
+}
+if(reduce||!('IntersectionObserver' in window)){
+  document.querySelectorAll('.reveal,img.img-in').forEach(function(el){el.style.transitionDelay='0ms';el.classList.add('in');});
+}else{
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){if(en.isIntersecting){settle(en.target);io.unobserve(en.target);}});
+  },{threshold:.12,rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('.reveal,img.img-in').forEach(function(el){io.observe(el);});
+  setTimeout(function(){document.querySelectorAll('.reveal:not(.in)').forEach(function(el){
+    var r=el.getBoundingClientRect();if(r.top<window.innerHeight){settle(el);}
+  });},3500);
+}
+
+/* animated counters: only numerals already in the content (4.9 / 679 / 24 / 6), final text restored exactly */
+(function(){
+  var nums=Array.prototype.slice.call(document.querySelectorAll('.badge b,.badge span,.stat b'));
+  function animate(el){
+    var m=el.textContent.trim().match(/^(\d+(?:\.\d+)?)(.*)$/s);
+    if(!m||reduce)return;
+    var end=parseFloat(m[1]),suffix=m[2]||'',dec=(m[1].split('.')[1]||'').length,start=null,dur=1400;
+    function frame(t){
+      if(!start)start=t;
+      var p=Math.min((t-start)/dur,1),e=1-Math.pow(1-p,3);
+      el.textContent=(end*e).toFixed(dec)+suffix;
+      if(p<1)requestAnimationFrame(frame);else el.textContent=m[1]+suffix;
+    }
+    requestAnimationFrame(frame);
+  }
+  if('IntersectionObserver' in window&&!reduce){
+    var cio=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){animate(en.target);cio.unobserve(en.target);}});},{threshold:.4});
+    nums.forEach(function(el){cio.observe(el);});
+  }
+})();
+
+var ticking=false;
+function onScroll(){
+  var y=window.scrollY||0;
+  if(header){header.classList.toggle('scrolled',y>24);}
+  if(hero&&!reduce&&y<hero.offsetHeight+120){
+    hero.style.setProperty('--py',Math.round(y*.14)+'px');
+    hero.style.setProperty('--py2',Math.round(y*-.05)+'px');
+  }
+  ticking=false;
+}
+window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll);}},{passive:true});
+onScroll();
+document.querySelectorAll('a[href^="#"]').forEach(function(a){
+  a.addEventListener('click',function(ev){
+    var id=a.getAttribute('href');
+    if(id.length<2)return;
+    var target=document.querySelector(id);
+    if(!target)return;
+    ev.preventDefault();
+    target.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
+    if(history.pushState){history.pushState(null,'',id);}
+  });
+});
+})();
+</script>
+</body></html>

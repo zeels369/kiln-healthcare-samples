@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js');window.__kilnRvFailsafe=setTimeout(function(){document.documentElement.classList.add('rv-fallback');},3500);</script>
 <title>Ivories Dental Clinic &amp; Implant Center, Vastrapur — Sample Concept by KILN.</title>
 <meta name="description" content="Sample website concept by KILN. for Ivories Dental Clinic and Implant Center, Vastrapur, Ahmedabad. Not the official website.">
 <script>document.documentElement.classList.add('js');</script>
@@ -104,6 +105,80 @@ footer a{color:#e9dcc3}
 .js .reveal.in{opacity:1;transform:none}
 @media(max-width:860px){.nav nav{display:none}.hero-grid,.about-grid,.doc-grid,.visit-grid,.gallery,.foot-grid{grid-template-columns:1fr}.arch img{height:420px}.trow{grid-template-columns:44px 1fr}.trow p{grid-column:2}.facts{grid-template-columns:1fr}.fact+.fact{border-left:0;border-top:1px solid var(--line)}form{grid-template-columns:1fr}section{padding:64px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}.js .reveal{opacity:1;transform:none}}
+
+/* ===== KILN upgrade: scroll animation, symmetry, premium polish ===== */
+html{scroll-padding-top:98px}
+body{overflow-x:clip}
+:focus-visible{outline:2px solid #9a6b3f;outline-offset:3px}
+.kiln-progress{position:fixed;top:0;left:0;height:3px;width:100%;transform:scaleX(0);transform-origin:0 50%;background:linear-gradient(90deg,#9a6b3f,#c49a63);z-index:300;pointer-events:none}
+.js .reveal,.js .rv{transition:opacity .9s ease,transform .95s cubic-bezier(.22,1,.36,1)}
+.js [data-rv="up"]{transform:translateY(36px)}
+.js [data-rv="left"]{transform:translateX(-36px) translateY(10px)}
+.js [data-rv="right"]{transform:translateX(36px) translateY(10px)}
+.js [data-rv="zoom"]{transform:translateY(28px) scale(.965)}
+.js .reveal.in,.js .rv.in{opacity:1;transform:none}
+.rv-fallback .reveal,.rv-fallback .rv{opacity:1!important;transform:none!important}
+.js .reveal.in img,.js .rv.in img{animation:kilnImgIn 1.35s cubic-bezier(.22,1,.36,1) backwards}
+.js .hero .reveal.in img,.js .hero .rv.in img,.js .hero-photo.in img{animation:none}
+@keyframes kilnImgIn{from{transform:scale(1.07)}to{transform:scale(1)}}
+.btn{min-height:52px;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+.marquee:hover .marquee-track{animation-play-state:paused}
+footer{padding-bottom:calc(128px + env(safe-area-inset-bottom))}
+@media(max-width:640px){
+  html{scroll-padding-top:84px}
+  .js [data-rv="left"]{transform:translateX(-18px) translateY(16px)}
+  .js [data-rv="right"]{transform:translateX(18px) translateY(16px)}
+  .js [data-rv="zoom"]{transform:translateY(22px) scale(.975)}
+}
+@media(prefers-reduced-motion:reduce){
+  .js .reveal,.js .rv{opacity:1!important;transform:none!important}
+  .js .reveal.in img,.js .rv.in img{animation:none}
+  .kiln-progress{display:none}
+}
+
+header{transition:background .35s ease,box-shadow .35s ease}
+header.scrolled{background:rgba(250,246,236,.97);box-shadow:0 14px 34px rgba(43,33,24,.13)}
+.nav{transition:padding .35s ease}
+header.scrolled .nav{padding:10px 0}
+.nav nav a{position:relative;padding:4px 0}
+.nav nav a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:100%;background:linear-gradient(90deg,var(--bronze),var(--bronze2));transform:scaleX(0);transform-origin:0 50%;transition:transform .35s ease}
+.nav nav a:hover::after{transform:scaleX(1)}
+.hero{overflow:hidden}
+.arch{will-change:transform}
+.caption{position:relative;z-index:2;background:var(--paper)}
+.facts{align-items:stretch}
+.fact{display:flex;flex-direction:column;justify-content:center;gap:6px}
+.trow{align-items:center;min-height:104px}
+.trow:hover{background:linear-gradient(90deg,rgba(196,154,99,.12),transparent)}
+.doc-grid,.visit-grid{align-items:stretch;grid-auto-rows:1fr}
+.doc,.card{height:100%;display:flex;flex-direction:column;transition:transform .45s ease,box-shadow .45s ease,border-color .45s ease}
+.doc:hover,.card:hover{transform:translateY(-6px);box-shadow:0 24px 46px rgba(43,33,24,.18)}
+.card:hover{border-color:var(--bronze2)}
+.card p:last-child{margin-top:auto;padding-top:18px}
+.gallery{align-items:stretch;grid-auto-rows:1fr}
+.gallery figure{height:100%;min-height:340px}
+.gallery img{position:absolute;inset:0;height:100%;min-height:0}
+.gallery figcaption{z-index:2}
+.about .reveal:first-child{overflow:hidden;border-radius:18px}
+.about img{transition:transform .9s cubic-bezier(.22,1,.36,1)}
+.about .reveal:first-child:hover img{transform:scale(1.04)}
+.faq summary{transition:color .3s ease}
+.faq summary:hover{color:var(--bronze)}
+.faq summary:after{display:inline-block;transition:transform .3s ease}
+.faq details[open] summary:after{transform:rotate(45deg)}
+.btn.ghost:hover{background:var(--bronze);color:#fff}
+input,select,textarea{min-height:52px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--bronze2);outline-offset:1px;box-shadow:0 0 0 4px rgba(196,154,99,.18)}
+.floaters{right:max(16px,env(safe-area-inset-right));bottom:calc(16px + env(safe-area-inset-bottom))}
+@media(max-width:640px){
+  .wrap{padding:0 20px}
+  .logo{font-size:1.32rem;letter-spacing:.15em}
+  .nav .btn{padding:11px 17px;min-height:46px}
+  .hero-cta .btn{flex:1 1 150px}
+  .trow{min-height:0}
+  .gallery figure{min-height:300px}
+  .floaters a{width:44px;height:44px}
+}
 </style>
 </head>
 <body>
@@ -125,10 +200,10 @@ footer a{color:#e9dcc3}
 </div>
 <div class="reveal"><div class="arch"><img src="https://cdn.top-rated.online/places/ChIJryJH0cuEXjkRYwzJMMMyPLM/4a8e6207ad54509bd99f59eefe8b875ced284bb37697c5c283d2fde2c9a78a6c.webp" alt="Reception and waiting area at Ivories Dental Clinic, Vastrapur"><p class="caption">The Ivories reception, Vastrapur — actual clinic photograph</p></div></div>
 </div>
-<div class="facts reveal">
-<div class="fact"><b>5 / 5</b><span>Practo rating · 1,420 reviews</span></div>
-<div class="fact"><b>Since 2004</b><span>As stated by the clinic</span></div>
-<div class="fact"><b>Vastrapur</b><span>Opp. Mansi Tower, Judges Bungalow Rd</span></div>
+<div class="facts">
+<div class="fact reveal"><b>5 / 5</b><span>Practo rating · 1,420 reviews</span></div>
+<div class="fact reveal"><b>Since 2004</b><span>As stated by the clinic</span></div>
+<div class="fact reveal"><b>Vastrapur</b><span>Opp. Mansi Tower, Judges Bungalow Rd</span></div>
 </div>
 </div></div>
 
@@ -145,13 +220,13 @@ footer a{color:#e9dcc3}
 
 <section id="treatments"><div class="wrap">
 <div class="sec-head reveal"><p class="eyebrow">Treatments</p><h2>Considered, specialist-led care</h2><p>Core treatments listed for the clinic. Suitability and planning are decided after clinical examination — call the clinic to discuss your case.</p></div>
-<div class="treat reveal">
-<div class="trow"><span class="no">01</span><h3>Dental Implants</h3><p>The clinic's signature focus as an implant center, including for visiting NRI and international patients.</p></div>
-<div class="trow"><span class="no">02</span><h3>E-max Veneers &amp; Smile Makeover</h3><p>Cosmetic dentistry for patients seeking a confident, natural-looking smile.</p></div>
-<div class="trow"><span class="no">03</span><h3>Full Mouth Rehabilitation</h3><p>Comprehensive restoration planned by a prosthodontist — rebuilding chewing efficiency and appearance together.</p></div>
-<div class="trow"><span class="no">04</span><h3>Microscopic Root Canal Treatment</h3><p>Root canal treatment performed with microscopic precision.</p></div>
-<div class="trow"><span class="no">05</span><h3>Crown &amp; Bridge</h3><p>Fixed restorations to protect and replace damaged or missing teeth.</p></div>
-<div class="trow"><span class="no">06</span><h3>General &amp; Laser Dentistry</h3><p>Multi-speciality laser dental care, including cleaning, extractions and wisdom-tooth care as listed on clinic profiles.</p></div>
+<div class="treat">
+<div class="trow reveal"><span class="no">01</span><h3>Dental Implants</h3><p>The clinic's signature focus as an implant center, including for visiting NRI and international patients.</p></div>
+<div class="trow reveal"><span class="no">02</span><h3>E-max Veneers &amp; Smile Makeover</h3><p>Cosmetic dentistry for patients seeking a confident, natural-looking smile.</p></div>
+<div class="trow reveal"><span class="no">03</span><h3>Full Mouth Rehabilitation</h3><p>Comprehensive restoration planned by a prosthodontist — rebuilding chewing efficiency and appearance together.</p></div>
+<div class="trow reveal"><span class="no">04</span><h3>Microscopic Root Canal Treatment</h3><p>Root canal treatment performed with microscopic precision.</p></div>
+<div class="trow reveal"><span class="no">05</span><h3>Crown &amp; Bridge</h3><p>Fixed restorations to protect and replace damaged or missing teeth.</p></div>
+<div class="trow reveal"><span class="no">06</span><h3>General &amp; Laser Dentistry</h3><p>Multi-speciality laser dental care, including cleaning, extractions and wisdom-tooth care as listed on clinic profiles.</p></div>
 </div>
 </div></section>
 
@@ -165,9 +240,9 @@ footer a{color:#e9dcc3}
 
 <section><div class="wrap">
 <div class="sec-head reveal"><p class="eyebrow">Inside the Clinic</p><h2>Calm rooms, modern equipment</h2></div>
-<div class="gallery reveal">
-<figure><img src="https://image3.mouthshut.com/images/Restaurant/Photo/-67091_308953.jpg" alt="Treatment room at Ivories Dental Clinic"><figcaption>Treatment room — actual clinic photograph</figcaption></figure>
-<figure><img src="https://image3.mouthshut.com/images/Restaurant/Photo/-93738_308955.jpg" alt="Dental operatory at Ivories Dental Clinic"><figcaption>Dental operatory — actual clinic photograph</figcaption></figure>
+<div class="gallery">
+<figure class="reveal"><img src="https://image3.mouthshut.com/images/Restaurant/Photo/-67091_308953.jpg" alt="Treatment room at Ivories Dental Clinic"><figcaption>Treatment room — actual clinic photograph</figcaption></figure>
+<figure class="reveal"><img src="https://image3.mouthshut.com/images/Restaurant/Photo/-93738_308955.jpg" alt="Dental operatory at Ivories Dental Clinic"><figcaption>Dental operatory — actual clinic photograph</figcaption></figure>
 </div>
 </div></section>
 
@@ -191,10 +266,10 @@ footer a{color:#e9dcc3}
 <section class="faq" id="faq" style="padding-top:0"><div class="wrap">
 <div class="sec-head reveal"><p class="eyebrow">Questions</p><h2>Before you visit</h2></div>
 <div class="reveal">
-<details><summary>Do I need an appointment?</summary><p>Practo's clinic FAQ says an appointment is needed and walk-in patients may have to wait longer. Call or WhatsApp the clinic to book.</p></details>
-<details><summary>What does a consultation cost?</summary><p>Practo lists consultations starting at ₹300, with a ₹200 follow-up consultation fee. Fees may change — confirm with the clinic when booking.</p></details>
-<details><summary>I live outside India. Can I plan treatment at Ivories?</summary><p>The clinic describes a dental-tourism practice serving patients from the USA, Canada, UAE, UK and Australia, especially for implants and cosmetic dentistry. Email ivoriesdentalclinic@gmail.com with your dental concern and tentative travel dates.</p></details>
-<details><summary>Is the clinic wheelchair accessible?</summary><p>Yes — Practo lists the clinic as wheelchair accessible, with dental imaging available on site and card / Paytm payments accepted.</p></details>
+<details class="reveal"><summary>Do I need an appointment?</summary><p>Practo's clinic FAQ says an appointment is needed and walk-in patients may have to wait longer. Call or WhatsApp the clinic to book.</p></details>
+<details class="reveal"><summary>What does a consultation cost?</summary><p>Practo lists consultations starting at ₹300, with a ₹200 follow-up consultation fee. Fees may change — confirm with the clinic when booking.</p></details>
+<details class="reveal"><summary>I live outside India. Can I plan treatment at Ivories?</summary><p>The clinic describes a dental-tourism practice serving patients from the USA, Canada, UAE, UK and Australia, especially for implants and cosmetic dentistry. Email ivoriesdentalclinic@gmail.com with your dental concern and tentative travel dates.</p></details>
+<details class="reveal"><summary>Is the clinic wheelchair accessible?</summary><p>Yes — Practo lists the clinic as wheelchair accessible, with dental imaging available on site and card / Paytm payments accepted.</p></details>
 </div>
 </div></section>
 
@@ -234,6 +309,121 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isInter
 els.forEach(function(el){io.observe(el);});
 }else{els.forEach(function(el){el.classList.add('in');});}
 document.getElementById('appt').addEventListener('submit',function(ev){ev.preventDefault();var c=document.getElementById('confirm');c.classList.add('show');c.scrollIntoView({behavior:'smooth',block:'center'});});
+})();
+</script>
+
+<script>
+/* KILN upgrade engine: staggered directional reveals, counters, header state,
+   scroll progress, hero parallax, smooth anchors. Vanilla JS only. */
+(function(){
+  "use strict";
+  if(window.__kilnRvFailsafe){clearTimeout(window.__kilnRvFailsafe);}
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var RV = "reveal";
+  var els = Array.prototype.slice.call(document.querySelectorAll(".reveal,.rv"));
+  var extraSel = ".card li,.foot-grid > div";
+  if(extraSel){
+    document.querySelectorAll(extraSel).forEach(function(el){
+      if(!el.classList.contains("reveal") && !el.classList.contains("rv")){
+        el.classList.add(RV); els.push(el);
+      }
+    });
+  }
+  var sections = Array.prototype.slice.call(
+    document.querySelectorAll("section,header,.hero,footer"));
+  els.forEach(function(el){
+    var sec = el.closest ? el.closest("section,header,.hero,footer") : null;
+    var si = sec ? sections.indexOf(sec) : 0;
+    var dir = el.querySelector("img") ? "zoom"
+      : ["up","left","up","right"][((si % 4) + 4) % 4];
+    el.setAttribute("data-rv", dir);
+    if(!/\bd[123]\b/.test(el.className) && el.parentElement){
+      var sibs = Array.prototype.filter.call(el.parentElement.children, function(c){
+        return c.classList && (c.classList.contains("reveal") || c.classList.contains("rv"));
+      });
+      var idx = sibs.indexOf(el);
+      if(sibs.length > 1 && idx > 0){
+        el.style.transitionDelay = Math.min(idx * 85, 425) + "ms";
+      }
+    }
+  });
+  if(reduced || !("IntersectionObserver" in window)){
+    els.forEach(function(el){ el.classList.add("in"); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); }
+      });
+    }, {threshold:.12, rootMargin:"0px 0px -6% 0px"});
+    els.forEach(function(el){ io.observe(el); });
+  }
+  /* animated counters — final text restored exactly as authored */
+  function animateCount(el){
+    var orig = el.textContent.trim();
+    var m = orig.match(/^([^\d]*)([\d,]+(?:\.\d+)?)([\s\S]*)$/);
+    if(!m) return;
+    var target = parseFloat(m[2].replace(/,/g, ""));
+    if(!isFinite(target)) return;
+    if(target >= 1900 && target <= 2100 && m[2].indexOf(",") < 0 && m[2].indexOf(".") < 0) return;
+    if(reduced) return;
+    var dec = (m[2].split(".")[1] || "").length;
+    var comma = m[2].indexOf(",") > -1;
+    var start = null, dur = 1500;
+    function step(ts){
+      if(!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1);
+      var e = 1 - Math.pow(1 - p, 3);
+      var v = target * e;
+      var txt = dec ? v.toFixed(dec)
+        : (comma ? Math.round(v).toLocaleString("en-IN") : String(Math.round(v)));
+      el.textContent = m[1] + txt + m[3];
+      if(p < 1) requestAnimationFrame(step); else el.textContent = orig;
+    }
+    requestAnimationFrame(step);
+  }
+  var counterSel = ".fact b,.fact:first-child span";
+  if(counterSel && "IntersectionObserver" in window && !reduced){
+    var cio = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ animateCount(e.target); cio.unobserve(e.target); }
+      });
+    }, {threshold:.4});
+    document.querySelectorAll(counterSel).forEach(function(el){ cio.observe(el); });
+  }
+  /* header state + scroll progress + hero parallax, one rAF-throttled handler */
+  var header = document.querySelector("header");
+  var bar = document.createElement("div");
+  bar.className = "kiln-progress"; bar.setAttribute("aria-hidden", "true");
+  document.body.appendChild(bar);
+  var pxSel = ".arch";
+  var px = pxSel ? document.querySelector(pxSel) : null;
+  var ticking = false;
+  function onScroll(){
+    var y = window.scrollY || 0;
+    if(header) header.classList.toggle("scrolled", y > 24);
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.transform = "scaleX(" + (h > 0 ? Math.min(y / h, 1) : 0) + ")";
+    if(px && !reduced && y < window.innerHeight * 1.2){
+      px.style.transform = 'translateY(' + (y * -0.045) + 'px)';
+    }
+    ticking = false;
+  }
+  window.addEventListener("scroll", function(){
+    if(!ticking){ ticking = true; requestAnimationFrame(onScroll); }
+  }, {passive:true});
+  onScroll();
+  /* smooth in-page anchors (scroll-padding-top keeps targets clear of header) */
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener("click", function(ev){
+      var id = a.getAttribute("href");
+      if(id.length < 2) return;
+      var target = document.querySelector(id);
+      if(!target) return;
+      ev.preventDefault();
+      target.scrollIntoView({behavior: reduced ? "auto" : "smooth", block:"start"});
+      if(window.history && history.replaceState) history.replaceState(null, "", id);
+    });
+  });
 })();
 </script>
 </body>

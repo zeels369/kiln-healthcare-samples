@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js');window.__kilnRvFailsafe=setTimeout(function(){document.documentElement.classList.add('rv-fallback');},3500);</script>
 <title>AB Aesthetic &amp; Dental Clinic — Paldi, Ahmedabad | Face · Hair · Implant</title>
 <meta name="description" content="AB Aesthetic & Dental Clinic, Ellisbridge, Ahmedabad. Face, Hair & Implant multispeciality centre and Invisalign provider. Care Beyond Teeth.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -215,6 +216,69 @@ footer{background:var(--black);color:#cbb8b1;border-top:1px solid rgba(243,217,2
   .js .rv{opacity:1;transform:none}
   .marquee-track{animation:none;flex-wrap:wrap;width:auto}
 }
+
+/* ===== KILN upgrade: scroll animation, symmetry, premium polish ===== */
+html{scroll-padding-top:98px}
+body{overflow-x:clip}
+:focus-visible{outline:2px solid #b76e5d;outline-offset:3px}
+.kiln-progress{position:fixed;top:0;left:0;height:3px;width:100%;transform:scaleX(0);transform-origin:0 50%;background:linear-gradient(90deg,#b76e5d,#e9beb2);z-index:300;pointer-events:none}
+.js .reveal,.js .rv{transition:opacity .9s ease,transform .95s cubic-bezier(.22,1,.36,1)}
+.js [data-rv="up"]{transform:translateY(36px)}
+.js [data-rv="left"]{transform:translateX(-36px) translateY(10px)}
+.js [data-rv="right"]{transform:translateX(36px) translateY(10px)}
+.js [data-rv="zoom"]{transform:translateY(28px) scale(.965)}
+.js .reveal.in,.js .rv.in{opacity:1;transform:none}
+.rv-fallback .reveal,.rv-fallback .rv{opacity:1!important;transform:none!important}
+.js .reveal.in img,.js .rv.in img{animation:kilnImgIn 1.35s cubic-bezier(.22,1,.36,1) backwards}
+.js .hero .reveal.in img,.js .hero .rv.in img,.js .hero-photo.in img{animation:none}
+@keyframes kilnImgIn{from{transform:scale(1.07)}to{transform:scale(1)}}
+.btn{min-height:52px;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+.marquee:hover .marquee-track{animation-play-state:paused}
+footer{padding-bottom:calc(128px + env(safe-area-inset-bottom))}
+@media(max-width:640px){
+  html{scroll-padding-top:84px}
+  .js [data-rv="left"]{transform:translateX(-18px) translateY(16px)}
+  .js [data-rv="right"]{transform:translateX(18px) translateY(16px)}
+  .js [data-rv="zoom"]{transform:translateY(22px) scale(.975)}
+}
+@media(prefers-reduced-motion:reduce){
+  .js .reveal,.js .rv{opacity:1!important;transform:none!important}
+  .js .reveal.in img,.js .rv.in img{animation:none}
+  .kiln-progress{display:none}
+}
+
+header{transition:background .35s ease,box-shadow .35s ease}
+header.scrolled{background:rgba(250,243,239,.97);box-shadow:0 14px 36px rgba(20,16,15,.13)}
+header .wrap{transition:padding .35s ease}
+header.scrolled .wrap{padding-top:10px;padding-bottom:10px}
+.tri-grid,.doc-grid{align-items:stretch;grid-auto-rows:1fr}
+.card,.doc{height:100%;display:flex;flex-direction:column}
+.card{transition:transform .45s ease,box-shadow .45s ease}
+.card:hover{transform:translateY(-6px);box-shadow:0 26px 48px rgba(13,11,11,.35)}
+.card .body{flex:1;display:flex;flex-direction:column}
+.card ul{margin-top:auto;padding-top:16px}
+.doc>p:not(.role){margin-bottom:24px}
+.doc blockquote{margin-top:auto}
+.coverlines{align-items:stretch}
+.coverlines div{height:100%}
+.svc{min-height:104px}
+.badges span{transition:transform .3s ease,background .3s ease}
+.badges span:hover{transform:translateY(-3px);background:var(--blush)}
+.hours div{align-items:baseline}
+summary{transition:color .3s ease}
+summary:hover{color:var(--rose)}
+input,select,textarea{min-height:52px}
+input:focus,select:focus,textarea:focus{box-shadow:0 0 0 3px rgba(183,110,93,.2)}
+.visit-grid{align-items:stretch}
+.floats{right:max(16px,env(safe-area-inset-right));bottom:calc(16px + env(safe-area-inset-bottom))}
+@media(max-width:640px){
+  .logo{font-size:1.28rem}
+  header .btn{padding:11px 16px;letter-spacing:.16em;font-size:.7rem;min-height:46px}
+  .topbar{font-size:.64rem;letter-spacing:.18em}
+  .hero-cta .btn{flex:1 1 150px}
+  .svc{min-height:0}
+  .floats a{width:44px;height:44px}
+}
 </style>
 </head>
 <body>
@@ -403,11 +467,11 @@ footer{background:var(--black);color:#cbb8b1;border-top:1px solid rgba(243,217,2
       <p style="margin-top:26px"><a class="btn ghost" href="https://wa.me/918128802509">Chat on WhatsApp</a></p>
     </div>
     <div class="rv d1">
-      <details><summary>Where exactly is the clinic?</summary><p>Shop No. 204, Mehta-531, on Paldi Road in Ellisbridge, near V.S. Hospital and opposite Mehta Restaurant, Ahmedabad 380006.</p></details>
-      <details><summary>What are the clinic hours?</summary><p>Monday to Saturday, 10:00 AM to 8:30 PM, and Sunday 10:00 AM to 1:00 PM as listed. For a dental emergency, call +91 81288 02509 and the clinic will advise you.</p></details>
-      <details><summary>Do you offer Invisalign?</summary><p>Yes — the clinic lists itself as an Invisalign provider, and also offers traditional braces. Suitability is assessed after an examination of your teeth and bite.</p></details>
-      <details><summary>Can I get aesthetic and dental treatment together?</summary><p>Yes. AB is a face, hair and implant multispeciality centre, so treatments such as Botox, dermal fillers, laser hair removal and hair transplant are offered alongside dental care in the same clinic.</p></details>
-      <details><summary>How do I book, and what will it cost?</summary><p>Call or WhatsApp +91 81288 02509, or send the appointment request below. Costs depend on your case and are confirmed after examination — ask the clinic for an estimate before treatment begins.</p></details>
+      <details class="rv"><summary>Where exactly is the clinic?</summary><p>Shop No. 204, Mehta-531, on Paldi Road in Ellisbridge, near V.S. Hospital and opposite Mehta Restaurant, Ahmedabad 380006.</p></details>
+      <details class="rv"><summary>What are the clinic hours?</summary><p>Monday to Saturday, 10:00 AM to 8:30 PM, and Sunday 10:00 AM to 1:00 PM as listed. For a dental emergency, call +91 81288 02509 and the clinic will advise you.</p></details>
+      <details class="rv"><summary>Do you offer Invisalign?</summary><p>Yes — the clinic lists itself as an Invisalign provider, and also offers traditional braces. Suitability is assessed after an examination of your teeth and bite.</p></details>
+      <details class="rv"><summary>Can I get aesthetic and dental treatment together?</summary><p>Yes. AB is a face, hair and implant multispeciality centre, so treatments such as Botox, dermal fillers, laser hair removal and hair transplant are offered alongside dental care in the same clinic.</p></details>
+      <details class="rv"><summary>How do I book, and what will it cost?</summary><p>Call or WhatsApp +91 81288 02509, or send the appointment request below. Costs depend on your case and are confirmed after examination — ask the clinic for an estimate before treatment begins.</p></details>
     </div>
   </div>
 </div></section>
@@ -524,6 +588,121 @@ document.documentElement.classList.add('js');
     document.getElementById('confirm').classList.remove('show');
     form.reset(); form.style.display='grid';
     document.getElementById('name').focus();
+  });
+})();
+</script>
+
+<script>
+/* KILN upgrade engine: staggered directional reveals, counters, header state,
+   scroll progress, hero parallax, smooth anchors. Vanilla JS only. */
+(function(){
+  "use strict";
+  if(window.__kilnRvFailsafe){clearTimeout(window.__kilnRvFailsafe);}
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var RV = "rv";
+  var els = Array.prototype.slice.call(document.querySelectorAll(".reveal,.rv"));
+  var extraSel = ".badges span,.hours > div";
+  if(extraSel){
+    document.querySelectorAll(extraSel).forEach(function(el){
+      if(!el.classList.contains("reveal") && !el.classList.contains("rv")){
+        el.classList.add(RV); els.push(el);
+      }
+    });
+  }
+  var sections = Array.prototype.slice.call(
+    document.querySelectorAll("section,header,.hero,footer"));
+  els.forEach(function(el){
+    var sec = el.closest ? el.closest("section,header,.hero,footer") : null;
+    var si = sec ? sections.indexOf(sec) : 0;
+    var dir = el.querySelector("img") ? "zoom"
+      : ["up","left","up","right"][((si % 4) + 4) % 4];
+    el.setAttribute("data-rv", dir);
+    if(!/\bd[123]\b/.test(el.className) && el.parentElement){
+      var sibs = Array.prototype.filter.call(el.parentElement.children, function(c){
+        return c.classList && (c.classList.contains("reveal") || c.classList.contains("rv"));
+      });
+      var idx = sibs.indexOf(el);
+      if(sibs.length > 1 && idx > 0){
+        el.style.transitionDelay = Math.min(idx * 85, 425) + "ms";
+      }
+    }
+  });
+  if(reduced || !("IntersectionObserver" in window)){
+    els.forEach(function(el){ el.classList.add("in"); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); }
+      });
+    }, {threshold:.12, rootMargin:"0px 0px -6% 0px"});
+    els.forEach(function(el){ io.observe(el); });
+  }
+  /* animated counters — final text restored exactly as authored */
+  function animateCount(el){
+    var orig = el.textContent.trim();
+    var m = orig.match(/^([^\d]*)([\d,]+(?:\.\d+)?)([\s\S]*)$/);
+    if(!m) return;
+    var target = parseFloat(m[2].replace(/,/g, ""));
+    if(!isFinite(target)) return;
+    if(target >= 1900 && target <= 2100 && m[2].indexOf(",") < 0 && m[2].indexOf(".") < 0) return;
+    if(reduced) return;
+    var dec = (m[2].split(".")[1] || "").length;
+    var comma = m[2].indexOf(",") > -1;
+    var start = null, dur = 1500;
+    function step(ts){
+      if(!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1);
+      var e = 1 - Math.pow(1 - p, 3);
+      var v = target * e;
+      var txt = dec ? v.toFixed(dec)
+        : (comma ? Math.round(v).toLocaleString("en-IN") : String(Math.round(v)));
+      el.textContent = m[1] + txt + m[3];
+      if(p < 1) requestAnimationFrame(step); else el.textContent = orig;
+    }
+    requestAnimationFrame(step);
+  }
+  var counterSel = ".rating .big,.rating small";
+  if(counterSel && "IntersectionObserver" in window && !reduced){
+    var cio = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ animateCount(e.target); cio.unobserve(e.target); }
+      });
+    }, {threshold:.4});
+    document.querySelectorAll(counterSel).forEach(function(el){ cio.observe(el); });
+  }
+  /* header state + scroll progress + hero parallax, one rAF-throttled handler */
+  var header = document.querySelector("header");
+  var bar = document.createElement("div");
+  bar.className = "kiln-progress"; bar.setAttribute("aria-hidden", "true");
+  document.body.appendChild(bar);
+  var pxSel = "";
+  var px = pxSel ? document.querySelector(pxSel) : null;
+  var ticking = false;
+  function onScroll(){
+    var y = window.scrollY || 0;
+    if(header) header.classList.toggle("scrolled", y > 24);
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.transform = "scaleX(" + (h > 0 ? Math.min(y / h, 1) : 0) + ")";
+    if(px && !reduced && y < window.innerHeight * 1.2){
+      px.style.transform = '';
+    }
+    ticking = false;
+  }
+  window.addEventListener("scroll", function(){
+    if(!ticking){ ticking = true; requestAnimationFrame(onScroll); }
+  }, {passive:true});
+  onScroll();
+  /* smooth in-page anchors (scroll-padding-top keeps targets clear of header) */
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener("click", function(ev){
+      var id = a.getAttribute("href");
+      if(id.length < 2) return;
+      var target = document.querySelector(id);
+      if(!target) return;
+      ev.preventDefault();
+      target.scrollIntoView({behavior: reduced ? "auto" : "smooth", block:"start"});
+      if(window.history && history.replaceState) history.replaceState(null, "", id);
+    });
   });
 })();
 </script>

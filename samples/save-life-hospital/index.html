@@ -118,6 +118,104 @@ footer a{color:#fff}
 @media(max-width:820px){.nav nav{display:none}.hero-grid,.about-grid,.visit-grid,.foot-grid{grid-template-columns:1fr}.hero-copy{padding:56px 22px}.hero-photo{clip-path:none}.hero-photo figcaption{left:18px}form{grid-template-columns:1fr}section{padding:62px 0}}
 @media(max-width:520px){.grid,.doc-grid,.spec-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}.pulse path{stroke-dashoffset:0}.js .reveal{opacity:1;transform:none}}
+
+/* ===== KILN upgrade: crisp urgent motion, symmetry, premium detail =====
+   Hidden states are gated on html.anim (added by the enhancement script
+   itself), so all content stays visible if JS is off or fails. */
+html{scroll-padding-top:92px}
+section[id],main[id]{scroll-margin-top:80px}
+header{transition:box-shadow .3s ease}
+.nav{transition:padding .3s ease}
+header.scrolled{box-shadow:0 12px 32px rgba(11,31,58,.18)}
+header.scrolled .nav{padding-top:8px;padding-bottom:8px}
+header.scrolled .cross{width:36px;height:36px;font-size:1.4rem}
+.cross{transition:width .3s ease,height .3s ease,font-size .3s ease}
+.scroll-progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--red);z-index:120;pointer-events:none}
+/* crisp, varied reveals — faster than a classic editorial site */
+.js .reveal{transition:opacity .55s ease,transform .55s cubic-bezier(.22,1,.36,1)}
+.js .reveal[data-dir="left"]{transform:translateX(-34px)}
+.js .reveal[data-dir="right"]{transform:translateX(34px)}
+.js .reveal[data-dir="scale"]{transform:translateY(12px) scale(.97)}
+.js .reveal.in{transform:none}
+html.anim .stagger-item{opacity:0;transform:translateY(18px);transition:opacity .5s ease,transform .5s cubic-bezier(.22,1,.36,1);transition-delay:var(--d,0ms)}
+html.anim .stagger-item.in{opacity:1;transform:none}
+html.anim img.img-scale{transform:scale(1.06);opacity:.9;transition:transform .9s cubic-bezier(.22,1,.36,1),opacity .6s ease}
+html.anim img.img-scale.in{transform:scale(1);opacity:1}
+/* eyebrow rule grows in */
+.sec-head .eyebrow{display:flex;align-items:center;gap:12px}
+.sec-head .eyebrow::after{content:"";height:2px;background:var(--red);flex:0 0 44px;transform-origin:left}
+html.anim .sec-head .eyebrow::after{transform:scaleX(0);transition:transform .6s cubic-bezier(.22,1,.36,1) .15s}
+html.anim .sec-head.in .eyebrow::after{transform:scaleX(1)}
+/* red pulse — emergency elements only */
+@keyframes emergencyPulse{0%{box-shadow:0 0 0 0 rgba(217,4,41,.45)}70%{box-shadow:0 0 0 14px rgba(217,4,41,0)}100%{box-shadow:0 0 0 0 rgba(217,4,41,0)}}
+.emergency a{animation:emergencyPulse 2.2s ease-out infinite}
+.f-call{animation:emergencyPulse 2.2s ease-out infinite}
+.visit-card.red .btn{animation:emergencyPulse 2.2s ease-out infinite}
+/* premium micro-detail, existing palette only */
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:52px}
+.btn::after{content:"";position:absolute;top:0;bottom:0;left:-70%;width:42%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-18deg);transition:left .5s ease;pointer-events:none}
+.btn:hover::after{left:125%}
+.card{position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;top:0;left:0;height:3px;width:0;background:var(--red);transition:width .45s cubic-bezier(.22,1,.36,1)}
+.card:hover::before{width:100%}
+.doc{transition:transform .3s ease,box-shadow .3s ease}
+.doc:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(11,31,58,.14)}
+.chips span{transition:border-color .25s ease,color .25s ease,transform .25s ease}
+.chips span:hover{border-color:var(--red);color:var(--red2);transform:translateY(-2px)}
+.faq details{transition:border-color .25s ease}
+.faq details:hover{border-color:var(--red)}
+.hero-photo img{will-change:transform}
+/* ---- alignment & symmetry ---- */
+.wrap{width:100%}
+.grid,.spec-grid,.doc-grid,.visit-grid,.about-grid{align-items:stretch}
+.card,.spec,.doc,.visit-card{height:100%}
+.spec{display:flex;align-items:center;min-height:64px}
+.doc{display:flex;flex-direction:column}
+.doc p:last-child{margin-top:auto;padding-top:8px}
+.visit-card{display:flex;flex-direction:column}
+.visit-card li{align-items:center;min-height:48px}
+.strip div{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:104px}
+form>div{display:flex;flex-direction:column}
+form label{margin-bottom:7px}
+form input,form select{margin-top:auto}
+.hero-cta .btn{min-height:54px}
+.book{padding-bottom:104px}
+footer{padding-bottom:132px}
+@media(max-width:960px){
+  .strip div:nth-child(odd){border-left:0}
+  .strip div:nth-child(even){border-left:1px solid var(--line)}
+  .strip div:nth-child(n+3){border-top:1px solid var(--line)}
+}
+@media(max-width:820px){
+  .hero-photo img{min-height:340px;height:340px}
+  .about-grid img{height:340px}
+}
+@media(max-width:640px){
+  .wrap{padding:0 18px}
+  section{padding:56px 0}
+  .emergency .wrap{justify-content:center;text-align:center}
+  .nav{gap:10px;padding:10px 0}
+  .cross{width:38px;height:38px;font-size:1.45rem;flex:0 0 auto}
+  .logo{gap:9px;min-width:0}
+  .logo b{font-size:1.3rem}
+  .logo small{font-size:.52rem;letter-spacing:.13em}
+  header .btn{padding:10px 14px;font-size:.82rem;white-space:nowrap;flex:0 0 auto;min-height:44px}
+  .hero-copy{padding:48px 18px 52px}
+  .hero-cta .btn{flex:1 1 100%}
+  .visit-card{padding:28px 22px}
+  .visit-card li{flex-direction:column;align-items:flex-start;gap:2px}
+  .visit-card li b{text-align:left}
+  .floaters{right:12px;bottom:12px;gap:8px}
+  .floaters a{width:44px;height:44px}
+  footer{padding-bottom:150px}
+}
+@media(prefers-reduced-motion:reduce){
+  html.anim .stagger-item,html.anim img.img-scale{opacity:1;transform:none;transition:none}
+  html.anim .sec-head .eyebrow::after{transform:none;transition:none}
+  .emergency a,.f-call,.visit-card.red .btn{animation:none!important}
+  .scroll-progress{display:none}
+  .btn::after{display:none}
+}
 </style>
 </head>
 <body>
@@ -258,6 +356,99 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isInter
 els.forEach(function(el){io.observe(el);});
 }else{els.forEach(function(el){el.classList.add('in');});}
 document.getElementById('appt').addEventListener('submit',function(ev){ev.preventDefault();var c=document.getElementById('confirm');c.classList.add('show');c.scrollIntoView({behavior:'smooth',block:'center'});});
+})();
+</script>
+
+<script>
+/* KILN enhancement: staggered reveals, parallax, counters, header state.
+   Adds html.anim itself before hiding anything; if this script fails,
+   content remains fully visible. */
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.documentElement.classList.add('anim');
+  var dirs = ['up','left','right','scale'];
+  document.querySelectorAll('.reveal').forEach(function(el,i){
+    el.setAttribute('data-dir', dirs[i % dirs.length]);
+  });
+  /* staggered children */
+  var staggerEls = [];
+  ['.grid','.spec-grid','.doc-grid','.strip .wrap','.chips'].forEach(function(sel){
+    document.querySelectorAll(sel).forEach(function(parent){
+      Array.prototype.forEach.call(parent.children, function(child, i){
+        child.classList.add('stagger-item');
+        child.style.setProperty('--d', ((i % 6) * 55) + 'ms');
+        staggerEls.push(child);
+      });
+    });
+  });
+  /* gentle image scale-in (hero handled by parallax) */
+  var imgs = [];
+  document.querySelectorAll('main img').forEach(function(img){
+    if (img.classList.contains('stagger-item') || img.matches('.hero-photo img')) return;
+    img.classList.add('img-scale'); imgs.push(img);
+  });
+  var extras = Array.prototype.slice.call(document.querySelectorAll('.sec-head'));
+  function showAll(){
+    staggerEls.concat(imgs, extras).forEach(function(el){ el.classList.add('in'); });
+  }
+  if (reduce || !('IntersectionObserver' in window)) { showAll(); }
+  else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting){ var t=en.target; t.classList.add('in'); io.unobserve(t); setTimeout(function(){ t.classList.remove('stagger-item'); t.style.removeProperty('--d'); }, 1500); }
+      });
+    }, {threshold:.1, rootMargin:'0px 0px -6% 0px'});
+    staggerEls.concat(imgs, extras).forEach(function(el){ io.observe(el); });
+  }
+  /* animated counters — final text restored exactly as written */
+  function animateCounter(el){
+    var original = el.textContent.trim();
+    var m = original.match(/^(\d+(?:\.\d+)?)(.*)$/);
+    if (!m) return;
+    var target = parseFloat(m[1]), suffix = m[2] || '';
+    var decimals = (m[1].split('.')[1] || '').length;
+    var start = target > 1000 ? target - 100 : 0;
+    if (reduce) return;
+    var t0 = null, dur = 1100;
+    function step(ts){
+      if (!t0) t0 = ts;
+      var p = Math.min((ts - t0) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = (start + (target - start) * eased).toFixed(decimals) + suffix;
+      if (p < 1) requestAnimationFrame(step); else el.textContent = original;
+    }
+    requestAnimationFrame(step);
+  }
+  var counters = document.querySelectorAll('.strip b');
+  if (!reduce && 'IntersectionObserver' in window){
+    var cio = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting){ animateCounter(en.target); cio.unobserve(en.target); }
+      });
+    }, {threshold:.4});
+    counters.forEach(function(el){ cio.observe(el); });
+  }
+  /* header state, scroll progress, subtle hero parallax (single rAF loop) */
+  var header = document.querySelector('header');
+  var bar = document.createElement('div');
+  bar.className = 'scroll-progress'; bar.setAttribute('aria-hidden','true');
+  document.body.appendChild(bar);
+  var heroImg = document.querySelector('.hero-photo img');
+  var ticking = false;
+  function onScroll(){
+    var y = window.scrollY || 0;
+    if (header) header.classList.toggle('scrolled', y > 24);
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.width = (max > 0 ? (y / max) * 100 : 0) + '%';
+    if (heroImg && !reduce && y < window.innerHeight){
+      heroImg.style.transform = 'scale(1.07) translateY(' + (y * 0.06) + 'px)';
+    }
+    ticking = false;
+  }
+  window.addEventListener('scroll', function(){
+    if (!ticking){ ticking = true; requestAnimationFrame(onScroll); }
+  }, {passive:true});
+  onScroll();
 })();
 </script>
 </body>

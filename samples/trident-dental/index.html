@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>document.documentElement.classList.add('js');window.__kilnRvFailsafe=setTimeout(function(){document.documentElement.classList.add('rv-fallback');},3500);</script>
 <title>Trident Dental &amp; Maxillofacial Center — Bodakdev, Ahmedabad | Dr. Sachin Modi</title>
 <meta name="description" content="Trident Dental and Maxillofacial Center, Bodakdev, Ahmedabad. Dental implants, clear aligners, root canal, smile design and oral surgery by Dr. Sachin Modi, MDS Oral & Maxillofacial Surgery. Call +91 90331 06896.">
 <script>document.documentElement.classList.add('js');</script>
@@ -206,6 +207,77 @@ footer{border-top:1px solid var(--line);padding:64px 0 110px;background:#070605}
   .js .reveal{opacity:1;transform:none}
   .marquee-track{animation:none;flex-wrap:wrap;width:auto}
 }
+
+/* ===== KILN upgrade: scroll animation, symmetry, premium polish ===== */
+html{scroll-padding-top:98px}
+body{overflow-x:clip}
+:focus-visible{outline:2px solid #c9a45c;outline-offset:3px}
+.kiln-progress{position:fixed;top:0;left:0;height:3px;width:100%;transform:scaleX(0);transform-origin:0 50%;background:linear-gradient(90deg,#c9a45c,#e6c98a);z-index:300;pointer-events:none}
+.js .reveal,.js .rv{transition:opacity .9s ease,transform .95s cubic-bezier(.22,1,.36,1)}
+.js [data-rv="up"]{transform:translateY(36px)}
+.js [data-rv="left"]{transform:translateX(-36px) translateY(10px)}
+.js [data-rv="right"]{transform:translateX(36px) translateY(10px)}
+.js [data-rv="zoom"]{transform:translateY(28px) scale(.965)}
+.js .reveal.in,.js .rv.in{opacity:1;transform:none}
+.rv-fallback .reveal,.rv-fallback .rv{opacity:1!important;transform:none!important}
+.js .reveal.in img,.js .rv.in img{animation:kilnImgIn 1.35s cubic-bezier(.22,1,.36,1) backwards}
+.js .hero .reveal.in img,.js .hero .rv.in img,.js .hero-photo.in img{animation:none}
+@keyframes kilnImgIn{from{transform:scale(1.07)}to{transform:scale(1)}}
+.btn{min-height:52px;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+.marquee:hover .marquee-track{animation-play-state:paused}
+footer{padding-bottom:calc(128px + env(safe-area-inset-bottom))}
+@media(max-width:640px){
+  html{scroll-padding-top:84px}
+  .js [data-rv="left"]{transform:translateX(-18px) translateY(16px)}
+  .js [data-rv="right"]{transform:translateX(18px) translateY(16px)}
+  .js [data-rv="zoom"]{transform:translateY(22px) scale(.975)}
+}
+@media(prefers-reduced-motion:reduce){
+  .js .reveal,.js .rv{opacity:1!important;transform:none!important}
+  .js .reveal.in img,.js .rv.in img{animation:none}
+  .kiln-progress{display:none}
+}
+
+nav{transition:background .35s ease,box-shadow .35s ease}
+nav.scrolled{background:rgba(10,9,8,.95);box-shadow:0 14px 38px rgba(0,0,0,.5)}
+.nav-in{transition:padding .35s ease}
+nav.scrolled .nav-in{padding:9px 0}
+.nav-links a{position:relative;padding:4px 0}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:100%;background:linear-gradient(90deg,var(--gold),var(--gold2));transform:scaleX(0);transform-origin:0 50%;transition:transform .35s ease}
+.nav-links a:hover::after{transform:scaleX(1)}
+.hero-meta{display:grid;grid-template-columns:repeat(3,1fr);max-width:780px}
+.hero-meta div{padding:20px 22px 6px 0;margin:0}
+.hero-meta div+div{padding-left:22px;border-left:1px solid var(--line)}
+.js .reveal .gold-rule{width:0;transition:width 1.1s cubic-bezier(.22,1,.36,1) .3s}
+.js .reveal.in .gold-rule{width:96px}
+.visit-grid{align-items:stretch;grid-auto-rows:1fr}
+.visit-card{height:100%;display:flex;flex-direction:column;transition:transform .45s ease,border-color .45s ease,box-shadow .45s ease}
+.visit-card:hover{transform:translateY(-6px);border-color:var(--gold-dim);box-shadow:0 22px 44px rgba(0,0,0,.45)}
+.visit-card .note{margin-top:auto;padding-top:14px}
+.svc-row{min-height:118px}
+.cred span{transition:transform .3s ease,border-color .3s ease}
+.cred span:hover{transform:translateY(-3px);border-color:var(--gold)}
+.signage img{transition:transform .9s cubic-bezier(.22,1,.36,1)}
+.signage:hover img{transform:scale(1.02)}
+summary{transition:color .3s ease}
+summary:hover{color:var(--gold2)}
+input:focus,select:focus,textarea:focus{box-shadow:0 0 0 3px rgba(201,164,92,.18)}
+.floaters{right:max(16px,env(safe-area-inset-right));bottom:calc(16px + env(safe-area-inset-bottom))}
+.foot-links{min-width:140px}
+@media(max-width:640px){
+  .brand b{font-size:1.02rem;letter-spacing:.15em}
+  .brand small{font-size:.5rem;letter-spacing:.22em}
+  .nav-call{padding:8px 13px;font-size:.78rem}
+  .hero-meta b{font-size:1.32rem}
+  .hero-meta span{font-size:.6rem;letter-spacing:.1em}
+  .hero-meta div{padding:16px 12px 4px 0}
+  .hero-meta div+div{padding-left:12px}
+  .hero-cta .btn{flex:1 1 160px}
+  .svc-row{min-height:0}
+  .signage::before{inset:-10px 10px 10px -10px}
+  .floaters a{width:44px;height:44px}
+}
+@media(prefers-reduced-motion:reduce){.js .reveal .gold-rule{width:96px}}
 </style>
 </head>
 <body>
@@ -257,9 +329,9 @@ footer{border-top:1px solid var(--line);padding:64px 0 110px;background:#070605}
       <p>Trident Dental and Maxillofacial Center is a multi-speciality dental practice at 403, Akshar Square, Sandesh Press Road, Bodakdev — near Lad Society and opposite Page One Hotel. Its work is anchored in dental implants and oral &amp; maxillofacial surgery, alongside everyday dentistry: root canals, crowns, cleaning, clear aligners and smile design.</p>
       <p>Google reviewers rate the clinic 4.9 out of 5 across 69 reviews (as reported in October 2026), repeatedly mentioning gentle surgical work and clear explanations — including implant treatment for family members who travelled to Ahmedabad for care.</p>
       <ul class="about-points">
-        <li><b>I.</b><span>Implant-led care — single-tooth to full-mouth restorations</span></li>
-        <li><b>II.</b><span>Surgical depth in-house — wisdom-tooth removal and oral surgery by an MDS surgeon</span></li>
-        <li><b>III.</b><span>One doctor, start to finish — Dr. Sachin Modi plans and performs your treatment</span></li>
+        <li class="reveal"><b>I.</b><span>Implant-led care — single-tooth to full-mouth restorations</span></li>
+        <li class="reveal"><b>II.</b><span>Surgical depth in-house — wisdom-tooth removal and oral surgery by an MDS surgeon</span></li>
+        <li class="reveal"><b>III.</b><span>One doctor, start to finish — Dr. Sachin Modi plans and performs your treatment</span></li>
       </ul>
     </div>
     <figure class="signage reveal d1">
@@ -325,9 +397,9 @@ footer{border-top:1px solid var(--line);padding:64px 0 110px;background:#070605}
         <span>Implant price advertised in the clinic's December 2026 social posts. Please confirm current pricing and what's included with the clinic.</span>
       </div>
       <ol class="steps">
-        <li><i>1</i><div><b>Consultation &amp; assessment</b><span>Your candidacy is checked and the plan is talked through before anything begins.</span></div></li>
-        <li><i>2</i><div><b>Implant placement</b><span>The titanium post is placed by Dr. Modi, with preparatory surgery in-house where needed.</span></div></li>
-        <li><i>3</i><div><b>Healing &amp; crown</b><span>Once integrated, a crown is fitted to complete the tooth — then aftercare guidance for home.</span></div></li>
+        <li class="reveal"><i>1</i><div><b>Consultation &amp; assessment</b><span>Your candidacy is checked and the plan is talked through before anything begins.</span></div></li>
+        <li class="reveal"><i>2</i><div><b>Implant placement</b><span>The titanium post is placed by Dr. Modi, with preparatory surgery in-house where needed.</span></div></li>
+        <li class="reveal"><i>3</i><div><b>Healing &amp; crown</b><span>Once integrated, a crown is fitted to complete the tooth — then aftercare guidance for home.</span></div></li>
       </ol>
       <p style="margin-top:32px"><a class="btn btn-gold" href="#book">Ask about implants</a></p>
     </div>
@@ -374,27 +446,27 @@ footer{border-top:1px solid var(--line);padding:64px 0 110px;background:#070605}
       <h2>Before you <em>sit in the chair</em></h2>
     </div>
     <div class="faq reveal">
-      <details>
+      <details class="reveal">
         <summary>Where exactly is Trident Dental located?</summary>
         <p>At 403, Akshar Square, Sandesh Press Road, near Lad Society and directly opposite Page One Hotel, Bodakdev, Ahmedabad 380054 — on the Bodakdev–Vastrapur side of the city. The clinic's own signage confirms this as its current address.</p>
       </details>
-      <details>
+      <details class="reveal">
         <summary>Who will treat me?</summary>
         <p>Dr. Sachin Modi — BDS (2010) and MDS in Oral &amp; Maxillofacial Surgery from Bharti Vidyapeeth, Pune (2014), with 12 years of experience as listed on Practo. Surgical work such as implants and wisdom-tooth removal is done by the specialist himself.</p>
       </details>
-      <details>
+      <details class="reveal">
         <summary>How much does a dental implant cost here?</summary>
         <p>The clinic advertised implants at ₹27,000 in its December 2026 social-media posts. Final cost depends on your case — bone condition, crown choice and any preparatory work — so confirm current pricing and inclusions directly with the clinic on +91 90331 06896.</p>
       </details>
-      <details>
+      <details class="reveal">
         <summary>Do you offer clear aligners?</summary>
         <p>Yes — clear aligner treatment is one of the clinic's promoted services, described as crystal-clear, smooth-contoured and precision-fitted. Suitability depends on your bite, which is assessed at consultation.</p>
       </details>
-      <details>
+      <details class="reveal">
         <summary>What are the clinic timings?</summary>
         <p>Google lists the clinic as open Monday to Saturday, 3:00 PM to 7:30 PM, closed Sunday. Other directories show different hours, so a quick call before visiting is wise.</p>
       </details>
-      <details>
+      <details class="reveal">
         <summary>How do I book an appointment?</summary>
         <p>Call or WhatsApp +91 90331 06896, or use the appointment form below — it prepares a WhatsApp message with your details that you can send to the clinic in one tap.</p>
       </details>
@@ -556,6 +628,121 @@ footer{border-top:1px solid var(--line);padding:64px 0 110px;background:#070605}
     var box = document.getElementById('confirmBox');
     box.classList.add('show');
     box.scrollIntoView({behavior: reduced ? 'auto' : 'smooth', block:'center'});
+  });
+})();
+</script>
+
+<script>
+/* KILN upgrade engine: staggered directional reveals, counters, header state,
+   scroll progress, hero parallax, smooth anchors. Vanilla JS only. */
+(function(){
+  "use strict";
+  if(window.__kilnRvFailsafe){clearTimeout(window.__kilnRvFailsafe);}
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var RV = "reveal";
+  var els = Array.prototype.slice.call(document.querySelectorAll(".reveal,.rv"));
+  var extraSel = ".cred span";
+  if(extraSel){
+    document.querySelectorAll(extraSel).forEach(function(el){
+      if(!el.classList.contains("reveal") && !el.classList.contains("rv")){
+        el.classList.add(RV); els.push(el);
+      }
+    });
+  }
+  var sections = Array.prototype.slice.call(
+    document.querySelectorAll("section,header,.hero,footer"));
+  els.forEach(function(el){
+    var sec = el.closest ? el.closest("section,header,.hero,footer") : null;
+    var si = sec ? sections.indexOf(sec) : 0;
+    var dir = el.querySelector("img") ? "zoom"
+      : ["up","left","up","right"][((si % 4) + 4) % 4];
+    el.setAttribute("data-rv", dir);
+    if(!/\bd[123]\b/.test(el.className) && el.parentElement){
+      var sibs = Array.prototype.filter.call(el.parentElement.children, function(c){
+        return c.classList && (c.classList.contains("reveal") || c.classList.contains("rv"));
+      });
+      var idx = sibs.indexOf(el);
+      if(sibs.length > 1 && idx > 0){
+        el.style.transitionDelay = Math.min(idx * 85, 425) + "ms";
+      }
+    }
+  });
+  if(reduced || !("IntersectionObserver" in window)){
+    els.forEach(function(el){ el.classList.add("in"); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); }
+      });
+    }, {threshold:.12, rootMargin:"0px 0px -6% 0px"});
+    els.forEach(function(el){ io.observe(el); });
+  }
+  /* animated counters — final text restored exactly as authored */
+  function animateCount(el){
+    var orig = el.textContent.trim();
+    var m = orig.match(/^([^\d]*)([\d,]+(?:\.\d+)?)([\s\S]*)$/);
+    if(!m) return;
+    var target = parseFloat(m[2].replace(/,/g, ""));
+    if(!isFinite(target)) return;
+    if(target >= 1900 && target <= 2100 && m[2].indexOf(",") < 0 && m[2].indexOf(".") < 0) return;
+    if(reduced) return;
+    var dec = (m[2].split(".")[1] || "").length;
+    var comma = m[2].indexOf(",") > -1;
+    var start = null, dur = 1500;
+    function step(ts){
+      if(!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1);
+      var e = 1 - Math.pow(1 - p, 3);
+      var v = target * e;
+      var txt = dec ? v.toFixed(dec)
+        : (comma ? Math.round(v).toLocaleString("en-IN") : String(Math.round(v)));
+      el.textContent = m[1] + txt + m[3];
+      if(p < 1) requestAnimationFrame(step); else el.textContent = orig;
+    }
+    requestAnimationFrame(step);
+  }
+  var counterSel = ".hero-meta b,.hero-meta div:first-child span,.price-line b";
+  if(counterSel && "IntersectionObserver" in window && !reduced){
+    var cio = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ animateCount(e.target); cio.unobserve(e.target); }
+      });
+    }, {threshold:.4});
+    document.querySelectorAll(counterSel).forEach(function(el){ cio.observe(el); });
+  }
+  /* header state + scroll progress + hero parallax, one rAF-throttled handler */
+  var header = document.querySelector("nav");
+  var bar = document.createElement("div");
+  bar.className = "kiln-progress"; bar.setAttribute("aria-hidden", "true");
+  document.body.appendChild(bar);
+  var pxSel = "";
+  var px = pxSel ? document.querySelector(pxSel) : null;
+  var ticking = false;
+  function onScroll(){
+    var y = window.scrollY || 0;
+    if(header) header.classList.toggle("scrolled", y > 24);
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.transform = "scaleX(" + (h > 0 ? Math.min(y / h, 1) : 0) + ")";
+    if(px && !reduced && y < window.innerHeight * 1.2){
+      px.style.transform = '';
+    }
+    ticking = false;
+  }
+  window.addEventListener("scroll", function(){
+    if(!ticking){ ticking = true; requestAnimationFrame(onScroll); }
+  }, {passive:true});
+  onScroll();
+  /* smooth in-page anchors (scroll-padding-top keeps targets clear of header) */
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener("click", function(ev){
+      var id = a.getAttribute("href");
+      if(id.length < 2) return;
+      var target = document.querySelector(id);
+      if(!target) return;
+      ev.preventDefault();
+      target.scrollIntoView({behavior: reduced ? "auto" : "smooth", block:"start"});
+      if(window.history && history.replaceState) history.replaceState(null, "", id);
+    });
   });
 })();
 </script>

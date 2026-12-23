@@ -110,6 +110,98 @@ footer .logo{color:#fff}.sample{margin-top:2rem;padding-top:1.4rem;border-top:1.
 @media(max-width:900px){.links{display:none}.hero-grid,.about-grid,.spot,.doc-grid,.visit-grid,.faq-form{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.arch img{height:400px}.sticker{left:6px}.hero{padding-top:2.6rem}}
 @media(max-width:560px){.cards,.facts,.row{grid-template-columns:1fr}.spot{padding:1.4rem}.top .wrap{justify-content:center;text-align:center}.arch img{height:330px}.sticker{width:96px;height:96px;font-size:.82rem}section{padding:3.2rem 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}.js .reveal{opacity:1;transform:none}}
+
+/* KILN premium scroll upgrade */
+html{scroll-padding-top:88px}
+html,body{overflow-x:clip}
+@supports not (overflow:clip){html,body{overflow-x:hidden}}
+h1,h2,h3{text-wrap:balance}
+p,li{text-wrap:pretty}
+.btn{justify-content:center;text-align:center;min-height:52px}
+.kiln-counter{font-variant-numeric:tabular-nums}
+::selection{background:rgba(0,201,189,.28)}
+:focus-visible{outline:3px solid rgba(0,169,157,.55);outline-offset:3px}
+.js .kiln-reveal{transition:opacity .85s ease var(--kiln-d,0s),transform .9s cubic-bezier(.16,1,.3,1) var(--kiln-d,0s),box-shadow .35s ease,border-color .35s ease,background-color .35s ease;will-change:opacity,transform}
+.js .kiln-reveal:not(.in){opacity:0}
+.js .kiln-from-up:not(.in){transform:translateY(38px)}
+.js .kiln-from-left:not(.in){transform:translateX(-44px) translateY(12px)}
+.js .kiln-from-right:not(.in){transform:translateX(44px) translateY(12px)}
+.js .kiln-from-zoom:not(.in){transform:translateY(26px) scale(.962)}
+.js .kiln-reveal.in{opacity:1}
+.kiln-img{transition:transform 1.3s cubic-bezier(.16,1,.3,1) var(--kiln-d,0s),filter 1.3s ease var(--kiln-d,0s)}
+.js .kiln-reveal:not(.in) .kiln-img{transform:scale(1.09);filter:saturate(.82)}
+.js .kiln-reveal.in .kiln-img{transform:scale(1);filter:saturate(1)}
+.float{right:max(18px,env(safe-area-inset-right));bottom:calc(18px + env(safe-area-inset-bottom))}
+@media(max-width:560px){
+ .js .kiln-from-left:not(.in){transform:translateX(-22px) translateY(10px)}
+ .js .kiln-from-right:not(.in){transform:translateX(22px) translateY(10px)}
+ .float{right:max(12px,env(safe-area-inset-right));bottom:calc(12px + env(safe-area-inset-bottom));gap:9px}
+ .float a{width:44px;height:44px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ .js .kiln-reveal,.js .kiln-reveal:not(.in){opacity:1!important;transform:none!important;transition:none!important}
+ .kiln-img,.js .kiln-reveal:not(.in) .kiln-img{transform:none!important;filter:none!important;transition:none!important}
+ header::after{display:none!important}
+}
+
+.wrap{width:min(1140px,calc(100% - 40px))}
+section{padding:clamp(3.6rem,7vw,5.2rem) 0}
+header{transition:box-shadow .35s ease,background-color .35s ease}
+header::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:3px;background:linear-gradient(90deg,var(--turq),var(--sun),var(--coral));transform:scaleX(var(--kiln-progress,0));transform-origin:left;pointer-events:none}
+header.kiln-scrolled{background:rgba(255,248,236,.97);box-shadow:0 16px 36px rgba(6,78,74,.15)}
+.nav{transition:padding .35s ease}
+header.kiln-scrolled .nav{padding:.52rem 0}
+header .btn{min-height:46px}
+.kicker{display:inline-block}
+.kicker::after{content:"";display:block;width:54px;height:4px;margin-top:.45rem;border-radius:99px;background:linear-gradient(90deg,var(--turq),var(--sun),var(--coral));transform-origin:left;transition:transform .9s cubic-bezier(.16,1,.3,1) .25s}
+.js .kicker.kiln-reveal:not(.in)::after,.js .kiln-reveal:not(.in) .kicker::after{transform:scaleX(0)}
+.hero-grid,.about-grid,.doc-grid{gap:clamp(2rem,5vw,3.5rem)}
+.trust{align-items:stretch}
+.chip{flex:1 1 150px;transition:transform .3s ease,box-shadow .3s ease}
+.js .chip.kiln-reveal.in:hover{transform:translateY(-4px) rotate(-.5deg);box-shadow:0 14px 26px rgba(6,78,74,.14);transition-delay:0s}
+.arch img{transform:translateY(var(--kiln-py,0px)) scale(1.09);will-change:transform}
+.sticker{transform:translateY(var(--kiln-py,0px)) rotate(-10deg);will-change:transform}
+.sticker2{transform:translateY(var(--kiln-py,0px)) rotate(3deg);will-change:transform}
+.facts{align-items:stretch;gap:14px}
+.fact{height:100%;transition:transform .3s ease,box-shadow .3s ease}
+.js .fact.kiln-reveal.in:hover{transform:translateY(-5px);box-shadow:0 16px 30px rgba(6,78,74,.13);transition-delay:0s}
+.cards{gap:20px;align-items:stretch}
+.card{height:100%;display:flex;flex-direction:column;box-shadow:0 10px 26px rgba(0,0,0,.08)}
+.card p{margin-bottom:1.05rem}
+.tags{margin-top:auto}
+.icon{transition:transform .35s cubic-bezier(.2,1.4,.4,1)}
+.card:hover .icon{transform:rotate(-7deg) scale(1.1)}
+.js .card.kiln-reveal.in{transform:none}
+.js .card.kiln-reveal.in:hover{transform:translateY(-8px) rotate(-.6deg);box-shadow:0 26px 44px rgba(0,0,0,.2);transition-delay:0s}
+.js .card:nth-child(3n+2).kiln-reveal.in:hover{transform:translateY(-8px) rotate(.6deg)}
+.spot img{height:100%;min-height:330px}
+.js .about-img.kiln-reveal.in{transform:rotate(-2deg)}
+.js .about-img.kiln-reveal:not(.in){transform:translateY(30px) rotate(-4deg) scale(.97)}
+.js .monogram.kiln-reveal.in{transform:rotate(-1.6deg)}
+.js .monogram.kiln-reveal:not(.in){transform:translateY(30px) rotate(-4deg) scale(.97)}
+.point{align-items:center;transition:transform .3s ease,box-shadow .3s ease}
+.js .point.kiln-reveal.in:hover{transform:translateX(5px);box-shadow:0 14px 28px rgba(6,78,74,.12);transition-delay:0s}
+.visit-grid,.faq-form{align-items:stretch}
+.panel{height:100%;display:flex;flex-direction:column;transition:transform .3s ease,box-shadow .3s ease}
+.js .panel.kiln-reveal.in:hover{transform:translateY(-5px);box-shadow:0 24px 44px rgba(6,78,74,.16);transition-delay:0s}
+.panel .maplink,.panel .btn{margin-top:auto;align-self:flex-start}
+.panel .maplink{padding-top:1rem}
+form{height:100%}
+details{transition:transform .3s ease,box-shadow .3s ease}
+details:hover{transform:translateX(4px)}
+.btn{transition:transform .25s ease,box-shadow .25s ease}
+.btn:hover{box-shadow:0 16px 30px rgba(255,107,87,.38)}
+.btn.alt:hover{box-shadow:0 16px 30px rgba(0,169,157,.38)}
+.foot{gap:2rem 3rem}
+@media(max-width:900px){.spot img{height:300px;min-height:0}.hero-grid,.about-grid,.doc-grid{gap:2.2rem}}
+@media(max-width:560px){.wrap{width:calc(100% - 32px)}.cta .btn{flex:1 1 148px}.chip{flex-basis:calc(50% - .35rem)}.chip:last-child{flex-basis:100%}header .btn{padding:.62rem 1rem;min-height:44px}.logo{font-size:1.18rem}.logo-badge{width:42px;height:42px}}
+@media(prefers-reduced-motion:reduce){.arch img{transform:scale(1.02)}.sticker{transform:rotate(-10deg)}.sticker2{transform:rotate(3deg)}.js .about-img.kiln-reveal.in{transform:rotate(-2deg)!important}.js .monogram.kiln-reveal.in{transform:rotate(-1.6deg)!important}}
+
+/* Floating actions appear after the hero, so they never cover hero text or CTAs */
+.float{transition:opacity .45s ease,transform .45s cubic-bezier(.16,1,.3,1)}
+html.js .float:not(.kiln-on){opacity:0;pointer-events:none;transform:translateX(14px)}
+@media(prefers-reduced-motion:reduce){.float{transition:none}html.js .float:not(.kiln-on){transform:none}}
 </style></head>
 <body>
 <div class="top"><div class="wrap"><span>📍 402, Aditya Plaza Complex, Near Jodhpur Char Rasta, Satellite</span><span>Emergency (24×7): <a href="tel:+918733902904">+91 87339 02904</a></span></div></div>
@@ -244,4 +336,150 @@ document.getElementById('book').addEventListener('submit',e=>{
  c.innerHTML=`✅ <b>Thank you, ${name.replace(/</g,'&lt;')}!</b> Your request is ready — tap below to send it to the hospital on WhatsApp, or call <a href="tel:+918733902904"><b>+91 87339 02904</b></a>.<br><br><a class="btn alt" target="_blank" rel="noopener" href="https://wa.me/918733902904?text=${msg}">Send on WhatsApp →</a>`;
  c.classList.add('show');c.scrollIntoView({behavior:'smooth',block:'nearest'});
 });
-</script></body></html>
+</script>
+<script>
+/* KILN premium scroll upgrade (vanilla JS) */
+(function(){
+"use strict";
+var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var root=document.documentElement;
+root.classList.add("js");
+function revealAll(){document.querySelectorAll(".kiln-reveal,.reveal,.rv").forEach(function(el){el.classList.add("in");});}
+try{
+  var extra="section h2,.hero h1,.kicker,.eyebrow,.fact,.chip,.point,.tick-list li,.checks li,.cred>div,.faq details,.foot>*";
+  var targets=[];
+  document.querySelectorAll(".reveal,.rv").forEach(function(el){targets.push(el);});
+  document.querySelectorAll(extra).forEach(function(el){
+    if(el.closest(".reveal,.rv"))return;
+    if(targets.indexOf(el)>-1)return;
+    targets.push(el);
+  });
+  targets.forEach(function(el){el.classList.add("kiln-reveal");});
+  var sections=Array.prototype.slice.call(document.querySelectorAll("section,.hero,.book,.doc"));
+  targets.forEach(function(el){
+    var sibs=el.parentElement?Array.prototype.slice.call(el.parentElement.children).filter(function(c){return c.classList&&c.classList.contains("kiln-reveal");}):[];
+    var idx=Math.max(0,sibs.indexOf(el));
+    el.style.setProperty("--kiln-d",(Math.min(idx,5)*90)+"ms");
+    var sec=el.closest("section,.hero,.book,.doc");
+    var si=sec?sections.indexOf(sec):0;
+    var cardLike=el.matches(".card,.svc,.ear-card,.fact,.chip,.point,.panel,details,.gal figure,.strip .wrap>div,.cred>div,.tick-list li,.checks li");
+    var dir=cardLike?["left","up","right"][idx%3]:["up","left","up","right","zoom"][Math.abs(si)%5];
+    if(el.matches("figure,.hero-media,.hero-art,.about-img,.about-media,.monogram,.hero-card,.doc-plate"))dir="zoom";
+    el.classList.add("kiln-from-"+dir);
+  });
+  document.querySelectorAll("img").forEach(function(img){
+    if(img.closest(".hero"))return;
+    img.classList.add("kiln-img");
+    if(!img.closest(".kiln-reveal")){
+      img.classList.add("kiln-reveal","kiln-from-zoom");
+      targets.push(img);
+    }
+  });
+  if(reduced||!("IntersectionObserver" in window)){
+    revealAll();
+  }else{
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}
+      });
+    },{threshold:.12,rootMargin:"0px 0px -6% 0px"});
+    targets.forEach(function(el){io.observe(el);});
+    window.setTimeout(function(){
+      targets.forEach(function(el){
+        var r=el.getBoundingClientRect();
+        if(r.top<window.innerHeight&&r.bottom>0)el.classList.add("in");
+      });
+    },1400);
+  }
+  /* Animated counters: final text is restored exactly. */
+  var counterSels=[".trust .chip:first-child b"];
+  counterSels.forEach(function(sel){
+    document.querySelectorAll(sel).forEach(function(el){
+      if(el.children.length)return;
+      var original=el.textContent;
+      var m=original.match(/[\d,]+(?:\.\d+)?/);
+      if(!m)return;
+      el.classList.add("kiln-counter");
+      el.setAttribute("aria-label",original.trim());
+      if(reduced||!("IntersectionObserver" in window))return;
+      var target=parseFloat(m[0].replace(/,/g,""));
+      var dec=(m[0].split(".")[1]||"").length;
+      var grouped=m[0].indexOf(",")>-1;
+      function fmt(v){
+        var s=dec?v.toFixed(dec):String(Math.round(v));
+        if(grouped&&!dec)s=Number(s).toLocaleString("en-IN");
+        return original.replace(m[0],s);
+      }
+      var done=false;
+      var cio=new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if(!e.isIntersecting||done)return;
+          done=true;cio.disconnect();
+          var start=null;
+          function step(ts){
+            if(!start)start=ts;
+            var p=Math.min((ts-start)/1400,1);
+            var eased=1-Math.pow(1-p,3);
+            el.textContent=fmt(target*eased);
+            if(p<1)window.requestAnimationFrame(step);
+            else el.textContent=original;
+          }
+          window.requestAnimationFrame(step);
+        });
+      },{threshold:.6});
+      cio.observe(el);
+    });
+  });
+  /* Header state, scroll progress and gentle hero parallax. */
+  var header=document.querySelector("header");
+  var parallax=[[".arch img", 0.032], [".sticker", -0.045], [".sticker2", 0.05]].map(function(pair){
+    return {els:document.querySelectorAll(pair[0]),factor:pair[1]};
+  });
+  var ticking=false;
+  function onScroll(){
+    var y=window.scrollY||0;
+    if(header)header.classList.toggle("kiln-scrolled",y>24);
+    var floatEl=document.querySelector(".float,.floaters");
+    if(floatEl)floatEl.classList.toggle("kiln-on",y>420);
+    var max=document.documentElement.scrollHeight-window.innerHeight;
+    root.style.setProperty("--kiln-progress",max>0?String(Math.min(1,Math.max(0,y/max))):"0");
+    if(!reduced){
+      var capped=Math.min(y,760);
+      parallax.forEach(function(item){
+        item.els.forEach(function(el){
+          el.style.setProperty("--kiln-py",(capped*item.factor).toFixed(1)+"px");
+        });
+      });
+    }
+    ticking=false;
+  }
+  window.addEventListener("scroll",function(){
+    if(ticking)return;ticking=true;window.requestAnimationFrame(onScroll);
+  },{passive:true});
+  window.addEventListener("resize",function(){
+    if(ticking)return;ticking=true;window.requestAnimationFrame(onScroll);
+  },{passive:true});
+  onScroll();
+  /* Smooth in-page anchors (native behaviour kept as fallback). */
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener("click",function(e){
+      var id=a.getAttribute("href");
+      if(!id||id.length<2){
+        e.preventDefault();
+        window.scrollTo({top:0,behavior:reduced?"auto":"smooth"});
+        return;
+      }
+      var t=null;
+      try{t=document.querySelector(id);}catch(err){t=null;}
+      if(!t)return;
+      e.preventDefault();
+      t.scrollIntoView({behavior:reduced?"auto":"smooth",block:"start"});
+      if(window.history&&window.history.pushState)window.history.pushState(null,"",id);
+    });
+  });
+}catch(err){
+  revealAll();
+}
+})();
+</script>
+</body></html>

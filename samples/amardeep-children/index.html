@@ -78,6 +78,32 @@ footer a{color:#7dd3fc}.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1
 @media(max-width:900px){.hero-grid,.split,.doc-grid,.visit-grid,.book-grid{grid-template-columns:1fr}.cards,.quote-grid{grid-template-columns:1fr 1fr}nav.links{display:none}.photo-stack{margin-bottom:3rem}.foot-grid{grid-template-columns:1fr}}
 @media(max-width:560px){.cards,.quote-grid{grid-template-columns:1fr}.doc{flex-direction:column}.sticker.s1{left:0}.topbar .hide-s{display:none}section{padding:3.5rem 0}.doctors,.parents,.book{border-radius:36px;margin:0 .4rem}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .reveal{opacity:1;transform:none}}
+
+/* KILN-UPGRADE-v1 alignment + premium motion (soft/playful) */
+html{scroll-padding-top:96px}
+.scroll-progress{position:fixed;top:0;left:0;right:0;height:4px;z-index:200;transform:scaleX(0);transform-origin:0 50%;background:linear-gradient(90deg,#0284c7,#22c55e);border-radius:0 99px 99px 0;pointer-events:none}
+header{transition:box-shadow .35s ease,background .35s ease}
+header.scrolled{box-shadow:0 16px 36px rgba(2,132,199,.18)}
+.hero-grid{align-items:center}
+.hero-cta{align-items:stretch}.hero-cta .btn{justify-content:center;text-align:center;min-height:54px}
+.chips{align-items:stretch}.chip{display:inline-flex;align-items:center}
+.cards,.quote-grid,.doc-grid,.visit-grid{align-items:stretch}
+.card,.quote,.doc,.visit-card{height:100%}
+.card{display:flex;flex-direction:column}.card p{flex:1}
+.doc{align-items:center}
+.visit-card{display:flex;flex-direction:column}.visit-card .btn{margin-top:auto;align-self:flex-start}
+.split,.book-grid{align-items:center}
+.reveal{transition-delay:var(--d,0s)!important;will-change:opacity,transform}
+.js .reveal{transform:translateY(40px) scale(.97)}
+.js .reveal.in{transform:none;transition-timing-function:cubic-bezier(.34,1.4,.4,1)}
+.px-img{transition:transform 1.1s cubic-bezier(.2,.8,.2,1),opacity .9s ease}
+.js .px-img:not(.in){opacity:.4;transform:scale(1.05)}
+.hero-photo{will-change:transform}
+.sticker{will-change:translate}
+.floaters{bottom:max(16px,env(safe-area-inset-bottom))}
+@media(max-width:560px){.floaters{right:12px;bottom:12px}.hero-cta .btn{flex:1 1 100%}.sticker.s2{right:0}.doc{align-items:flex-start}}
+@media(prefers-reduced-motion:reduce){.scroll-progress{display:none}.reveal{transition-delay:0s!important}.js .px-img:not(.in){opacity:1;transform:none}.hero-photo{transform:none!important}.sticker{translate:none!important}}
+
 </style></head><body>
 <div class="topbar"><div class="wrap"><span>📍 Ellisbridge, Ahmedabad</span><span class="hide-s">Consulting: 10:00 am–12:30 pm &amp; 5:00–7:00 pm</span><a href="tel:+917874480888">☎ +91 78744 80888</a></div></div>
 <header><div class="wrap nav">
@@ -205,4 +231,82 @@ if(!n||!p){box.textContent='Please add your name and mobile number so the hospit
 var text='Hello Amardeep Children Hospital, I am '+n+'. I would like an appointment regarding: '+need+(c?'. Child age: '+c:'')+(m?'. '+m:'')+'. My number: '+p;
 box.innerHTML='Your message is ready (sample form — nothing was sent automatically). <a href="https://wa.me/917874480888?text='+encodeURIComponent(text)+'" target="_blank" rel="noopener"><b>Tap here to open it in WhatsApp →</b></a>';
 });
-</script></body></html>
+</script>
+<script>
+/* KILN-UPGRADE-v1 vanilla scroll animation */
+(function(){
+ var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ var header = document.querySelector('header');
+ var bar = document.createElement('div'); bar.className='scroll-progress'; bar.setAttribute('aria-hidden','true');
+ document.body.appendChild(bar);
+ // tag extra blocks for reveal (headings, kickers, gallery, forms, details)
+ var extra = document.querySelectorAll('main h2, main .kicker, main details, main .gallery figure, main form, main .visit > *, main .about-grid > *, main .split > *, main .book-grid > *, main .doc-grid > *, main .visit-grid > *');
+ extra.forEach(function(el){ if(!el.classList.contains('reveal')) el.classList.add('reveal'); });
+ // stagger by position among reveal siblings
+ document.querySelectorAll('.reveal').forEach(function(el){
+   var sibs = Array.prototype.filter.call(el.parentNode.children, function(c){return c.classList && c.classList.contains('reveal');});
+   var i = sibs.indexOf(el);
+   el.style.setProperty('--d', Math.min(i,7)*0.09 + 's');
+ });
+ function showAll(){ document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');}); }
+ if(reduced || !('IntersectionObserver' in window)){ showAll(); }
+ else{
+   var io2 = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io2.unobserve(e.target);} }); }, {threshold:.1, rootMargin:'0px 0px -6% 0px'});
+   document.querySelectorAll('.reveal:not(.in)').forEach(function(el){ io2.observe(el); });
+   setTimeout(showAll, 4000);
+ }
+ // image scale-in
+ var imgs = document.querySelectorAll('main img');
+ imgs.forEach(function(img){ img.classList.add('px-img'); });
+ if(reduced || !('IntersectionObserver' in window)){ imgs.forEach(function(i){i.classList.add('in');}); }
+ else{
+   var io3 = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io3.unobserve(e.target);} }); }, {threshold:.15});
+   imgs.forEach(function(i){ io3.observe(i); });
+ }
+ // animated counters (existing numbers only, text preserved)
+ function count(el){
+   var original = el.textContent;
+   var m = original.match(/\d[\d,]*(\.\d+)?/);
+   if(!m) return;
+   var target = parseFloat(m[0].replace(/,/g,''));
+   var decimals = m[0].indexOf('.')>-1 ? m[0].split('.')[1].length : 0;
+   var start = null, dur = 1400;
+   function step(ts){
+     if(!start) start = ts;
+     var p = Math.min((ts-start)/dur, 1);
+     var eased = 1-Math.pow(1-p,3);
+     var val = (target*eased).toFixed(decimals);
+     if(decimals===0 && target>=1000) val = Number(val).toLocaleString('en-IN');
+     el.textContent = original.replace(m[0], val);
+     if(p<1) requestAnimationFrame(step); else el.textContent = original;
+   }
+   requestAnimationFrame(step);
+ }
+ var counters = document.querySelectorAll('.chips .chip:first-child, .sticker.s2 b');
+ if(!reduced && 'IntersectionObserver' in window){
+   var io4 = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ count(e.target); io4.unobserve(e.target);} }); }, {threshold:.6});
+   counters.forEach(function(c){ io4.observe(c); });
+ }
+ // header state + progress + subtle parallax (rAF-throttled)
+ var heroMedia = document.querySelector('.hero-img, .hero-photo');
+ var glow = document.querySelector('.hero .glow');
+ var stickers = document.querySelectorAll('.sticker');
+ var ticking = false;
+ function onScroll(){
+   var y = window.scrollY || 0;
+   if(header) header.classList.toggle('scrolled', y > 24);
+   var h = document.documentElement.scrollHeight - window.innerHeight;
+   bar.style.transform = 'scaleX(' + (h>0 ? Math.min(y/h,1) : 0) + ')';
+   if(!reduced && y < window.innerHeight*1.2){
+     if(heroMedia) heroMedia.style.transform = 'translateY(' + Math.min(y*0.055, 42) + 'px)';
+     if(glow) glow.style.translate = '0 ' + Math.min(y*0.12, 80) + 'px';
+     stickers.forEach(function(s,i){ s.style.translate = '0 ' + (Math.min(y*(i?0.05:-0.035), 34)) + 'px'; });
+   }
+   ticking = false;
+ }
+ window.addEventListener('scroll', function(){ if(!ticking){ ticking=true; requestAnimationFrame(onScroll);} }, {passive:true});
+ onScroll();
+ document.body.classList.add('hero-in');
+})();
+</script>
+</body></html>

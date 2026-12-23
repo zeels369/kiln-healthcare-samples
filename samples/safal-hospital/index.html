@@ -34,6 +34,40 @@ footer{background:var(--ink);color:#E7F6EE;padding:48px 0 110px}footer a{color:#
 .v-cards .hero{background:linear-gradient(135deg,var(--alt),var(--bg))}.v-cards .card{box-shadow:0 14px 34px rgba(0,0,0,.08)}
 .v-minimal .hero{padding-top:90px}.v-minimal .card{border:none;border-top:2px solid var(--accent);border-radius:0;background:transparent;padding-left:0}
 .v-dark .hero{background:var(--ink);color:#E7F6EE}.v-dark .hero .lede{color:#BFE6CF}.v-dark .stat{background:#063B2A;border-color:#0B6B4F}.v-dark .btn.ghost{color:#fff}
+
+/* KILN-UPGRADE: vanilla scroll animation + symmetrical alignment */
+:root{--kiln-accent:#047857;--kiln-tint:#E7F6EE}
+html{scroll-padding-top:96px}
+html,body{overflow-x:clip}
+body{text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+.wrap,.container{margin-inline:auto}
+section[id],div[id]{scroll-margin-top:96px}
+h1,h2,h3{text-wrap:balance}
+p{text-wrap:pretty}
+[class*="grid"]{align-items:stretch}
+[class*="grid"]>*{min-width:0}
+.card,.info-card,.rating-card{height:100%;display:flex;flex-direction:column}
+.card .btn,.info-card .btn{margin-top:auto;align-self:flex-start}
+header{transition:box-shadow .35s ease,background .35s ease}
+header.kiln-scrolled{box-shadow:0 14px 34px -18px rgba(0,0,0,.35)}
+.js .reveal{transition:opacity .85s ease,transform .85s cubic-bezier(.22,1,.36,1);transition-delay:var(--kiln-delay,0ms);will-change:opacity,transform}
+.js .reveal[data-dir="left"]:not(.in){transform:translateX(-38px)}
+.js .reveal[data-dir="right"]:not(.in){transform:translateX(38px)}
+.js .reveal[data-dir="zoom"]:not(.in){transform:translateY(22px) scale(.965)}
+.js .reveal[data-dir="rise"]:not(.in){transform:translateY(34px)}
+.reveal.in{opacity:1!important;transform:none!important}
+.kiln-img{transition:transform 1.1s cubic-bezier(.22,1,.36,1),opacity .9s ease}
+.js .kiln-img:not(.kiln-in){opacity:.35;transform:scale(1.06)}
+figure{overflow:hidden}
+.card,.info-card{transition:transform .4s cubic-bezier(.22,1,.36,1),box-shadow .4s ease,border-color .4s ease}
+@media(hover:hover){.card:hover,.info-card:hover{transform:translateY(-6px);box-shadow:0 24px 44px -22px rgba(0,0,0,.32)}}
+.btn{transition:transform .3s ease,box-shadow .3s ease,background .3s ease}
+@media(hover:hover){.btn:hover{transform:translateY(-2px);box-shadow:0 14px 26px -14px var(--kiln-accent)}}
+.eyebrow,.kicker{position:relative}
+footer{padding-bottom:104px}
+.fabs,.floats,.floaters{bottom:max(18px,env(safe-area-inset-bottom))!important;right:max(16px,env(safe-area-inset-right))!important}
+@media(max-width:640px){.js .reveal[data-dir="left"]:not(.in),.js .reveal[data-dir="right"]:not(.in){transform:translateY(28px)}footer{padding-bottom:118px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.js .reveal,.js .kiln-img{opacity:1!important;transform:none!important}}
 </style></head>
 <body class="v-fresh"><header><div class="wrap nav"><div class="brand"><small>Orthopaedics · ENT · Medicine — South Bopal</small>Safal Hospital</div>
 <nav class="links"><a href="#about">About</a><a href="#services">Services</a><a href="#doctors">Doctors</a><a href="#visit">Visit</a><a href="#book">Book</a></nav>
@@ -61,4 +95,60 @@ const n=document.getElementById('pname').value.trim(),s=document.getElementById(
 const c=document.getElementById('confirm');c.style.display='block';
 c.textContent='Thank you'+(n?', '+n:'')+'. Your appointment request for '+s+' has been noted in this sample. Please call or WhatsApp the clinic to confirm your slot.';
 c.scrollIntoView({behavior:'smooth',block:'center'});});
-</script></body></html>
+</script>
+<script>
+/* KILN-UPGRADE vanilla scroll system */
+(function(){
+var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var dirs=['rise','zoom','rise','zoom'];
+document.querySelectorAll('section,footer').forEach(function(sec,i){
+  sec.querySelectorAll('.reveal').forEach(function(el,j){
+    el.setAttribute('data-dir',dirs[(i+j)%dirs.length]);
+    el.style.setProperty('--kiln-delay',Math.min(j,6)*90+'ms');
+  });
+});
+var header=document.querySelector('header');
+function onScroll(){if(header)header.classList.toggle('kiln-scrolled',window.scrollY>24);}
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* counters: animate numeric stat values, ending on exact original text */
+function animateCount(el){
+  var original=el.textContent.trim();
+  var m=original.match(/^([^0-9]*)([0-9][0-9,]*\.?[0-9]*)(.*)$/);
+  if(!m||reduced||/^(19|20)\d\d$/.test(m[2]))return;
+  var target=parseFloat(m[2].replace(/,/g,'')),dec=(m[2].split('.')[1]||'').length,start=null;
+  function fmt(v){return m[1]+v.toLocaleString('en-IN',{minimumFractionDigits:dec,maximumFractionDigits:dec})+m[3];}
+  function step(ts){if(!start)start=ts;var p=Math.min((ts-start)/1400,1);var e=1-Math.pow(1-p,3);
+    el.textContent=fmt(target*e);if(p<1)requestAnimationFrame(step);else el.textContent=original;}
+  requestAnimationFrame(step);
+}
+var counted=new WeakSet();
+var io2=new IntersectionObserver(function(es){es.forEach(function(e){
+  if(!e.isIntersecting)return;io2.unobserve(e.target);
+  if(e.target.classList.contains('kiln-img'))e.target.classList.add('kiln-in');
+  e.target.querySelectorAll('.stat .num,.stat b,.stat strong').forEach(function(n){
+    if(!counted.has(n)){counted.add(n);animateCount(n);}});
+});},{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.stats,.stat').forEach(function(el){io2.observe(el);});
+document.querySelectorAll('img').forEach(function(img){
+  if(img.closest('header')||img.naturalWidth===1)return;
+  img.classList.add('kiln-img');io2.observe(img);
+});
+/* gentle hero parallax (desktop, motion-safe) */
+var heroMedia=document.querySelector('.hero-media figure,.hero figure');
+if(heroMedia&&!reduced&&window.matchMedia('(min-width:769px)').matches){
+  var ticking=false;
+  window.addEventListener('scroll',function(){
+    if(ticking)return;ticking=true;
+    requestAnimationFrame(function(){
+      var y=Math.min(window.scrollY,600);
+      heroMedia.style.transform='translateY('+(y*0.045)+'px)';
+      ticking=false;
+    });
+  },{passive:true});
+}
+/* safety: never leave content hidden */
+setTimeout(function(){document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});
+  document.querySelectorAll('.kiln-img').forEach(function(el){el.classList.add('kiln-in');});},3200);
+})();
+</script>
+</body></html>

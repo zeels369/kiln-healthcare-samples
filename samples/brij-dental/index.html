@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<script>document.documentElement.classList.add('js');window.__kilnRvFailsafe=setTimeout(function(){document.documentElement.classList.add('rv-fallback');},3500);</script>
 <title>Brij Dental Clinic, Implants & Laser Center, Naranpura — Sample Concept by KILN.</title>
 <meta name="description" content="Sample concept website for Brij Dental Clinic, Implants and Laser Center, Naranpura, Ahmedabad. Dental implants, laser dentistry, single-visit RCT, zirconia crowns and aligners.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -96,6 +97,84 @@ footer a{color:#2ee6a8}.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1
 @media(max-width:980px){.hero-grid,.about-grid,.doc-lead,.visit-grid,.book-grid{grid-template-columns:1fr}.svc-grid{grid-template-columns:1fr 1fr}.tech-grid,.team,.case-strip{grid-template-columns:1fr 1fr}nav.links{display:none}.hero-media img{aspect-ratio:4/3}.foot-grid{grid-template-columns:1fr}}
 @media(max-width:560px){.svc-grid,.tech-grid,.team,.case-strip{grid-template-columns:1fr}.hero-stats{grid-template-columns:1fr 1fr}.hero-tag{left:.5rem}section{padding:3.8rem 0}form{box-shadow:8px 8px 0 #2ee6a8}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .reveal{opacity:1;transform:none}.scan{display:none}}
+
+/* ===== KILN upgrade: scroll animation, symmetry, premium polish ===== */
+html{scroll-padding-top:98px}
+body{overflow-x:clip}
+:focus-visible{outline:2px solid #2ee6a8;outline-offset:3px}
+.kiln-progress{position:fixed;top:0;left:0;height:3px;width:100%;transform:scaleX(0);transform-origin:0 50%;background:linear-gradient(90deg,#2ee6a8,#07996f);z-index:300;pointer-events:none}
+.js .reveal,.js .rv{transition:opacity .9s ease,transform .95s cubic-bezier(.22,1,.36,1)}
+.js [data-rv="up"]{transform:translateY(36px)}
+.js [data-rv="left"]{transform:translateX(-36px) translateY(10px)}
+.js [data-rv="right"]{transform:translateX(36px) translateY(10px)}
+.js [data-rv="zoom"]{transform:translateY(28px) scale(.965)}
+.js .reveal.in,.js .rv.in{opacity:1;transform:none}
+.rv-fallback .reveal,.rv-fallback .rv{opacity:1!important;transform:none!important}
+.js .reveal.in img,.js .rv.in img{animation:kilnImgIn 1.35s cubic-bezier(.22,1,.36,1) backwards}
+.js .hero .reveal.in img,.js .hero .rv.in img,.js .hero-photo.in img{animation:none}
+@keyframes kilnImgIn{from{transform:scale(1.07)}to{transform:scale(1)}}
+.btn{min-height:52px;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+.marquee:hover .marquee-track{animation-play-state:paused}
+footer{padding-bottom:calc(128px + env(safe-area-inset-bottom))}
+@media(max-width:640px){
+  html{scroll-padding-top:84px}
+  .js [data-rv="left"]{transform:translateX(-18px) translateY(16px)}
+  .js [data-rv="right"]{transform:translateX(18px) translateY(16px)}
+  .js [data-rv="zoom"]{transform:translateY(22px) scale(.975)}
+}
+@media(prefers-reduced-motion:reduce){
+  .js .reveal,.js .rv{opacity:1!important;transform:none!important}
+  .js .reveal.in img,.js .rv.in img{animation:none}
+  .kiln-progress{display:none}
+}
+
+header{transition:background .35s ease,box-shadow .35s ease}
+header.scrolled{background:rgba(16,26,24,.98);box-shadow:0 14px 36px rgba(0,0,0,.38),inset 0 -1px 0 #2ee6a8}
+.nav{transition:padding .35s ease}
+header.scrolled .nav{padding:.55rem 0}
+nav.links a{position:relative;padding:4px 0}
+nav.links a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:linear-gradient(90deg,#2ee6a8,#7dffd0);transform:scaleX(0);transform-origin:0 50%;transition:transform .35s ease}
+nav.links a:hover::after{transform:scaleX(1)}
+.hero-media img{will-change:transform}
+.hero-stats div{padding:1.1rem 1.2rem 1.4rem 0}
+.hero-stats div+div{padding-left:1.2rem;border-left:1px solid #2ee6a833}
+.svc-grid{grid-auto-rows:1fr}
+.svc{height:100%;display:flex;flex-direction:column}
+.svc p{margin-bottom:1.7rem}
+.tech-grid,.case-strip,.team{align-items:stretch;grid-auto-rows:1fr}
+.tech{height:100%;display:flex;flex-direction:column;transition:transform .45s ease,box-shadow .45s ease}
+.tech:hover{transform:translateY(-6px);box-shadow:0 22px 42px rgba(11,61,42,.16)}
+.case-strip figure{height:100%;display:flex;flex-direction:column;overflow:hidden}
+.case-strip img{transition:transform .9s cubic-bezier(.22,1,.36,1)}
+.case-strip figure:hover img{transform:scale(1.05)}
+.case-strip figcaption{flex:1;display:flex;align-items:center}
+.team div{height:100%;display:flex;flex-direction:column;justify-content:center;transition:background .3s ease}
+.team div:hover{background:#e6fff3}
+.visit-grid{align-items:stretch;grid-auto-rows:1fr}
+.visit-card{height:100%;display:flex;flex-direction:column}
+.visit-card p{margin-bottom:1.2rem}
+.visit-card .btn{align-self:flex-start;margin-top:auto}
+.spec-list div{align-items:center;min-height:58px}
+details{transition:border-color .3s ease,box-shadow .3s ease}
+details:hover{border-color:#2ee6a8}
+details[open]{border-color:#2ee6a8;box-shadow:6px 6px 0 rgba(46,230,168,.25)}
+summary{transition:color .3s ease}
+summary:hover{color:#07996f}
+input,select,textarea{min-height:52px}
+input:focus,select:focus,textarea:focus{box-shadow:0 0 0 3px rgba(46,230,168,.22)}
+.floaters{right:max(16px,env(safe-area-inset-right));bottom:calc(16px + env(safe-area-inset-bottom))}
+@media(max-width:640px){
+  .logo-mark{width:38px;height:38px}
+  .logo b{font-size:.92rem}
+  .logo small{display:none}
+  header .btn{padding:.7rem .8rem;font-size:.8rem;min-height:46px}
+  .hero-cta .btn{flex:1 1 160px;justify-content:center}
+  .doc-lead{padding:1.6rem}
+  .floaters a{width:44px;height:44px}
+}
+@media(max-width:560px){
+  .hero-stats div:nth-child(3){grid-column:1/-1;border-left:0;border-top:1px solid #2ee6a833;padding-left:0}
+}
 </style></head><body>
 <header><div class="wrap nav">
 <a class="logo" href="#top"><span class="logo-mark">B</span><span><b>Brij Dental Clinic</b><small>IMPLANTS &amp; LASER CENTER · NARANPURA</small></span></a>
@@ -105,16 +184,16 @@ footer a{color:#2ee6a8}.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1
 <main id="top">
 <section class="hero"><div class="wrap hero-grid">
 <div>
-<span class="eyebrow mono">★ 4.8 · 245 Google reviews (Oct 2026, via HealthFinder)</span>
-<h1>Implants.<br><span class="outline">Laser.</span><br><span class="mint">Precision.</span></h1>
-<p class="lede">Brij Dental Clinic, Implants and Laser Center in Naranpura — led by Dr. Brijesh S. Patel, MDS, with computer-guided implant surgery, soft-tissue lasers and digital smile planning under one roof.</p>
-<div class="hero-cta"><a class="btn" href="#book">Request an Appointment →</a><a class="btn ghost" href="https://wa.me/919898212228?text=Hello%20Brij%20Dental%20Clinic%2C%20I%20would%20like%20to%20book%20a%20dental%20consultation." target="_blank" rel="noopener">WhatsApp the Clinic</a></div>
-<div class="hero-stats">
+<span class="eyebrow mono reveal">★ 4.8 · 245 Google reviews (Oct 2026, via HealthFinder)</span>
+<h1 class="reveal d1">Implants.<br><span class="outline">Laser.</span><br><span class="mint">Precision.</span></h1>
+<p class="lede reveal d2">Brij Dental Clinic, Implants and Laser Center in Naranpura — led by Dr. Brijesh S. Patel, MDS, with computer-guided implant surgery, soft-tissue lasers and digital smile planning under one roof.</p>
+<div class="hero-cta reveal d3"><a class="btn" href="#book">Request an Appointment →</a><a class="btn ghost" href="https://wa.me/919898212228?text=Hello%20Brij%20Dental%20Clinic%2C%20I%20would%20like%20to%20book%20a%20dental%20consultation." target="_blank" rel="noopener">WhatsApp the Clinic</a></div>
+<div class="hero-stats reveal d3">
 <div><b>2,000+ sq ft</b><span>facility — clinic's stated figure</span></div>
 <div><b>4</b><span>automated operatories — as stated by the clinic</span></div>
 <div><b>10,000+</b><span>implant, laser &amp; cosmetic cases — clinic's stated figure</span></div>
 </div></div>
-<div class="hero-media">
+<div class="hero-media reveal d1">
 <img src="https://brijdentalclinic.com/wp-content/uploads/2025/08/Dental-Implant.jpg" alt="Dental implant treatment imagery from Brij Dental Clinic's website">
 <div class="scan" aria-hidden="true"></div>
 <div class="hero-tag"><b>3D-guided implant surgery</b><br>Digital planning, intraoral scanning &amp; laser-assisted care.</div>
@@ -173,13 +252,13 @@ footer a{color:#2ee6a8}.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1
 <p>The clinic states Dr. Patel holds his MDS with University First Rank from Government Dental College &amp; Hospital, Civil Hospital, Ahmedabad, and personally oversees implant, cosmetic and full-mouth rehabilitation treatment. The clinic's website describes him as a certified laser dental surgeon.</p>
 <p>He is supported by an in-house team of MDS specialists across the branches of dentistry, so complex cases are planned together rather than referred around the city.</p>
 <a class="btn dark" href="#book">Consult Dr. Patel</a></div></div>
-<div class="team reveal">
-<div><b>Dr. Vishal Sahayata, MDS</b><span>Gum disease, bone grafting &amp; flap surgery</span></div>
-<div><b>Dr. Darshan Patel, MDS</b><span>Oral surgery &amp; wisdom tooth extraction</span></div>
-<div><b>Dr. Alap Shah, MDS</b><span>Prosthodontics — dentures &amp; replacement teeth</span></div>
-<div><b>Dr. A. Langia, MDS</b><span>Micro-endodontics — complex &amp; re-treatment RCT</span></div>
-<div><b>Dr. Vasudha Shah, MDS</b><span>Pedodontics — children's dentistry</span></div>
-<div><b>Dr. R. Trivedi, MDS</b><span>Orthodontics — braces &amp; aligners</span></div>
+<div class="team">
+<div class="reveal"><b>Dr. Vishal Sahayata, MDS</b><span>Gum disease, bone grafting &amp; flap surgery</span></div>
+<div class="reveal"><b>Dr. Darshan Patel, MDS</b><span>Oral surgery &amp; wisdom tooth extraction</span></div>
+<div class="reveal"><b>Dr. Alap Shah, MDS</b><span>Prosthodontics — dentures &amp; replacement teeth</span></div>
+<div class="reveal"><b>Dr. A. Langia, MDS</b><span>Micro-endodontics — complex &amp; re-treatment RCT</span></div>
+<div class="reveal"><b>Dr. Vasudha Shah, MDS</b><span>Pedodontics — children's dentistry</span></div>
+<div class="reveal"><b>Dr. R. Trivedi, MDS</b><span>Orthodontics — braces &amp; aligners</span></div>
 </div>
 <p class="claim-note">Specialist names and roles as listed on the clinic's About page; please confirm current availability with the clinic.</p>
 </div></section>
@@ -248,4 +327,119 @@ if(!n||!p){box.textContent='Please add your name and mobile number so the clinic
 var text='Hello Brij Dental Clinic, I am '+n+'. I would like an appointment for: '+need+'. Preferred time: '+when+(m?'. '+m:'')+'. My number: '+p;
 box.innerHTML='Your message is ready (sample form — nothing was sent automatically). <a href="https://wa.me/919898212228?text='+encodeURIComponent(text)+'" target="_blank" rel="noopener"><b>Tap here to open it in WhatsApp →</b></a>';
 });
-</script></body></html>
+</script>
+<script>
+/* KILN upgrade engine: staggered directional reveals, counters, header state,
+   scroll progress, hero parallax, smooth anchors. Vanilla JS only. */
+(function(){
+  "use strict";
+  if(window.__kilnRvFailsafe){clearTimeout(window.__kilnRvFailsafe);}
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var RV = "reveal";
+  var els = Array.prototype.slice.call(document.querySelectorAll(".reveal,.rv"));
+  var extraSel = ".spec-list > div,.time-row";
+  if(extraSel){
+    document.querySelectorAll(extraSel).forEach(function(el){
+      if(!el.classList.contains("reveal") && !el.classList.contains("rv")){
+        el.classList.add(RV); els.push(el);
+      }
+    });
+  }
+  var sections = Array.prototype.slice.call(
+    document.querySelectorAll("section,header,.hero,footer"));
+  els.forEach(function(el){
+    var sec = el.closest ? el.closest("section,header,.hero,footer") : null;
+    var si = sec ? sections.indexOf(sec) : 0;
+    var dir = el.querySelector("img") ? "zoom"
+      : ["up","left","up","right"][((si % 4) + 4) % 4];
+    el.setAttribute("data-rv", dir);
+    if(!/\bd[123]\b/.test(el.className) && el.parentElement){
+      var sibs = Array.prototype.filter.call(el.parentElement.children, function(c){
+        return c.classList && (c.classList.contains("reveal") || c.classList.contains("rv"));
+      });
+      var idx = sibs.indexOf(el);
+      if(sibs.length > 1 && idx > 0){
+        el.style.transitionDelay = Math.min(idx * 85, 425) + "ms";
+      }
+    }
+  });
+  if(reduced || !("IntersectionObserver" in window)){
+    els.forEach(function(el){ el.classList.add("in"); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); }
+      });
+    }, {threshold:.12, rootMargin:"0px 0px -6% 0px"});
+    els.forEach(function(el){ io.observe(el); });
+  }
+  /* animated counters — final text restored exactly as authored */
+  function animateCount(el){
+    var orig = el.textContent.trim();
+    var m = orig.match(/^([^\d]*)([\d,]+(?:\.\d+)?)([\s\S]*)$/);
+    if(!m) return;
+    var target = parseFloat(m[2].replace(/,/g, ""));
+    if(!isFinite(target)) return;
+    if(target >= 1900 && target <= 2100 && m[2].indexOf(",") < 0 && m[2].indexOf(".") < 0) return;
+    if(reduced) return;
+    var dec = (m[2].split(".")[1] || "").length;
+    var comma = m[2].indexOf(",") > -1;
+    var start = null, dur = 1500;
+    function step(ts){
+      if(!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1);
+      var e = 1 - Math.pow(1 - p, 3);
+      var v = target * e;
+      var txt = dec ? v.toFixed(dec)
+        : (comma ? Math.round(v).toLocaleString("en-IN") : String(Math.round(v)));
+      el.textContent = m[1] + txt + m[3];
+      if(p < 1) requestAnimationFrame(step); else el.textContent = orig;
+    }
+    requestAnimationFrame(step);
+  }
+  var counterSel = ".hero-stats b";
+  if(counterSel && "IntersectionObserver" in window && !reduced){
+    var cio = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ animateCount(e.target); cio.unobserve(e.target); }
+      });
+    }, {threshold:.4});
+    document.querySelectorAll(counterSel).forEach(function(el){ cio.observe(el); });
+  }
+  /* header state + scroll progress + hero parallax, one rAF-throttled handler */
+  var header = document.querySelector("header");
+  var bar = document.createElement("div");
+  bar.className = "kiln-progress"; bar.setAttribute("aria-hidden", "true");
+  document.body.appendChild(bar);
+  var pxSel = ".hero-media img";
+  var px = pxSel ? document.querySelector(pxSel) : null;
+  var ticking = false;
+  function onScroll(){
+    var y = window.scrollY || 0;
+    if(header) header.classList.toggle("scrolled", y > 24);
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.transform = "scaleX(" + (h > 0 ? Math.min(y / h, 1) : 0) + ")";
+    if(px && !reduced && y < window.innerHeight * 1.2){
+      px.style.transform = 'translateY(' + (y * 0.04) + 'px) scale(1.05)';
+    }
+    ticking = false;
+  }
+  window.addEventListener("scroll", function(){
+    if(!ticking){ ticking = true; requestAnimationFrame(onScroll); }
+  }, {passive:true});
+  onScroll();
+  /* smooth in-page anchors (scroll-padding-top keeps targets clear of header) */
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener("click", function(ev){
+      var id = a.getAttribute("href");
+      if(id.length < 2) return;
+      var target = document.querySelector(id);
+      if(!target) return;
+      ev.preventDefault();
+      target.scrollIntoView({behavior: reduced ? "auto" : "smooth", block:"start"});
+      if(window.history && history.replaceState) history.replaceState(null, "", id);
+    });
+  });
+})();
+</script>
+</body></html>
