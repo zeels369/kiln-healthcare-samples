@@ -112,6 +112,23 @@ html.js .px-img:not(.in){opacity:.35;transform:scale(1.06)}
 .num{padding-bottom:10px;margin-bottom:12px;border-bottom:1px solid color-mix(in srgb,var(--accent2) 50%,transparent);align-self:stretch}
 .reveal{transition-duration:1s!important}
 
+
+/* Batch-2 phone visual fixes: header/brand fit, no stretched cards */
+@media(max-width:640px){
+  .top{padding:12px 18px;gap:10px}
+  .brand{flex:1 1 auto;max-width:100%;min-width:0;font-size:16px;overflow-wrap:break-word}
+  .brand small{font-size:10px;letter-spacing:.12em;line-height:1.4}
+  .hero{padding:40px 18px 48px}
+  .hero-img{height:auto}
+  .hero-img img{height:min(72vw,300px)}
+  .chip{max-width:100%;overflow-wrap:break-word}
+  .card{height:auto}
+  .gallery figure{height:auto}
+  .gallery img{height:210px}
+  .doc{gap:14px}
+  .avatar{width:64px;height:64px;font-size:20px}
+  td{overflow-wrap:break-word}
+}
 </style></head>
 <body class="v-regal">
 <header class="top"><div class="brand">Unique Multispeciality Hospital<small>Memnagar / Bhuyangdev, Ahmedabad</small></div>

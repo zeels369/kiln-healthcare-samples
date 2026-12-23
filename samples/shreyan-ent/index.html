@@ -205,6 +205,19 @@ form{height:100%}
 html.js .floaters:not(.kiln-on){opacity:0;pointer-events:none;transform:translateX(14px)}
 @media(prefers-reduced-motion:reduce){.floaters{transition:none}html.js .floaters:not(.kiln-on){transform:none}}
 </style>
+<style data-kiln-batch6>/* batch6 phone visual-defect fixes: compact overlays, header fit, banner clearance */
+@media(max-width:600px){
+  .nav{gap:6px;padding:8px 8px 8px 12px}
+  .logo{gap:8px;font-size:.88rem;min-width:0;white-space:nowrap}
+  .logo .mark{width:34px;height:34px;flex:0 0 auto}
+  .logo small{font-size:.58rem;letter-spacing:.04em}
+  header .btn{flex:0 0 auto;white-space:nowrap;padding:10px 12px;font-size:.9rem;min-height:44px}
+  .chips{align-items:flex-start}
+  .badge-top{top:10px;right:10px;max-width:calc(100% - 20px);padding:6px 12px;font-size:.78rem}
+  .float-card{left:10px;bottom:12px;height:auto;max-width:min(262px,calc(100% - 20px));padding:10px 12px;gap:10px}
+  .float-card .star{width:36px;height:36px}
+}
+</style>
 </head>
 <body>
 <header><div class="wrap"><div class="nav">

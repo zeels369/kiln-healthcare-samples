@@ -291,6 +291,23 @@ footer{padding-bottom:205px}
   header::after{display:none}
 }
 /* ===== /kiln-upgrade ===== */
+
+/* ===== phone visual-defect fix: topbar/header fit, frame + content-height cards ===== */
+@media(max-width:640px){
+.topbar .wrap{gap:4px 12px;padding:8px 0;line-height:1.45}
+.nav{gap:10px;padding:12px 0}
+.brand{flex:1 1 auto;gap:10px}
+.monogram{width:44px;height:44px;font-size:1.25rem}
+.brand b{font-size:1rem;letter-spacing:.02em}
+.brand>span>span{font-size:.58rem;letter-spacing:.16em}
+.arch{width:calc(100% - 16px)}
+.arch figcaption{max-width:calc(100vw - 32px);padding:10px 16px}
+.hero-meta{align-items:flex-start}
+.hero-meta div{height:auto}
+.doc,.card{height:auto}
+.doc img{height:auto}
+.hours td:last-child{white-space:normal}
+}
 </style>
 </head>
 <body>

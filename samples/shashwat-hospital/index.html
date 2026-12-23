@@ -176,7 +176,7 @@ h1,h2,h3{text-wrap:balance}
 p{text-wrap:pretty}
 [class*="grid"]{align-items:stretch}
 [class*="grid"]>*{min-width:0}
-.card,.info-card,.rating-card{height:100%;display:flex;flex-direction:column}
+.card,.info-card{height:100%;display:flex;flex-direction:column}
 .card .btn,.info-card .btn{margin-top:auto;align-self:flex-start}
 header{transition:box-shadow .35s ease,background .35s ease}
 header.kiln-scrolled{box-shadow:0 14px 34px -18px rgba(0,0,0,.35)}
@@ -198,6 +198,31 @@ footer{padding-bottom:104px}
 .fabs,.floats,.floaters{bottom:max(18px,env(safe-area-inset-bottom))!important;right:max(16px,env(safe-area-inset-right))!important}
 @media(max-width:640px){.js .reveal[data-dir="left"]:not(.in),.js .reveal[data-dir="right"]:not(.in){transform:translateY(28px)}footer{padding-bottom:118px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.js .reveal,.js .kiln-img{opacity:1!important;transform:none!important}}
+
+/* KILN phone visual-defect fix (390px): wrapping plaque, fitting header, clear ribbon */
+@media(max-width:640px){
+ .wrap{padding:0 18px}
+ .ribbon{font-size:.62rem;letter-spacing:.08em;line-height:1.55;padding:9px 14px;position:relative}
+ .nav{gap:10px;padding:12px 18px}
+ .brand{gap:10px;min-width:0;flex:1 1 auto}
+ .crest{width:34px;height:34px;margin-left:5px}
+ .brand .name{font-size:1.08rem}
+ .brand .sub{font-size:.5rem;letter-spacing:.1em;line-height:1.45}
+ nav.links{flex:none}
+ nav.links .call{display:inline-flex;align-items:center;min-height:44px;padding:9px 11px;font-size:.62rem;letter-spacing:.05em;white-space:nowrap}
+ .hero{padding:48px 0 72px}
+ .arch img{height:380px}
+ .arch .plaque{white-space:normal;width:calc(100% - 24px);max-width:330px;padding:12px 16px;bottom:-24px}
+ .plaque b{font-size:1rem;line-height:1.3}
+ .plaque span{letter-spacing:.13em;line-height:1.5;display:block}
+ .facts div{padding:14px 7px}
+ .facts b{font-size:1.35rem}
+ .facts span{font-size:.55rem;letter-spacing:.11em;line-height:1.5;display:block}
+ .about-img img{height:360px}
+ .about-img .seal{width:104px;height:104px;right:8px;bottom:18px;padding:10px}
+ .seal b{font-size:1.25rem}
+ section{padding:72px 0}
+}
 </style>
 </head>
 <body>

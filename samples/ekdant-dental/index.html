@@ -145,6 +145,18 @@ form{max-width:880px}
 table td{padding-inline:10px}
 @media(max-width:860px){.hero-img img{height:clamp(260px,72vw,420px)}}
 
+
+/* ===== phone visual-defect fix: header fit, content-height cards ===== */
+@media(max-width:640px){
+.top{gap:10px;padding:12px 18px}
+.brand{flex:1 1 auto;min-width:0;max-width:100%;font-size:16px;overflow-wrap:break-word}
+.brand small{font-size:10px;letter-spacing:.12em}
+.chips{align-items:flex-start}
+.chip{max-width:100%;height:auto}
+.gallery figure,.grid>.card{height:auto}
+.doc>div{min-width:0;overflow-wrap:break-word}
+summary{min-height:44px;padding-block:10px}
+}
 </style></head>
 <body class="v-editorial">
 <header class="top"><div class="brand">Ekdant Dental and Implant Clinic<small>Chandkheda, Ahmedabad</small></div>

@@ -280,6 +280,29 @@ input:focus,select:focus,textarea:focus{box-shadow:0 0 0 3px rgba(183,110,93,.2)
   .floats a{width:44px;height:44px}
 }
 </style>
+<style>/* batch4-phone-fixes */
+/* batch4-phone-fixes: no equal-height stretch in 1-col grids, header/topbar fit, smaller photo overlap on phone */
+@media(max-width:900px){
+  .tri-grid,.doc-grid{grid-auto-rows:auto}
+  .card,.doc{height:auto}
+  .coverlines div{height:auto}
+}
+@media(max-width:640px){
+  header .wrap{gap:12px}
+  .logo{min-width:0}
+  .logo span{letter-spacing:.3em;white-space:nowrap}
+  header .btn{flex:0 0 auto;white-space:nowrap;padding:11px 14px}
+  .topbar .wrap{gap:2px 14px}
+  .topbar a{display:inline-flex;align-items:center;min-height:40px}
+  .hero-photo img{height:380px}
+  .hero-photo::after{inset:12px 0 -12px 12px}
+  .about-imgs{padding-bottom:54px}
+  .about-imgs .main{width:92%;height:340px}
+  .about-imgs .small{width:50%;height:190px;border-width:6px}
+  .card img{height:300px}
+  .rating{gap:10px}
+}
+</style>
 </head>
 <body>
 

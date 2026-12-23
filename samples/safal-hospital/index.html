@@ -46,7 +46,7 @@ h1,h2,h3{text-wrap:balance}
 p{text-wrap:pretty}
 [class*="grid"]{align-items:stretch}
 [class*="grid"]>*{min-width:0}
-.card,.info-card,.rating-card{height:100%;display:flex;flex-direction:column}
+.card,.info-card{height:100%;display:flex;flex-direction:column}
 .card .btn,.info-card .btn{margin-top:auto;align-self:flex-start}
 header{transition:box-shadow .35s ease,background .35s ease}
 header.kiln-scrolled{box-shadow:0 14px 34px -18px rgba(0,0,0,.35)}
@@ -68,6 +68,17 @@ footer{padding-bottom:104px}
 .fabs,.floats,.floaters{bottom:max(18px,env(safe-area-inset-bottom))!important;right:max(16px,env(safe-area-inset-right))!important}
 @media(max-width:640px){.js .reveal[data-dir="left"]:not(.in),.js .reveal[data-dir="right"]:not(.in){transform:translateY(28px)}footer{padding-bottom:118px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.js .reveal,.js .kiln-img{opacity:1!important;transform:none!important}}
+
+/* KILN phone visual-defect fix (390px): fitting header */
+@media(max-width:640px){
+ .nav{gap:10px;padding:11px 0}
+ .brand{min-width:0;flex:1 1 auto;font-size:.98rem}
+ .brand small{font-size:.52rem;letter-spacing:.07em;line-height:1.45}
+ header .btn{flex:none;white-space:nowrap;min-height:44px;display:inline-flex;align-items:center;padding:10px 13px;margin:0;font-size:.82rem}
+ .hero{padding:44px 0 44px}
+ .stats{gap:9px}
+ .stat{padding:10px 14px}
+}
 </style></head>
 <body class="v-fresh"><header><div class="wrap nav"><div class="brand"><small>Orthopaedics · ENT · Medicine — South Bopal</small>Safal Hospital</div>
 <nav class="links"><a href="#about">About</a><a href="#services">Services</a><a href="#doctors">Doctors</a><a href="#visit">Visit</a><a href="#book">Book</a></nav>

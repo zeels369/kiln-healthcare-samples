@@ -279,6 +279,25 @@ input:focus,select:focus,textarea:focus{box-shadow:0 0 0 3px rgba(201,164,92,.18
 }
 @media(prefers-reduced-motion:reduce){.js .reveal .gold-rule{width:96px}}
 </style>
+<style>/* batch4-phone-fixes */
+/* batch4-phone-fixes: no equal-height stretch in 1-col visit grid, header tap target, meta columns can shrink */
+@media(max-width:900px){
+  .visit-grid{grid-auto-rows:auto}
+  .visit-card{height:auto}
+}
+@media(max-width:640px){
+  .nav-in{gap:10px}
+  .brand{min-width:0}
+  .brand small{font-size:.48rem;letter-spacing:.18em;white-space:nowrap}
+  nav .nav-call{flex:0 0 auto;display:inline-flex;align-items:center;min-height:44px;padding:8px 12px}
+  .hero{padding-top:120px}
+  .hero-in{padding-bottom:40px}
+  .hero-meta{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .hero-meta div{min-width:0}
+  .signage::before{inset:-8px 8px 8px -8px}
+  .spot-img figcaption{right:16px;max-width:calc(100% - 32px)}
+}
+</style>
 </head>
 <body>
 

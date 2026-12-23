@@ -243,6 +243,23 @@ form{height:100%}
 html.js .floaters:not(.kiln-on){opacity:0;pointer-events:none;transform:translateX(14px)}
 @media(prefers-reduced-motion:reduce){.floaters{transition:none}html.js .floaters:not(.kiln-on){transform:none}}
 </style>
+<style data-kiln-batch6>/* batch6 phone visual-defect fixes: compact overlays, header fit, banner clearance */
+@media(max-width:600px){
+  .topbar{font-size:.78rem;padding:8px 0}
+  .topbar .wrap{gap:2px 14px}
+  .topbar .wrap>span{max-width:100%}
+  .nav{gap:8px;padding:12px 0}
+  .logo{gap:9px;min-width:0}
+  .crest{width:36px;height:36px}
+  .logo b{font-size:.9rem}
+  .logo small{font-size:.56rem;letter-spacing:.05em}
+  header .btn{flex:0 0 auto;white-space:nowrap;padding:10px 12px;font-size:.84rem;min-height:44px}
+  .hero-card{max-width:330px;margin-inline:auto}
+  .strip .wrap>div{justify-content:flex-start}
+  .strip b{font-size:1.45rem}
+  .doc-plate{padding:34px 26px}
+}
+</style>
 </head>
 <body>
 <div class="topbar"><div class="wrap">

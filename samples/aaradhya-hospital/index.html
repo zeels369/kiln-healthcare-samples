@@ -152,7 +152,17 @@ form,details{max-width:920px}
   td:first-child{white-space:normal}
 }
 
-</style></head>
+</style>
+<style>/* kiln-phone-fix-batch3: 390px header/overlay/banner guardrails; desktop unchanged */
+@media(max-width:640px){html,body{overflow-x:clip}img{max-width:100%}
+.top{gap:12px;padding-top:12px;padding-bottom:12px}
+.brand{flex:1 1 auto;min-width:0;max-width:100%;font-size:17px;overflow-wrap:break-word}
+.brand small{font-size:10px;letter-spacing:.12em;line-height:1.4}
+.chips{align-items:flex-start}
+.chip{height:auto;min-height:40px;padding:9px 14px;line-height:1.4}
+}
+</style>
+</head>
 <body class="v-fullbleed">
 <header class="top"><div class="brand">Aaradhya Hospital<small>Shahibaug &amp; Nikol, Ahmedabad</small></div>
 <nav><a href="#about">About</a><a href="#services">Services</a><a href="#doctors">Doctors</a><a href="#visit">Visit</a><a href="#book">Book</a></nav></header>

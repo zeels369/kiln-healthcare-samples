@@ -189,6 +189,21 @@ footer{padding-bottom:196px}
   .big24{font-size:clamp(4.6rem,24vw,7rem)}
 }
 
+
+/* ===== phone visual-defect fix: banner/header fit, content-height stats ===== */
+@media(max-width:640px){
+.sample{position:relative;z-index:60;padding:8px 14px;line-height:1.45;overflow-wrap:break-word}
+.nav{gap:10px;padding:10px 0}
+.logo{flex:1 1 auto;min-width:0;font-size:1rem;line-height:1.05}
+.callbtn{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:10px 12px;font-size:.76rem}
+.stats{align-items:start}
+.stat{height:auto;justify-content:flex-start}
+.hero-grid figure{min-height:260px}
+figcaption{max-width:calc(100% - 16px);box-sizing:border-box}
+.docs,.visit{align-items:start}
+.doc,.visit>div{height:auto}
+.emerg img{height:300px}
+}
 </style></head>
 <body>
 <div class="sample">Sample website concept by <b>KILN. — Creative + Technology Studio</b>. Not the official website.</div>

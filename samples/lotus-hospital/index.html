@@ -210,6 +210,16 @@ footer{padding-bottom:218px}
  .sec-head .eyebrow:after,.hero .eyebrow:after{transform:scaleX(1)}
  .hero-card{transform:none}
 }
+
+/* KILN phone visual-defect fix (390px): compact hero badge, 44px header tap target */
+html,body{overflow-x:clip}
+.hero-badge{height:auto}
+@media(max-width:640px){
+ .nav{padding:10px 18px}
+ .nav-call{display:inline-flex;align-items:center;min-height:44px;padding:10px 14px;white-space:nowrap}
+ .hero-badge{left:12px;right:auto;bottom:16px;max-width:min(250px,calc(100% - 24px));padding:12px 16px}
+ .hero{padding:44px 0 56px}
+}
 </style>
 </head>
 <body>

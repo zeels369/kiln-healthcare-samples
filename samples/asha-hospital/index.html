@@ -116,7 +116,18 @@ form{align-items:start}
 }
 
 header .btn{margin:0}
-</style></head>
+</style>
+<style>/* kiln-phone-fix-batch3: 390px header/overlay/banner guardrails; desktop unchanged */
+@media(max-width:640px){html,body{overflow-x:clip}img{max-width:100%}
+header .nav{gap:10px}
+.brand{flex:1 1 auto;min-width:0;overflow-wrap:break-word}
+.brand small{letter-spacing:.08em;line-height:1.4}
+header .btn{flex:0 0 auto;padding:9px 12px;font-size:.82rem;min-height:42px;white-space:nowrap}
+.stats{align-items:start}
+.stat{height:auto}
+}
+</style>
+</head>
 <body class="v-arch"><header><div class="wrap nav"><div class="brand"><small>Ray of Hope · Vastral</small>Asha Hospital</div>
 <nav class="links"><a href="#about">About</a><a href="#services">Services</a><a href="#doctors">Doctors</a><a href="#visit">Visit</a><a href="#book">Book</a></nav>
 <a class="btn" href="tel:+919909000558">+91 99090 00558</a></div></header>

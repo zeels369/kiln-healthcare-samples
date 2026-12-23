@@ -116,6 +116,19 @@ header .btn{min-height:46px;margin:0;white-space:nowrap}
   .split img{min-height:260px;height:300px}
 }
 
+
+/* ===== phone visual-defect fix: header fit, content-height stats/cards ===== */
+@media(max-width:640px){
+.nav{gap:10px;padding:10px 0}
+.brand{flex:1 1 auto;min-width:0;max-width:none;font-size:.9rem}
+.brand small{font-size:.55rem;letter-spacing:.08em}
+header .btn{flex:none;min-height:44px;padding:10px 12px;font-size:.82rem}
+.stats{align-items:start}
+.stat{height:auto;min-height:0}
+.grid>.card{height:auto}
+summary{min-height:44px;padding-block:10px}
+form{padding:22px 18px}
+}
 </style></head>
 <body class="v-dark"><header><div class="wrap nav"><div class="brand"><small>Ear · Nose · Throat — Prahladnagar</small>Kavyan ENT Hospital</div>
 <nav class="links"><a href="#about">About</a><a href="#services">Services</a><a href="#doctors">Doctors</a><a href="#visit">Visit</a><a href="#book">Book</a></nav>

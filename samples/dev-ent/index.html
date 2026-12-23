@@ -277,6 +277,23 @@ header .btn{min-height:44px}
 html.js .floaters:not(.kiln-on){opacity:0;pointer-events:none;transform:translateX(14px)}
 @media(prefers-reduced-motion:reduce){.floaters{transition:none}html.js .floaters:not(.kiln-on){transform:none}}
 </style>
+<style data-kiln-batch6>/* batch6 phone visual-defect fixes: compact overlays, header fit, banner clearance */
+@media(max-width:600px){
+  .nav{gap:8px}
+  .logo{gap:9px;min-width:0}
+  .logo-mark{width:40px;height:40px}
+  .logo b{font-size:1.02rem;white-space:nowrap}
+  header .btn.small{flex:0 0 auto;white-space:nowrap;display:inline-flex;align-items:center;min-height:44px;padding:.55rem .85rem}
+  .hero-facts{align-items:flex-start}
+  .hero-card{left:12px;bottom:12px;height:auto;max-width:min(248px,calc(100% - 24px));padding:.8rem 1rem}
+  .hero-card b{font-size:1rem}
+  .hero-card span{display:block;font-size:.8rem;line-height:1.45}
+  .leaf{width:76px;height:76px;top:14px;right:10px;font-size:.62rem}
+  .about-imgs{padding-bottom:52px}
+  .about-imgs .small-img{right:0;width:50%}
+  .doc{padding:1.7rem 1.25rem;border-radius:32px}
+}
+</style>
 </head>
 <body>
 

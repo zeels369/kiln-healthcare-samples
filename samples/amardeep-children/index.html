@@ -104,6 +104,30 @@ header.scrolled{box-shadow:0 16px 36px rgba(2,132,199,.18)}
 @media(max-width:560px){.floaters{right:12px;bottom:12px}.hero-cta .btn{flex:1 1 100%}.sticker.s2{right:0}.doc{align-items:flex-start}}
 @media(prefers-reduced-motion:reduce){.scroll-progress{display:none}.reveal{transition-delay:0s!important}.js .px-img:not(.in){opacity:1;transform:none}.hero-photo{transform:none!important}.sticker{translate:none!important}}
 
+
+/* Batch-2 phone visual fixes: header fit, stickers below photo (not covering it) */
+@media(max-width:640px){
+  .topbar .wrap{gap:.35rem 1rem;justify-content:center;text-align:center}
+  .topbar a{display:inline-flex;align-items:center;min-height:40px}
+  .nav{gap:10px;padding:.65rem 0}
+  .logo{flex:1 1 auto;min-width:0;gap:9px}
+  .logo>span:last-child{min-width:0}
+  .logo-badge{flex:0 0 auto;width:42px;height:42px;font-size:1.35rem;border-radius:14px 14px 14px 5px}
+  .logo b{font-size:1.08rem}
+  .logo small{display:block;font-size:.66rem;letter-spacing:.02em;line-height:1.3;overflow-wrap:break-word}
+  header .btn{flex:0 0 auto;min-height:44px;align-items:center;padding:.65rem .95rem;font-size:.9rem;white-space:nowrap}
+  .hero{padding:3rem 0 4rem}
+  .hero-grid{gap:2rem}
+  .eyebrow{max-width:100%;text-align:center}
+  .hero-photo{display:flex;flex-direction:column;gap:.7rem}
+  .hero-photo img{width:100%}
+  .sticker{position:static;top:auto;right:auto;bottom:auto;left:auto;width:100%;max-width:none;height:auto;padding:.7rem .95rem;font-size:.92rem;line-height:1.45;transform:none;translate:none!important}
+  .sticker b{font-size:1.15rem}
+  .photo-stack img.small{right:0}
+  .chip{max-width:100%;overflow-wrap:break-word}
+  .doc,.visit-card{padding:1.5rem}
+  form{padding:1.4rem}
+}
 </style></head><body>
 <div class="topbar"><div class="wrap"><span>📍 Ellisbridge, Ahmedabad</span><span class="hide-s">Consulting: 10:00 am–12:30 pm &amp; 5:00–7:00 pm</span><a href="tel:+917874480888">☎ +91 78744 80888</a></div></div>
 <header><div class="wrap nav">

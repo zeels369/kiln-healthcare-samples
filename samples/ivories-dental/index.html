@@ -180,6 +180,26 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--bronze2);outline
   .floaters a{width:44px;height:44px}
 }
 </style>
+<style>/* batch4-phone-fixes */
+/* batch4-phone-fixes: sample banner compact and clear of sticky header, header fits 390px, no equal-height stretch in 1-col grids */
+@media(max-width:860px){
+  .doc-grid,.visit-grid,.gallery{grid-auto-rows:auto}
+  .doc,.card{height:auto}
+  .gallery figure{height:300px;min-height:0}
+}
+@media(max-width:640px){
+  .samplebar{font-size:.72rem;letter-spacing:.03em;line-height:1.5;padding:8px 12px}
+  .nav{gap:10px}
+  .logo{font-size:1.15rem;letter-spacing:.12em;min-width:0}
+  .logo small{font-size:.5rem;letter-spacing:.1em;white-space:nowrap}
+  .nav .btn{flex:0 0 auto;white-space:nowrap;padding:10px 14px;font-size:.72rem;letter-spacing:.08em;min-height:44px}
+  .hero{padding:48px 0 56px}
+  .arch img{height:380px}
+  .facts{margin-top:40px}
+  .fact{padding:16px 14px}
+  .fact b{font-size:1.6rem}
+}
+</style>
 </head>
 <body>
 <div class="samplebar">Sample website concept by KILN. — Creative + Technology Studio · Not the official website of Ivories Dental Clinic</div>

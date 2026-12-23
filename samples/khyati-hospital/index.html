@@ -132,7 +132,7 @@ h1,h2,h3{text-wrap:balance}
 p{text-wrap:pretty}
 [class*="grid"]{align-items:stretch}
 [class*="grid"]>*{min-width:0}
-.card,.info-card,.rating-card{height:100%;display:flex;flex-direction:column}
+.card,.info-card{height:100%;display:flex;flex-direction:column}
 .card .btn,.info-card .btn{margin-top:auto;align-self:flex-start}
 header{transition:box-shadow .35s ease,background .35s ease}
 header.kiln-scrolled{box-shadow:0 14px 34px -18px rgba(0,0,0,.35)}
@@ -154,6 +154,29 @@ footer{padding-bottom:104px}
 .fabs,.floats,.floaters{bottom:max(18px,env(safe-area-inset-bottom))!important;right:max(16px,env(safe-area-inset-right))!important}
 @media(max-width:640px){.js .reveal[data-dir="left"]:not(.in),.js .reveal[data-dir="right"]:not(.in){transform:translateY(28px)}footer{padding-bottom:118px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.js .reveal,.js .kiln-img{opacity:1!important;transform:none!important}}
+
+/* KILN phone visual-defect fix (390px): compact rating card, fitting header, clear banner */
+.brand .mark{color:#fff}
+.rating-card{height:auto;flex-direction:row;max-width:calc(100% - 24px)}
+.samplebar,.topbar{position:relative}
+@media(max-width:640px){
+ .samplebar{font-size:.76rem;line-height:1.45;padding:.6rem .9rem}
+ .topbar{font-size:.8rem;text-align:center}
+ .topbar .wrap{justify-content:center;padding:.45rem 0}
+ .nav{gap:.6rem;padding:.65rem 0}
+ .brand{gap:.55rem;min-width:0;flex:1 1 auto}
+ .brand .mark{width:38px;height:38px;flex:none;border-radius:10px;font-size:1.1rem;letter-spacing:0}
+ .brand strong{font-size:.85rem;line-height:1.12}
+ .brand span span{font-size:.6rem;letter-spacing:.1em;white-space:nowrap}
+ header .btn{flex:none;white-space:nowrap;min-height:44px;padding:.6rem .85rem;font-size:.82rem}
+ .eyebrow{display:inline-block;max-width:100%;border-radius:16px;font-size:.68rem;line-height:1.45}
+ .eyebrow i{display:inline-block;margin-right:.45rem;vertical-align:middle}
+ .rating-card{left:12px;bottom:44px;padding:.65rem .85rem;gap:.6rem}
+ .rating-card b{font-size:1.35rem}
+ .rating-card span{font-size:.74rem}
+ .hero-media img{height:300px}
+ .hero-cta .btn{max-width:100%}
+}
 </style>
 </head>
 <body>
